@@ -7,7 +7,7 @@
   "scripts": {
     "start": "http-server . -p 8080 -c-1 --silent",
     "lint": "eslint .",
-    "lint:html": "html-validate \"*.html\" \"go/*.html\"",
+    "lint:html": "html-validate \"*.html\" \"go/*.html\" \"sites/**/*.html\" \"destinations/**/*.html\"",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "test:e2e": "playwright test --trace off",
@@ -16,7 +16,9 @@
     "check": "npm run lint && npm run lint:html && npm run format:check",
     "prepare": "husky",
     "db:seed": "node scripts/import-legacy-json.js",
-    "db:check": "node scripts/import-legacy-json.js --check"
+    "db:check": "node scripts/import-legacy-json.js --check",
+    "build": "node scripts/build-site.js",
+    "build:check": "node scripts/build-site.js --check"
   },
   "lint-staged": {
     "*.js": [

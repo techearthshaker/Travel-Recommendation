@@ -1,0 +1,147 @@
+{
+  "slug": "siem-reap",
+  "name": "Siem Reap",
+  "title": "Visiting Angkor from Siem Reap",
+  "country": "Cambodia",
+  "countryCode": "KH",
+  "kicker": "Cambodia · Planning guide",
+  "status": "draft",
+  "requiredFacts": ["ticket_price", "hours", "dress_code", "best_time", "getting_there"],
+  "keywords": [
+    "Angkor",
+    "Angkor Archaeological Park",
+    "Angkor pass",
+    "Khmer",
+    "temples",
+    "itinerary"
+  ],
+  "summary": "How to plan a visit to the temples of Angkor: which pass to buy, how many days you need, how to get around and when to go.",
+  "image": {
+    "src": "images/angkor-thom-south-gate.jpg",
+    "alt": "Weathered carved deities on the South Gate tower of Angkor Thom",
+    "credit": "Olaf Tausch",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angkor_Thom_S%C3%BCdtor_15.jpg",
+    "width": 1280,
+    "height": 960
+  },
+  "overview": [
+    "Siem Reap is the town closest to Angkor, the capital of the Khmer Empire from the 9th to the 15th century. The temples spread across a protected archaeological park of around 400 square kilometres north of town, and almost every visitor stays in Siem Reap and travels out each day.",
+    "Angkor is a living religious landscape, not only a ruin. Monks still live and worship at several temples, and many Cambodians visit to make offerings. Plan your days so you see the great temples in good light and fewer crowds, and dress for temples that are still sacred."
+  ],
+  "facts": {
+    "ticket_price": {
+      "text": [
+        "You need an Angkor Pass to enter the temple area. It is sold for 1, 3 or 7 days. The prices we have on file are **USD 37** for 1 day, **USD 62** for 3 days and **USD 72** for 7 days.",
+        "The 3-day pass can be used on any 3 days within 10 days, and the 7-day pass within a month. Children under 12 enter free with a passport. The pass is printed with your photo and checked at the major temples, so keep it with you.",
+        "Buy it at the official ticket office on the road from Siem Reap to the temples, or online from Angkor Enterprise. Be careful of look-alike websites."
+      ],
+      "source": "https://www.angkorenterprise.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "hours": {
+      "text": "Most temples are open from about 7:30 to 17:30. Angkor Wat and Srah Srang open earlier, at about 5:00, for sunrise. Phnom Bakheng is popular at sunset and may limit numbers. Some temples further out keep shorter hours.",
+      "source": "https://www.angkorenterprise.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "dress_code": {
+      "text": "Cover your shoulders and knees at every temple. This is enforced at the upper level of Angkor Wat, where staff turn away visitors in short shorts, short skirts or sleeveless tops. A light scarf or sarong that you can put on over a vest top is the easiest answer to the heat.",
+      "source": "https://apsara.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "best_time": {
+      "text": "November to February is dry and cooler, and the busiest season. March to May is very hot. The rainy season, from about May to October, brings short heavy showers, green landscapes, full moats and fewer visitors. Each day, go early: the first two hours after opening are the coolest and quietest.",
+      "source": "https://www.tourismcambodia.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "getting_there": {
+      "text": "Siem Reap Angkor International Airport opened in late 2023, about 40 km from town, so allow around an hour for the transfer. Buses and minivans run from Phnom Penh and Bangkok. In town, hire a tuk-tuk with a driver by the day, a car with air conditioning, or an e-bike or bicycle for the temples closest to town.",
+      "source": "https://www.tourismcambodia.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    }
+  },
+  "sections": [
+    {
+      "id": "how-many-days",
+      "title": "How many days do you need?",
+      "paragraphs": [
+        "**One day** is enough for sunrise at Angkor Wat, then Angkor Thom and Bayon, then Ta Prohm. It is a long, hot day, and you will leave wanting more.",
+        "**Three days** is the right length for most people. Add the outer temples of the Grand Circuit on day two, and Banteay Srei and the river carvings of Kbal Spean on day three.",
+        "**A week** lets you go slowly, return to favourite temples in different light and reach the more remote sites, such as Beng Mealea and Koh Ker, a long day trip away."
+      ]
+    },
+    {
+      "id": "three-day-plan",
+      "title": "A three-day plan",
+      "paragraphs": [
+        "This is the plan we suggest for a first visit. It keeps the busiest temples for the quietest hours."
+      ],
+      "list": [
+        "**Day 1:** Sunrise at [Angkor Wat](../../sites/angkor-wat/), and stay to explore it once the sunrise crowd leaves for breakfast. After lunch, Angkor Thom through the South Gate, [Bayon](../../sites/bayon/), the Baphuon and the Terrace of the Elephants.",
+        "**Day 2:** [Ta Prohm](../../sites/ta-prohm/) at opening time, then the Grand Circuit: Preah Khan, Neak Pean, Ta Som and East Mebon. Sunset at Pre Rup.",
+        "**Day 3:** Early start for [Banteay Srei](../../sites/banteay-srei/) and Kbal Spean, back in town by mid-afternoon. Rest, or return to a favourite temple in the late light."
+      ]
+    },
+    {
+      "id": "getting-around",
+      "title": "Getting around the temples",
+      "paragraphs": [
+        "The temples are too far apart to walk between. Most visitors hire a tuk-tuk and driver for the day. The driver waits at each temple and knows the circuits. A car with a driver costs more but has air conditioning, which helps from March to May.",
+        "Agree the price and the route before you set off, and say whether it includes sunrise or Banteay Srei, which usually cost extra."
+      ]
+    },
+    {
+      "id": "etiquette",
+      "title": "Temple etiquette",
+      "paragraphs": [
+        "Angkor is a sacred place for Cambodians. A few simple habits make a big difference."
+      ],
+      "list": [
+        "Cover shoulders and knees, and take off your hat in the shrines.",
+        "Don't climb on carvings, sit on altars or touch Buddha images.",
+        "Women should not touch monks or hand things to them directly. Place an offering down, or give it to a man to pass on.",
+        "Ask before you photograph monks or people who are praying.",
+        "Don't fly drones. They are not allowed without a permit.",
+        "Speak quietly in the shrines, and don't point your feet at a Buddha image when you sit."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can I buy the Angkor Pass online?",
+      "a": "Yes. Angkor Enterprise, which runs the ticket office, sells passes online. Only buy from the official site: several look-alike sites charge more or sell nothing at all."
+    },
+    {
+      "q": "Do I need a guide?",
+      "a": "No, but a licensed guide brings the carvings and history to life, especially on your first day. Ask to see the guide's licence."
+    },
+    {
+      "q": "Is one day at Angkor enough?",
+      "a": "One day covers the three most famous temples: Angkor Wat, Bayon and Ta Prohm. Three days lets you see them without rushing and add Banteay Srei and the Grand Circuit."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Angkor Enterprise (official ticket office)",
+      "url": "https://www.angkorenterprise.gov.kh"
+    },
+    {
+      "name": "APSARA National Authority",
+      "url": "https://apsara.gov.kh"
+    },
+    {
+      "name": "UNESCO World Heritage: Angkor",
+      "url": "https://whc.unesco.org/en/list/668"
+    },
+    {
+      "name": "Ministry of Tourism, Cambodia",
+      "url": "https://www.tourismcambodia.org"
+    }
+  ]
+}

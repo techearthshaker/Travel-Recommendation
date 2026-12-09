@@ -1,0 +1,127 @@
+{
+  "slug": "banteay-srei",
+  "name": "Banteay Srei",
+  "altNames": ["Banteay Srey", "Citadel of Women", "pink temple"],
+  "destination": "siem-reap",
+  "tradition": "hindu",
+  "siteType": "temple",
+  "siteTypeLabel": "Temple",
+  "unesco": true,
+  "geo": {
+    "lat": 13.599,
+    "lng": 103.9628
+  },
+  "status": "draft",
+  "keywords": ["pink", "sandstone", "Shiva", "carving", "Kbal Spean", "Angkor"],
+  "summary": "A small 10th-century Hindu temple to Shiva in pink sandstone, with some of the finest carving anywhere in Angkor.",
+  "image": {
+    "src": "images/banteay-srei.jpg",
+    "alt": "Kneeling guardian statues with animal faces in front of the carved pink sandstone shrines of Banteay Srei",
+    "credit": "Pierre André Leclercq",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cambodge_Banteay_Srei_Temple_(2).jpg",
+    "width": 1280,
+    "height": 851
+  },
+  "overview": [
+    "Banteay Srei was consecrated in 967 CE and dedicated to Shiva. Unlike almost every other major temple at Angkor, it was not built by a king but by courtiers, among them Yajnavaraha, a royal adviser.",
+    "Its name is usually translated as \"Citadel of Women\", perhaps because the carving is so delicate that people said only women could have made it. The red sandstone turns pink and gold in low sun, and the lintels and pediments are carved as deeply and finely as wood.",
+    "The temple is small: the central shrines are less than human height at the doors. That scale, and the distance from Siem Reap, makes it feel very different from the great temples of the Small Circuit."
+  ],
+  "facts": {
+    "hours": {
+      "text": "About 7:30 to 17:30.",
+      "source": "https://www.angkorenterprise.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "ticket_price": {
+      "text": "Entry is included in the Angkor Pass. [See pass prices](../../destinations/siem-reap/#ticket-price). Tuk-tuk and taxi drivers usually charge extra for the trip out here.",
+      "source": "https://www.angkorenterprise.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "dress_code": {
+      "text": "Cover shoulders and knees, as at all Angkor temples.",
+      "source": "https://apsara.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "photo_rule": {
+      "text": "The inner sanctuary is roped off and seen from outside. Photos are fine from the paths.",
+      "source": "https://apsara.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "best_time": {
+      "text": "At opening time, before the tour groups, or in the late afternoon when the sandstone glows. Avoid late morning, when it is hottest and busiest.",
+      "source": "https://www.tourismcambodia.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "time_needed": {
+      "short": "1 hour (half a day with travel)",
+      "text": "About an hour at the temple. With the drive, allow half a day, or a full morning if you add Kbal Spean.",
+      "source": "https://www.tourismcambodia.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "getting_there": {
+      "text": "About 35 km north-east of Siem Reap, roughly 45 to 60 minutes by tuk-tuk or car on a paved road. It combines well with the river carvings at Kbal Spean, further north.",
+      "source": "https://www.tourismcambodia.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    }
+  },
+  "etiquette": [
+    "Cover shoulders and knees.",
+    "Don't touch the carvings: the soft sandstone wears easily, and the detail is what people come to see.",
+    "Stay outside the roped-off inner enclosure.",
+    "Keep your voice down: the temple is small and sound carries."
+  ],
+  "whatToSee": [
+    {
+      "title": "The pediments",
+      "text": "The triangular pediments over the doors tell stories from Hindu epics. Look for Shiva dancing, and the demon Ravana shaking Mount Kailash, Shiva's home."
+    },
+    {
+      "title": "The guardian figures",
+      "text": "The central shrines are guarded by kneeling figures with animal heads, and by devatas carved into niches on the towers. Many guardian statues are now replicas; the originals are in the National Museum in Phnom Penh."
+    },
+    {
+      "title": "The visitor centre",
+      "text": "The interpretation centre by the entrance explains the temple's history and conservation, and is a good shady first stop."
+    }
+  ],
+  "nearby": ["angkor-wat", "ta-prohm", "bayon"],
+  "tours": [],
+  "faq": [
+    {
+      "q": "Is Banteay Srei worth the trip?",
+      "a": "Yes, if you have more than one day. Its carvings are the finest at Angkor, and the trip through the countryside is part of the experience. On a single day, stay with Angkor Wat, Bayon and Ta Prohm."
+    },
+    {
+      "q": "Is Banteay Srei included in the Angkor Pass?",
+      "a": "Yes, as far as we know. Confirm with Angkor Enterprise when you buy your pass."
+    },
+    {
+      "q": "Why is Banteay Srei pink?",
+      "a": "It is built from red sandstone, which looks pink or golden depending on the light."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Angkor Enterprise (official ticket office)",
+      "url": "https://www.angkorenterprise.gov.kh"
+    },
+    {
+      "name": "APSARA National Authority",
+      "url": "https://apsara.gov.kh"
+    },
+    {
+      "name": "UNESCO World Heritage: Angkor",
+      "url": "https://whc.unesco.org/en/list/668"
+    }
+  ]
+}

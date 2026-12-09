@@ -1,0 +1,146 @@
+{
+  "slug": "angkor-wat",
+  "name": "Angkor Wat",
+  "altNames": ["Angkor Vat", "អង្គរវត្ត"],
+  "destination": "siem-reap",
+  "tradition": "multi-faith",
+  "siteType": "temple",
+  "siteTypeLabel": "Temple",
+  "unesco": true,
+  "geo": { "lat": 13.4125, "lng": 103.867 },
+  "status": "draft",
+  "keywords": ["sunrise", "Vishnu", "Suryavarman", "Bakan", "Khmer", "Angkor"],
+  "summary": "The largest temple of Angkor, built as a Hindu temple to Vishnu and used for Buddhist worship for centuries. Famous for sunrise over its five towers and nearly a kilometre of carved galleries.",
+  "image": {
+    "src": "images/angkor-wat.jpg",
+    "alt": "Angkor Wat temple reflected in a pond under a blue sky",
+    "credit": "Satdeep Gill",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_with_its_reflection_(cropped).jpg",
+    "width": 1000,
+    "height": 504
+  },
+  "overview": [
+    "Angkor Wat was built in the first half of the 12th century for King Suryavarman II, as a temple to the Hindu god Vishnu and, most likely, as the king's funerary temple. Its five towers stand for the peaks of Mount Meru, home of the gods, and its moat for the ocean that surrounds the world.",
+    "Unusually for a Khmer temple, it faces west, the direction associated with Vishnu and with death. That is why sunrise is seen from the front, with the towers in silhouette, and why the main facade glows in the late afternoon.",
+    "Over the following centuries Angkor Wat became a Buddhist temple, and it has never been abandoned. Monks still live nearby, and you will see Buddha images, incense and offerings inside. It is also on Cambodia's flag."
+  ],
+  "facts": {
+    "hours": {
+      "text": "About 5:00 to 17:30. The early opening is for sunrise. The upper level (Bakan) opens later and closes earlier than the rest of the temple.",
+      "source": "https://www.angkorenterprise.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "closure": {
+      "text": "The Bakan, the steep upper level, closes on Buddhist holy days, which follow the lunar calendar, usually four days a month. The rest of the temple stays open.",
+      "source": "https://apsara.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "ticket_price": {
+      "text": "Entry is included in the Angkor Pass (1, 3 or 7 days). There is no separate ticket. [See pass prices](../../destinations/siem-reap/#ticket-price).",
+      "source": "https://www.angkorenterprise.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "dress_code": {
+      "text": "Shoulders and knees must be covered, and this is strictly enforced at the entrance to the Bakan, where hats must also be removed. Children under 12 are not allowed up to the Bakan.",
+      "source": "https://apsara.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "photo_rule": {
+      "text": "Photos are fine for personal use. Ask before photographing monks or people at prayer. Drones are not allowed without a permit.",
+      "source": "https://apsara.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "best_time": {
+      "text": "Arrive by about 5:00 for sunrise, and stay afterwards: most of the sunrise crowd leaves by 7:00 for breakfast, which is the quietest time to explore. Late afternoon light is best on the west facade.",
+      "source": "https://www.tourismcambodia.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "time_needed": {
+      "short": "3 hours",
+      "text": "Two to three hours for the main temple. Allow half a day if you want to walk the whole gallery of bas-reliefs and climb to the Bakan.",
+      "source": "https://www.tourismcambodia.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "getting_there": {
+      "text": "About 6 km north of Siem Reap, around 20 minutes by tuk-tuk. Stop at the official ticket office on the way, unless you bought your pass online.",
+      "source": "https://www.tourismcambodia.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "accessibility": {
+      "text": "The causeway and lower galleries are mostly level, with some steps. The stairs to the Bakan are very steep, with a handrail. There is no step-free access to the upper levels.",
+      "source": "https://apsara.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    }
+  },
+  "etiquette": [
+    "Cover shoulders and knees. Bring a scarf or sarong if you are wearing a vest top.",
+    "Take off your hat inside the shrines and on the Bakan.",
+    "Don't climb on carvings or sit on the balustrades.",
+    "Women should not touch monks or hand things to them directly.",
+    "Ask before you photograph monks or people who are praying.",
+    "At sunrise, keep your voice down and your phone screen dim: people come here to watch in quiet."
+  ],
+  "whatToSee": [
+    {
+      "title": "Sunrise from the reflecting pools",
+      "text": "The classic view is from the north pool, on the left as you walk in along the causeway. The pool on the right is usually quieter. The sun rises behind the towers, so the best colour is often in the 20 minutes before sunrise."
+    },
+    {
+      "title": "The bas-relief galleries",
+      "text": "The outer gallery is lined with nearly 800 metres of carvings. Walk it anticlockwise to follow the stories in order: the Battle of Kurukshetra from the Mahabharata, Suryavarman II's army, heaven and hell, and the famous Churning of the Ocean of Milk on the east side."
+    },
+    {
+      "title": "The Bakan, the upper level",
+      "text": "The highest level, reached by very steep stairs, was once open only to the king and high priests. From the top you look down over the galleries and out across the moat to the forest. Expect a queue mid-morning."
+    },
+    {
+      "title": "Apsaras",
+      "text": "More than a thousand carved apsaras, the celestial dancers, decorate the walls. Look for the rare one showing her teeth, near the west entrance."
+    }
+  ],
+  "nearby": ["bayon", "ta-prohm", "banteay-srei"],
+  "tours": [
+    {
+      "partner": "getyourguide",
+      "offer": "angkor-sunrise-small-circuit",
+      "label": "Sunrise and small-circuit tour with a guide"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What time should I arrive for sunrise at Angkor Wat?",
+      "a": "Aim to be at the reflecting pools by about 5:00. Sunrise is between about 5:30 and 6:30 depending on the season, and the sky starts changing colour well before."
+    },
+    {
+      "q": "What should I wear to Angkor Wat?",
+      "a": "Clothes that cover your shoulders and knees, and shoes you can climb steep stairs in. The dress code is enforced at the Bakan, the upper level."
+    },
+    {
+      "q": "Is Angkor Wat Hindu or Buddhist?",
+      "a": "Both. It was built as a Hindu temple to Vishnu in the 12th century and gradually became a Buddhist temple. It is still an active place of Buddhist worship."
+    },
+    {
+      "q": "Do I need a separate ticket for Angkor Wat?",
+      "a": "No. Entry is included in the Angkor Pass, which covers all the main temples in the archaeological park."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Angkor Enterprise (official ticket office)",
+      "url": "https://www.angkorenterprise.gov.kh"
+    },
+    { "name": "APSARA National Authority", "url": "https://apsara.gov.kh" },
+    { "name": "UNESCO World Heritage: Angkor", "url": "https://whc.unesco.org/en/list/668" }
+  ]
+}
