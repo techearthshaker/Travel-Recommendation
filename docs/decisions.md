@@ -4,6 +4,13 @@ A short record of product and business decisions, newest first. Each one says wh
 why, and what it changes. When a decision is reversed, add a new entry rather than editing the old
 one.
 
+## 2026-12-09: Brand name is Threshold
+
+| Topic  | Decision                  | Why                                                                                                                                   | Follow-up                                                                                                                           |
+| ------ | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| Brand  | **Threshold**             | Crossing into a sacred place: fits every tradition and region on the roadmap. No travel guide or travel company found using the name. | Site, pages, emails and docs renamed. Run a trademark check for travel services before launch.                                      |
+| Domain | **Later**; not yet bought | threshold.com, threshold.travel and threshold.guide are taken                                                                         | Search the alternatives in [brand-names.md](brand-names.md), then [domain setup](setup/domain.md) and `content/site.json` `siteUrl` |
+
 ## 2026-12-09: Setup decisions before Phase 0 week 5
 
 | #   | Topic                  | Decision                                                   | Why                                                                                     | Follow-up                                                              |

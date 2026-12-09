@@ -3,13 +3,13 @@
 // so nobody is subscribed until they click the link in it. While no endpoint is set, the form stays
 // hidden.
 //
-// Conversion tracking: a "tb:track" event is dispatched on window. Analytics code can listen for it
+// Conversion tracking: a "threshold:track" event is dispatched on window. Analytics code can listen for it
 // once analytics is chosen; until then nothing is sent anywhere.
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 function track(name, props) {
-  window.dispatchEvent(new CustomEvent("tb:track", { detail: { name, ...props } }));
+  window.dispatchEvent(new CustomEvent("threshold:track", { detail: { name, ...props } }));
 }
 
 function setUp(box) {

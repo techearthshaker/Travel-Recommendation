@@ -1,5 +1,11 @@
 # Brand name proposals
 
+> **Chosen: Threshold** (2026-12-09, [decisions.md](decisions.md)). threshold.com, threshold.travel
+> and threshold.guide were taken on Porkbun, so the domain will be bought later. Domains to try:
+> gothreshold.com, visitthreshold.com, thresholdguide.com, thresholdguides.com,
+> thresholdtravel.com, thethreshold.travel, threshold.world, threshold.place. The site, pages,
+> emails and docs already use the new name. The proposals below are kept for the record.
+
 **Decision:** rebrand before launch ([decisions.md](decisions.md)). "TravelBloom" is the name of a
 widely copied course template, so many sites share it.
 

@@ -60,7 +60,7 @@ test.describe("with an email endpoint configured", () => {
     await page.goto("/sites/bayon/");
     await page.evaluate(() => {
       window.tracked = [];
-      window.addEventListener("tb:track", (e) => window.tracked.push(e.detail));
+      window.addEventListener("threshold:track", (e) => window.tracked.push(e.detail));
     });
   });
 

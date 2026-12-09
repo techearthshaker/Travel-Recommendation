@@ -1,5 +1,7 @@
 # TravelBloom: Can It Become a Business? Market and Revenue Research
 
+> Written when the project was called TravelBloom. It has since been renamed **Threshold** ([decisions.md](decisions.md)).
+
 _Prepared 9 December 2026_
 
 ## 1. Summary

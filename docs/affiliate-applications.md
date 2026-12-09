@@ -39,11 +39,11 @@ the account in a shared password manager, not in the repository.
 
 ## 3. What to write
 
-**Site name:** TravelBloom (update if the brand changes)
+**Site name:** Threshold
 
 **Site description (about 60 words):**
 
-> TravelBloom is a planning guide to the world's temples, pilgrimage routes and sacred heritage
+> Threshold is a planning guide to the world's temples, pilgrimage routes and sacred heritage
 > sites, starting with Southeast Asia and Japan. Each guide gives verified opening hours, ticket
 > prices, dress codes, etiquette and the best time to visit, with the date every fact was
 > checked. We recommend tours, passes and hotels that help visitors see these places well and

@@ -131,8 +131,8 @@ function layout({ title, description, canonical, prefix, draft, jsonLd, body, si
   <body class="guide-page">
     <nav class="navbar" aria-label="Main">
       <div class="logo">
-        <img src="${prefix}logo.png" alt="TravelBloom Logo" />
-        <span>TravelBloom</span>
+        <img src="${prefix}logo.png" alt="" />
+        <span>Threshold</span>
       </div>
       <ul class="nav-links">
         <li><a href="${prefix}index.html">Home</a></li>
@@ -354,7 +354,7 @@ ${toursSection(site, ctx.offers)}
     .join("")}</ul></section>`;
 
   return layout({
-    title: `${site.name}: hours, tickets, dress code and tips | TravelBloom`,
+    title: `${site.name}: hours, tickets, dress code and tips | Threshold`,
     description: site.summary,
     canonical,
     prefix,
@@ -476,7 +476,7 @@ ${(destination.sections ?? [])
   };
 
   return layout({
-    title: `${destination.title ?? destination.name} | TravelBloom`,
+    title: `${destination.title ?? destination.name} | Threshold`,
     description: destination.summary,
     canonical,
     prefix,
@@ -523,10 +523,10 @@ ${
         .join("")}</ul></section>`
     : ""
 }
-<p class="print-only">TravelBloom · ${escapeHtml(canonical)}</p>
+<p class="print-only">Threshold · ${escapeHtml(canonical)}</p>
 <script src="${prefix}print.js"></script>`;
   return layout({
-    title: `${checklist.title} | TravelBloom`,
+    title: `${checklist.title} | Threshold`,
     description: checklist.summary,
     canonical,
     prefix,
