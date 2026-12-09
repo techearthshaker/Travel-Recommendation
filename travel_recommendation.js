@@ -1,11 +1,14 @@
-const API_URL = "travel_recommendation_api.json";
+// Home page search (PRD B1): typo-tolerant search over search-index.json, built by
+// scripts/build-site.js from the site guides, destination hubs and the legacy demo data.
+import { search } from "./search.js";
 
 const searchInput = document.getElementById("searchInput");
 const searchBtn = document.getElementById("searchBtn");
 const clearBtn = document.getElementById("clearBtn");
+const resultDiv = document.getElementById("result");
 
-function escapeHtml(text) {
-  return String(text).replace(
+export function escapeHtml(text) {
+  return String(text ?? "").replace(
     /[&<>"']/g,
     (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[ch],
   );
@@ -20,59 +23,54 @@ function photoCredit(image) {
   </p>`;
 }
 
-function cardHtml(place) {
-  const { image } = place;
+function cardHtml(entry) {
+  const { image } = entry;
+  const badge = entry.draft ? '<span class="badge">Draft</span>' : "";
+  const link = entry.url
+    ? `<a class="visit" href="${escapeHtml(entry.url)}">${entry.type === "destination" ? "Plan your visit" : "Read the guide"}</a>`
+    : "";
   return `<div class="card">
-    <img src="${escapeHtml(image.src)}" alt="${escapeHtml(image.alt)}" width="500" height="300" loading="lazy" />
-    ${photoCredit(image)}
+    ${image ? `<img src="${escapeHtml(image.src)}" alt="${escapeHtml(image.alt)}" width="500" height="300" loading="lazy" />${photoCredit(image)}` : ""}
     <div class="inner">
-      <h3>${escapeHtml(place.name)}</h3>
-      <p>${escapeHtml(place.description)}</p>
-      <button type="button">Visit</button>
+      <h3>${escapeHtml(entry.name)}${badge}</h3>
+      <p>${escapeHtml(entry.summary)}</p>
+      ${link}
     </div>
   </div>`;
 }
 
-function showRecommended(data) {
-  const resultDiv = document.getElementById("result");
-  if (data.length === 0) {
-    resultDiv.innerHTML = "<p>No Recommendation Result</p>";
+let indexPromise;
+const loadIndex = () =>
+  (indexPromise ??= fetch("search-index.json").then((response) => {
+    if (!response.ok) throw new Error(`search index: HTTP ${response.status}`);
+    return response.json();
+  }));
+
+async function runSearch() {
+  const query = searchInput.value.trim();
+  if (!query) {
+    resultDiv.innerHTML =
+      "<p>Type a temple, city, country or tradition, such as “angkor” or “temples in kyoto”.</p>";
     return;
   }
-  const places = data.flatMap((item) => ("cities" in item ? item.cities : [item]));
-  resultDiv.innerHTML = places.map(cardHtml).join("");
+  try {
+    const results = search(await loadIndex(), query);
+    resultDiv.innerHTML = results.length
+      ? results.map(cardHtml).join("")
+      : `<p>No results for “${escapeHtml(query)}”. Try a site, a city or a country.</p>`;
+  } catch (error) {
+    console.error(error);
+    resultDiv.innerHTML = "<p>Search is not available right now. Please try again later.</p>";
+  }
 }
 
-// The search bar only exists on the home page; this script is also loaded by other pages.
 if (searchBtn && clearBtn) {
-  searchBtn.addEventListener("click", () => {
-    const query = searchInput.value;
-
-    fetch(API_URL)
-      .then((response) => response.json())
-      .then((data) => {
-        console.log("fetched data", data);
-        const _query = query.toLowerCase();
-        const recommended = [];
-        if (["beach", "beaches"].includes(_query)) {
-          recommended.push(...data.beaches);
-        } else if (["temple", "temples"].includes(_query)) {
-          recommended.push(...data.temples);
-        } else if (["country", "countries"].includes(_query)) {
-          recommended.push(...data.countries);
-        } else {
-          console.log("No recommend data");
-        }
-        showRecommended(recommended);
-      })
-      .catch((error) => {
-        console.error("Error fetching data:", error);
-      });
+  searchBtn.addEventListener("click", runSearch);
+  searchInput.addEventListener("keydown", (event) => {
+    if (event.key === "Enter") runSearch();
   });
-
   clearBtn.addEventListener("click", () => {
     searchInput.value = "";
-    const resultDiv = document.getElementById("result");
-    resultDiv.innerHTML = "Enter keywork like beaches, temples or countries";
+    resultDiv.innerHTML = "";
   });
 }

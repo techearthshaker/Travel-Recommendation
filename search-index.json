@@ -1,0 +1,580 @@
+[
+  {
+    "type": "site",
+    "name": "Angkor Wat",
+    "url": "sites/angkor-wat/",
+    "summary": "The largest temple of Angkor, built as a Hindu temple to Vishnu and used for Buddhist worship for centuries. Famous for sunrise over its five towers and nearly a kilometre of carved galleries.",
+    "image": {
+      "src": "images/angkor-wat.jpg",
+      "alt": "Angkor Wat temple reflected in a pond under a blue sky",
+      "credit": "Satdeep Gill",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_with_its_reflection_(cropped).jpg",
+      "width": 1000,
+      "height": 504
+    },
+    "draft": true,
+    "keywords": [
+      "Angkor Vat",
+      "អង្គរវត្ត",
+      "Siem Reap",
+      "Cambodia",
+      "Hindu and Buddhist",
+      "Temple",
+      "temple",
+      "sunrise",
+      "Vishnu",
+      "Suryavarman",
+      "Bakan",
+      "Khmer",
+      "Angkor"
+    ],
+    "tokens": {
+      "name": ["angkor", "temple"],
+      "keywords": [
+        "angkor",
+        "vat",
+        "អង",
+        "គរវត",
+        "ត",
+        "siem",
+        "reap",
+        "cambodia",
+        "hindu",
+        "buddhist",
+        "temple",
+        "sunrise",
+        "vishnu",
+        "suryavarman",
+        "bakan",
+        "khmer"
+      ],
+      "text": [
+        "largest",
+        "temple",
+        "angkor",
+        "built",
+        "as",
+        "hindu",
+        "vishnu",
+        "used",
+        "buddhist",
+        "worship",
+        "centurie",
+        "famou",
+        "sunrise",
+        "over",
+        "its",
+        "five",
+        "tower",
+        "nearly",
+        "kilometre",
+        "carved",
+        "gallerie"
+      ]
+    }
+  },
+  {
+    "type": "site",
+    "name": "Banteay Srei",
+    "url": "sites/banteay-srei/",
+    "summary": "A small 10th-century Hindu temple to Shiva in pink sandstone, with some of the finest carving anywhere in Angkor.",
+    "image": {
+      "src": "images/banteay-srei.jpg",
+      "alt": "Kneeling guardian statues with animal faces in front of the carved pink sandstone shrines of Banteay Srei",
+      "credit": "Pierre André Leclercq",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cambodge_Banteay_Srei_Temple_(2).jpg",
+      "width": 1280,
+      "height": 851
+    },
+    "draft": true,
+    "keywords": [
+      "Banteay Srey",
+      "Citadel of Women",
+      "pink temple",
+      "Siem Reap",
+      "Cambodia",
+      "Hindu",
+      "Temple",
+      "temple",
+      "pink",
+      "sandstone",
+      "Shiva",
+      "carving",
+      "Kbal Spean",
+      "Angkor"
+    ],
+    "tokens": {
+      "name": ["banteay", "srei"],
+      "keywords": [
+        "banteay",
+        "srey",
+        "citadel",
+        "women",
+        "pink",
+        "temple",
+        "siem",
+        "reap",
+        "cambodia",
+        "hindu",
+        "sandstone",
+        "shiva",
+        "carving",
+        "kbal",
+        "spean",
+        "angkor"
+      ],
+      "text": [
+        "small",
+        "10th",
+        "century",
+        "hindu",
+        "temple",
+        "shiva",
+        "pink",
+        "sandstone",
+        "with",
+        "some",
+        "finest",
+        "carving",
+        "anywhere",
+        "angkor"
+      ]
+    }
+  },
+  {
+    "type": "site",
+    "name": "Bayon",
+    "url": "sites/bayon/",
+    "summary": "The state temple at the heart of Angkor Thom, crowded with towers carved with huge, calm stone faces. Its bas-reliefs show daily life and battles in the Khmer Empire.",
+    "image": {
+      "src": "images/bayon.jpg",
+      "alt": "Two giant carved stone faces on the towers of the Bayon temple, seen in profile and from the front",
+      "credit": "Marcin Konsek",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016_Angkor,_Angkor_Thom,_Bajon_(47).jpg",
+      "width": 1280,
+      "height": 865
+    },
+    "draft": true,
+    "keywords": [
+      "Prasat Bayon",
+      "Bayon Temple",
+      "Siem Reap",
+      "Cambodia",
+      "Buddhist",
+      "Temple",
+      "temple",
+      "faces",
+      "Angkor Thom",
+      "Jayavarman",
+      "Avalokiteshvara",
+      "Angkor"
+    ],
+    "tokens": {
+      "name": ["bayon"],
+      "keywords": [
+        "prasat",
+        "bayon",
+        "temple",
+        "siem",
+        "reap",
+        "cambodia",
+        "buddhist",
+        "face",
+        "angkor",
+        "thom",
+        "jayavarman",
+        "avalokiteshvara"
+      ],
+      "text": [
+        "state",
+        "temple",
+        "heart",
+        "angkor",
+        "thom",
+        "crowded",
+        "with",
+        "tower",
+        "carved",
+        "huge",
+        "calm",
+        "stone",
+        "face",
+        "its",
+        "bas",
+        "relief",
+        "show",
+        "daily",
+        "life",
+        "battle",
+        "khmer",
+        "empire"
+      ]
+    }
+  },
+  {
+    "type": "site",
+    "name": "Ta Prohm",
+    "url": "sites/ta-prohm/",
+    "summary": "A great Buddhist monastery-temple left partly as the forest found it, with giant trees growing out of its galleries and towers.",
+    "image": {
+      "src": "images/ta-prohm.jpg",
+      "alt": "Moss-covered carved stone pediment at Ta Prohm showing a row of seated figures",
+      "credit": "Diego Delso",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ta_Phrom,_Angkor,_Camboya,_2013-08-16,_DD_14.JPG",
+      "width": 1280,
+      "height": 853
+    },
+    "draft": true,
+    "keywords": [
+      "Rajavihara",
+      "Tomb Raider temple",
+      "Siem Reap",
+      "Cambodia",
+      "Buddhist",
+      "Temple monastery",
+      "temple",
+      "tree",
+      "roots",
+      "jungle",
+      "Tomb Raider",
+      "Jayavarman",
+      "Angkor"
+    ],
+    "tokens": {
+      "name": ["ta", "prohm"],
+      "keywords": [
+        "rajavihara",
+        "tomb",
+        "raider",
+        "temple",
+        "siem",
+        "reap",
+        "cambodia",
+        "buddhist",
+        "monastery",
+        "tree",
+        "root",
+        "jungle",
+        "jayavarman",
+        "angkor"
+      ],
+      "text": [
+        "great",
+        "buddhist",
+        "monastery",
+        "temple",
+        "left",
+        "partly",
+        "as",
+        "forest",
+        "found",
+        "it",
+        "with",
+        "giant",
+        "tree",
+        "growing",
+        "out",
+        "its",
+        "gallerie",
+        "tower"
+      ]
+    }
+  },
+  {
+    "type": "destination",
+    "name": "Visiting Angkor from Siem Reap",
+    "url": "destinations/siem-reap/",
+    "summary": "How to plan a visit to the temples of Angkor: which pass to buy, how many days you need, how to get around and when to go.",
+    "image": {
+      "src": "images/angkor-thom-south-gate.jpg",
+      "alt": "Weathered carved deities on the South Gate tower of Angkor Thom",
+      "credit": "Olaf Tausch",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angkor_Thom_S%C3%BCdtor_15.jpg",
+      "width": 1280,
+      "height": 960
+    },
+    "draft": true,
+    "keywords": [
+      "Siem Reap",
+      "Cambodia",
+      "Angkor",
+      "Angkor Archaeological Park",
+      "Angkor pass",
+      "Khmer",
+      "temples",
+      "itinerary"
+    ],
+    "tokens": {
+      "name": ["angkor", "siem", "reap"],
+      "keywords": [
+        "siem",
+        "reap",
+        "cambodia",
+        "angkor",
+        "archaeological",
+        "park",
+        "pass",
+        "khmer",
+        "temple",
+        "itinerary"
+      ],
+      "text": [
+        "how",
+        "plan",
+        "temple",
+        "angkor",
+        "which",
+        "pass",
+        "buy",
+        "many",
+        "days",
+        "you",
+        "need",
+        "get",
+        "around",
+        "when",
+        "go"
+      ]
+    }
+  },
+  {
+    "type": "city",
+    "name": "Sydney, Australia",
+    "summary": "A vibrant city known for its iconic landmarks like the Sydney Opera House and Sydney Harbour Bridge.",
+    "image": {
+      "src": "images/sydney.jpg",
+      "alt": "Sydney Opera House lit up at night beside the harbour",
+      "credit": "Diliff",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_-_Dec_2008.jpg"
+    },
+    "keywords": ["Australia", "city", "country"],
+    "tokens": {
+      "name": ["sydney", "australia"],
+      "keywords": ["australia", "city", "country"],
+      "text": [
+        "vibrant",
+        "city",
+        "known",
+        "its",
+        "iconic",
+        "landmark",
+        "like",
+        "sydney",
+        "opera",
+        "house",
+        "harbour",
+        "bridge"
+      ]
+    }
+  },
+  {
+    "type": "city",
+    "name": "Melbourne, Australia",
+    "summary": "A cultural hub famous for its art, food, and diverse neighborhoods.",
+    "image": {
+      "src": "images/melbourne.jpg",
+      "alt": "Aerial view of Melbourne's city centre and the Yarra River",
+      "credit": "Diliff",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Melbourne_Skyline_from_Rialto_Crop_-_Nov_2008.jpg"
+    },
+    "keywords": ["Australia", "city", "country"],
+    "tokens": {
+      "name": ["melbourne", "australia"],
+      "keywords": ["australia", "city", "country"],
+      "text": ["cultural", "hub", "famou", "its", "art", "food", "diverse", "neighborhood"]
+    }
+  },
+  {
+    "type": "city",
+    "name": "Tokyo, Japan",
+    "summary": "A bustling metropolis blending tradition and modernity, famous for its cherry blossoms and rich culture.",
+    "image": {
+      "src": "images/tokyo.jpg",
+      "alt": "Tokyo skyline at night with Tokyo Tower lit in orange",
+      "credit": "David Kernan",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower,_Minato_City.jpg"
+    },
+    "keywords": ["Japan", "city", "country"],
+    "tokens": {
+      "name": ["tokyo", "japan"],
+      "keywords": ["japan", "city", "country"],
+      "text": [
+        "bustling",
+        "metropoli",
+        "blending",
+        "tradition",
+        "modernity",
+        "famou",
+        "its",
+        "cherry",
+        "blossom",
+        "rich",
+        "culture"
+      ]
+    }
+  },
+  {
+    "type": "city",
+    "name": "Kyoto, Japan",
+    "summary": "Known for its historic temples, gardens, and traditional tea houses.",
+    "image": {
+      "src": "images/kyoto.jpg",
+      "alt": "Founder's Hall of Higashi Hongan-ji temple in Kyoto reflected in a pond",
+      "credit": "Basile Morin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Founder%27s_Hall_gate_of_Higashi-Honganji_Temple,_with_water_reflection,_Kyoto,_Japan.jpg"
+    },
+    "keywords": ["Japan", "city", "country"],
+    "tokens": {
+      "name": ["kyoto", "japan"],
+      "keywords": ["japan", "city", "country"],
+      "text": ["known", "its", "historic", "temple", "garden", "traditional", "tea", "house"]
+    }
+  },
+  {
+    "type": "city",
+    "name": "Rio de Janeiro, Brazil",
+    "summary": "A lively city known for its stunning beaches, vibrant carnival celebrations, and iconic landmarks.",
+    "image": {
+      "src": "images/rio-de-janeiro.jpg",
+      "alt": "Sunset over Rio de Janeiro with Christ the Redeemer and Sugarloaf Mountain",
+      "credit": "Donatas Dabravolskas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boca_da_Ba%C3%ADa_de_Guanabara_e_orlas_artificiais_-_Parque_do_Flamengo,_Fortes_Hist%C3%B3ricos_de_Niter%C3%B3i,_Monumento_Natural_do_P%C3%A3o_de_A%C3%A7%C3%BAcar,_orla_mar%C3%ADtima_de_Copacabana_-_Rio_de_Janeiro_-_20240623064031.jpg"
+    },
+    "keywords": ["Brazil", "city", "country"],
+    "tokens": {
+      "name": ["rio", "de", "janeiro", "brazil"],
+      "keywords": ["brazil", "city", "country"],
+      "text": [
+        "lively",
+        "city",
+        "known",
+        "its",
+        "stunning",
+        "beach",
+        "vibrant",
+        "carnival",
+        "celebration",
+        "iconic",
+        "landmark"
+      ]
+    }
+  },
+  {
+    "type": "city",
+    "name": "São Paulo, Brazil",
+    "summary": "The financial hub with diverse culture, arts, and a vibrant nightlife.",
+    "image": {
+      "src": "images/sao-paulo.jpg",
+      "alt": "Facade of the Conjunto Nacional building on Avenida Paulista, São Paulo",
+      "credit": "Wilfredo Rodríguez (Wilfredor)",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Facade_of_the_Conjunto_Nacional_cropped_version.jpg"
+    },
+    "keywords": ["Brazil", "city", "country"],
+    "tokens": {
+      "name": ["sao", "paulo", "brazil"],
+      "keywords": ["brazil", "city", "country"],
+      "text": ["financial", "hub", "with", "diverse", "culture", "arts", "vibrant", "nightlife"]
+    }
+  },
+  {
+    "type": "site",
+    "name": "Taj Mahal, India",
+    "summary": "An iconic symbol of love and a masterpiece of Mughal architecture.",
+    "image": {
+      "src": "images/taj-mahal.jpg",
+      "alt": "The Taj Mahal framed by a red sandstone archway",
+      "credit": "Diego Delso",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Taj_Mahal-Agra_India0023.JPG"
+    },
+    "keywords": ["temple"],
+    "tokens": {
+      "name": ["taj", "mahal", "india"],
+      "keywords": ["temple"],
+      "text": ["iconic", "symbol", "love", "masterpiece", "mughal", "architecture"]
+    }
+  },
+  {
+    "type": "beach",
+    "name": "Bora Bora, French Polynesia",
+    "summary": "An island known for its stunning turquoise waters and luxurious overwater bungalows.",
+    "image": {
+      "src": "images/bora-bora.jpg",
+      "alt": "Mount Otemanu rising above the turquoise lagoon of Bora Bora",
+      "credit": "rachel_thecat",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bora_Bora_-_Mt_Otemanu.jpg"
+    },
+    "keywords": ["beach"],
+    "tokens": {
+      "name": ["bora", "french", "polynesia"],
+      "keywords": ["beach"],
+      "text": [
+        "island",
+        "known",
+        "its",
+        "stunning",
+        "turquoise",
+        "water",
+        "luxuriou",
+        "overwater",
+        "bungalow"
+      ]
+    }
+  },
+  {
+    "type": "beach",
+    "name": "Copacabana Beach, Brazil",
+    "summary": "A famous beach in Rio de Janeiro, Brazil, with a vibrant atmosphere and scenic views.",
+    "image": {
+      "src": "images/copacabana.jpg",
+      "alt": "Palm trees above the wave-patterned promenade of Copacabana Beach",
+      "credit": "Donatas Dabravolskas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Top_Down_View_of_Copacabana_Mosaic_and_Palm_Trees_3.jpg"
+    },
+    "keywords": ["beach"],
+    "tokens": {
+      "name": ["copacabana", "beach", "brazil"],
+      "keywords": ["beach"],
+      "text": [
+        "famou",
+        "beach",
+        "rio",
+        "de",
+        "janeiro",
+        "brazil",
+        "with",
+        "vibrant",
+        "atmosphere",
+        "scenic",
+        "view"
+      ]
+    }
+  }
+]

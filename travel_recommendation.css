@@ -449,3 +449,330 @@ body::before {
   margin-top: 1.75rem;
   margin-bottom: 0.5rem;
 }
+
+/* Site guides and destination hubs */
+.guide-page::before {
+  display: none;
+}
+
+.guide-page {
+  background: #f7f4ee;
+  color: #222;
+}
+
+.guide-page .site-footer a {
+  color: #2c3e50;
+  text-shadow: none;
+}
+
+.draft-banner {
+  padding: 0.75rem 1.25rem;
+  background: #fff4d6;
+  border-bottom: 1px solid #e0c36a;
+  text-align: center;
+}
+
+.guide {
+  width: 100%;
+  max-width: 52rem;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 3rem;
+  line-height: 1.65;
+}
+
+.guide h2 {
+  margin: 2rem 0 0.6rem;
+  font-size: 1.5rem;
+}
+
+.guide h3 {
+  margin: 1.25rem 0 0.4rem;
+  font-size: 1.1rem;
+}
+
+.guide p,
+.guide ul {
+  margin-bottom: 0.75rem;
+}
+
+.guide ul {
+  padding-left: 1.4rem;
+}
+
+.guide a {
+  color: #0b6e4f;
+}
+
+.breadcrumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  padding: 0;
+  list-style: none;
+  font-size: 0.9rem;
+}
+
+.breadcrumbs li + li::before {
+  content: "›";
+  margin-right: 0.4rem;
+  color: #777;
+}
+
+.guide-header {
+  margin: 1rem 0;
+}
+
+.guide-kicker {
+  color: #0b6e4f;
+  font-size: 0.85rem;
+  font-weight: bold;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.guide-header h1 {
+  margin: 0.25rem 0 0.5rem;
+  font-size: 2.4rem;
+  line-height: 1.15;
+}
+
+.guide-summary {
+  font-size: 1.15rem;
+}
+
+.guide-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.guide-photo .photo-credit {
+  margin-top: 0.3rem;
+  color: #555;
+  font-size: 0.8rem;
+}
+
+.toc ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  margin: 1.25rem 0 0;
+  padding: 0.9rem 1rem;
+  list-style: none;
+  background: #fff;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+.fact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.fact {
+  padding: 1rem 1.1rem;
+  background: #fff;
+  border-radius: 8px;
+  border-left: 4px solid #0b6e4f;
+}
+
+.fact h2 {
+  margin-top: 0;
+  font-size: 1.15rem;
+}
+
+.fact-meta {
+  color: #555;
+  font-size: 0.85rem;
+}
+
+.fact-unverified {
+  color: #8a5a00;
+}
+
+.fact:has(.fact-unverified) {
+  border-left-color: #e0a800;
+}
+
+.site-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.site-filters button {
+  padding: 0.4rem 0.9rem;
+  border: 1px solid #0b6e4f;
+  border-radius: 999px;
+  background: #fff;
+  color: #0b6e4f;
+  cursor: pointer;
+}
+
+.site-filters button[aria-pressed="true"] {
+  background: #0b6e4f;
+  color: #fff;
+}
+
+.guide .site-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+  gap: 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.site-card {
+  overflow: hidden;
+  background: #fff;
+  border-radius: 8px;
+}
+
+.site-card a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.site-card img {
+  display: block;
+  width: 100%;
+  height: 9rem;
+  object-fit: cover;
+}
+
+.site-card h3,
+.site-card p {
+  margin-left: 0.9rem;
+  margin-right: 0.9rem;
+}
+
+.site-map svg {
+  width: 100%;
+  height: auto;
+  background: #e9efe6;
+  border-radius: 8px;
+}
+
+.site-map circle {
+  fill: #0b6e4f;
+}
+
+.site-map text {
+  font-size: 14px;
+  fill: #222;
+}
+
+.site-map figcaption,
+.sources {
+  color: #555;
+  font-size: 0.85rem;
+}
+
+/* Home page search results */
+.card .badge {
+  display: inline-block;
+  margin-left: 0.4rem;
+  padding: 0 0.4rem;
+  border-radius: 4px;
+  background: #fff4d6;
+  color: #8a5a00;
+  font-size: 0.75rem;
+  vertical-align: middle;
+}
+
+.card a.visit {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 8px 16px;
+  border-radius: 4px;
+  background: #16a085;
+  color: #fff;
+  text-decoration: none;
+}
+
+/* Small screens: let the navbar wrap instead of running off the edge */
+@media (max-width: 720px) {
+  .navbar {
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    padding: 12px 16px;
+  }
+
+  .logo {
+    font-size: 20px;
+  }
+
+  .nav-links li {
+    margin-right: 14px;
+  }
+
+  .search-bar {
+    width: 100%;
+  }
+
+  .search-bar input {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .guide-header h1 {
+    font-size: 1.9rem;
+  }
+
+  .container {
+    flex-direction: column;
+  }
+
+  .introduction {
+    padding: 32px 20px;
+  }
+
+  .hero-text h1 {
+    font-size: 40px;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 500px;
+  }
+
+  .card img {
+    height: 200px;
+  }
+
+  .contact-us {
+    flex-direction: column;
+    padding: 24px 16px;
+  }
+
+  .left {
+    padding-left: 0;
+  }
+
+  .left h1 {
+    font-size: 2.5rem;
+  }
+
+  .left p {
+    margin: 12px 0 20px;
+  }
+
+  .right form {
+    margin-right: 0;
+  }
+
+  .social-media {
+    position: static;
+    display: flex;
+    justify-content: center;
+    transform: none;
+  }
+
+  .social-media a {
+    margin: 0 4px;
+  }
+}

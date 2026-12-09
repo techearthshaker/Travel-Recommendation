@@ -1,0 +1,124 @@
+{
+  "slug": "ta-prohm",
+  "name": "Ta Prohm",
+  "altNames": ["Rajavihara", "Tomb Raider temple"],
+  "destination": "siem-reap",
+  "tradition": "buddhist",
+  "siteType": "monastery",
+  "siteTypeLabel": "Temple monastery",
+  "unesco": true,
+  "geo": { "lat": 13.435, "lng": 103.889 },
+  "status": "draft",
+  "keywords": ["tree", "roots", "jungle", "Tomb Raider", "Jayavarman", "Angkor"],
+  "summary": "A great Buddhist monastery-temple left partly as the forest found it, with giant trees growing out of its galleries and towers.",
+  "image": {
+    "src": "images/ta-prohm.jpg",
+    "alt": "Moss-covered carved stone pediment at Ta Prohm showing a row of seated figures",
+    "credit": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ta_Phrom,_Angkor,_Camboya,_2013-08-16,_DD_14.JPG",
+    "width": 1280,
+    "height": 853
+  },
+  "overview": [
+    "Ta Prohm was founded in the late 12th century by King Jayavarman VII as a Buddhist monastery and university, dedicated to his mother. An inscription found at the site describes thousands of people who lived and worked to support it.",
+    "When the French began clearing Angkor in the early 20th century, they chose to leave Ta Prohm largely as they found it, with silk-cotton and strangler fig trees growing through the stones. It shows how all of Angkor looked when Europeans first saw it.",
+    "Today the trees are both the attraction and the threat. A long conservation project, run by APSARA with the Archaeological Survey of India, stabilises walls and trees together, so you will see scaffolding and closed areas."
+  ],
+  "facts": {
+    "hours": {
+      "text": "About 7:30 to 17:30.",
+      "source": "https://www.angkorenterprise.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "ticket_price": {
+      "text": "Entry is included in the Angkor Pass. [See pass prices](../../destinations/siem-reap/#ticket-price).",
+      "source": "https://www.angkorenterprise.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "dress_code": {
+      "text": "Cover shoulders and knees, as at all Angkor temples.",
+      "source": "https://apsara.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "photo_rule": {
+      "text": "Stay on the wooden walkways and behind the ropes, even for photos. The most famous trees have short queues for pictures at busy times.",
+      "source": "https://apsara.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "best_time": {
+      "text": "Right at opening time, before the groups arrive, or in the last hour before closing. The forest canopy keeps it shadier than other temples during the day.",
+      "source": "https://www.tourismcambodia.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "time_needed": {
+      "short": "1–1.5 hours",
+      "text": "One to one and a half hours.",
+      "source": "https://www.tourismcambodia.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "getting_there": {
+      "text": "About 1 km east of Angkor Thom's Victory Gate, on the Small Circuit. Most visitors enter from the west and leave from the east, where their driver waits.",
+      "source": "https://www.tourismcambodia.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "accessibility": {
+      "text": "Raised wooden walkways cover the main route, with steps between levels. Ground is uneven and passages are narrow, with fallen stones in many places.",
+      "source": "https://apsara.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    }
+  },
+  "etiquette": [
+    "Cover shoulders and knees.",
+    "Never climb on tree roots or fallen stones. They damage the temple, and several are unstable.",
+    "Stay behind the ropes around conservation areas.",
+    "Take turns for photos at the famous trees, and step aside when you are done."
+  ],
+  "whatToSee": [
+    {
+      "title": "The great trees",
+      "text": "The silk-cotton tree whose roots pour over a doorway near the east side is the most photographed. Several others wrap around galleries and towers along the main route."
+    },
+    {
+      "title": "Carved devatas and pediments",
+      "text": "Look up as well as at the trees: many walls still carry fine carvings of devatas, the female guardian deities, and moss-covered pediments with Buddhist scenes."
+    },
+    {
+      "title": "The Hall of Dancers",
+      "text": "Near the east entrance, a hall with carved dancers on its walls was probably used for ceremonies and performances."
+    }
+  ],
+  "nearby": ["bayon", "angkor-wat", "banteay-srei"],
+  "tours": [],
+  "faq": [
+    {
+      "q": "Is Ta Prohm the Tomb Raider temple?",
+      "a": "Yes. Scenes from the film Lara Croft: Tomb Raider (2001) were shot at Ta Prohm, and many people still know it by that name."
+    },
+    {
+      "q": "Why are there trees growing on Ta Prohm?",
+      "a": "It was deliberately left partly unrestored in the early 20th century to show how the jungle had taken over Angkor. Conservation teams now look after the trees and the stones together."
+    },
+    {
+      "q": "When is Ta Prohm least crowded?",
+      "a": "At opening time and in the last hour before closing. Mid-morning, when tours arrive from Angkor Wat and Bayon, is the busiest."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Angkor Enterprise (official ticket office)",
+      "url": "https://www.angkorenterprise.gov.kh"
+    },
+    { "name": "APSARA National Authority", "url": "https://apsara.gov.kh" },
+    { "name": "UNESCO World Heritage: Angkor", "url": "https://whc.unesco.org/en/list/668" }
+  ]
+}

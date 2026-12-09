@@ -5,16 +5,21 @@ export default [
   { ignores: ["node_modules/", "test-results/", "playwright-report/"] },
   js.configs.recommended,
   {
-    files: ["travel_recommendation.js", "contact.js"],
+    files: ["contact.js", "hub.js"],
     languageOptions: { sourceType: "script", globals: globals.browser },
   },
   {
-    files: ["go/**/*.js"],
+    files: ["go/**/*.js", "travel_recommendation.js", "search.js"],
     languageOptions: { sourceType: "module", globals: globals.browser },
   },
   {
     files: ["*.config.js", "eslint.config.js", "tests/**/*.js", "scripts/**/*.js"],
     languageOptions: { globals: globals.node },
+  },
+  {
+    // Playwright specs run in Node, but page.evaluate() callbacks run in the browser.
+    files: ["tests/**/*.spec.js"],
+    languageOptions: { globals: { ...globals.node, ...globals.browser } },
   },
   {
     rules: {

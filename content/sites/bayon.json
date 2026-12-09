@@ -1,0 +1,118 @@
+{
+  "slug": "bayon",
+  "name": "Bayon",
+  "altNames": ["Prasat Bayon", "Bayon Temple"],
+  "destination": "siem-reap",
+  "tradition": "buddhist",
+  "siteType": "temple",
+  "siteTypeLabel": "Temple",
+  "unesco": true,
+  "geo": { "lat": 13.4412, "lng": 103.8589 },
+  "status": "draft",
+  "keywords": ["faces", "Angkor Thom", "Jayavarman", "Avalokiteshvara", "Angkor"],
+  "summary": "The state temple at the heart of Angkor Thom, crowded with towers carved with huge, calm stone faces. Its bas-reliefs show daily life and battles in the Khmer Empire.",
+  "image": {
+    "src": "images/bayon.jpg",
+    "alt": "Two giant carved stone faces on the towers of the Bayon temple, seen in profile and from the front",
+    "credit": "Marcin Konsek",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016_Angkor,_Angkor_Thom,_Bajon_(47).jpg",
+    "width": 1280,
+    "height": 865
+  },
+  "overview": [
+    "Bayon stands at the exact centre of Angkor Thom, the walled royal city built by King Jayavarman VII in the late 12th and early 13th centuries. Jayavarman was a Mahayana Buddhist, and Bayon was his state temple.",
+    "Its towers are carved with more than 200 serene faces, looking out in every direction. Who they show is still debated: the bodhisattva of compassion, Avalokiteshvara, or the king himself, or both at once.",
+    "After Jayavarman's death, later kings changed the temple to fit Hindu and then Theravada Buddhist worship, so you will find altered carvings and several layers of history in one building."
+  ],
+  "facts": {
+    "hours": {
+      "text": "About 7:30 to 17:30.",
+      "source": "https://www.angkorenterprise.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "ticket_price": {
+      "text": "Entry is included in the Angkor Pass. [See pass prices](../../destinations/siem-reap/#ticket-price).",
+      "source": "https://www.angkorenterprise.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "dress_code": {
+      "text": "Cover shoulders and knees, as at all Angkor temples. Take your hat off at the shrines on the upper terrace.",
+      "source": "https://apsara.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "best_time": {
+      "text": "Early morning, before the tour groups arrive from Angkor Wat at about 9:00, or late afternoon. The faces look their best in low, side-on light.",
+      "source": "https://www.tourismcambodia.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "time_needed": {
+      "short": "1–1.5 hours",
+      "text": "One to one and a half hours for Bayon. Allow half a day for Angkor Thom, including the Baphuon and the royal terraces.",
+      "source": "https://www.tourismcambodia.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "getting_there": {
+      "text": "About 1.5 km north of Angkor Wat, through the South Gate of Angkor Thom. Most tuk-tuk drivers drop you at the South Gate for photos, then at Bayon.",
+      "source": "https://www.tourismcambodia.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "accessibility": {
+      "text": "The upper terrace is reached by steep, uneven stone stairs. The outer bas-relief gallery is at ground level.",
+      "source": "https://apsara.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    }
+  },
+  "etiquette": [
+    "Cover shoulders and knees.",
+    "There are active shrines inside: don't step over offerings, and ask before photographing people at prayer.",
+    "Don't climb on the towers or lean on the carved faces.",
+    "Be patient on the narrow upper terrace: it gets crowded, and people take turns for photos."
+  ],
+  "whatToSee": [
+    {
+      "title": "The upper terrace and the faces",
+      "text": "Climb to the upper terrace to stand among the face towers. Walk all the way round: the faces change mood with the light and the angle."
+    },
+    {
+      "title": "The outer bas-reliefs",
+      "text": "Unlike Angkor Wat's myths, many of Bayon's carvings show everyday life: markets, cooking, cockfights, fishing on the Tonle Sap lake, and a naval battle against the Cham. Start on the east side and walk clockwise."
+    },
+    {
+      "title": "The rest of Angkor Thom",
+      "text": "Walk north from Bayon to the Baphuon, a huge temple-mountain with a reclining Buddha built into its west side, then to the Terrace of the Elephants and the Terrace of the Leper King."
+    }
+  ],
+  "nearby": ["angkor-wat", "ta-prohm", "banteay-srei"],
+  "tours": [],
+  "faq": [
+    {
+      "q": "How many faces are there at Bayon?",
+      "a": "More than 200, on around 40 to 50 surviving towers. Sources give different totals, because some towers have collapsed and some faces are damaged."
+    },
+    {
+      "q": "Who are the faces at Bayon?",
+      "a": "Scholars disagree. The main ideas are that they show Avalokiteshvara, the bodhisattva of compassion, or King Jayavarman VII, or the king as the bodhisattva."
+    },
+    {
+      "q": "Is Bayon inside Angkor Thom?",
+      "a": "Yes. Bayon is at the centre of Angkor Thom, the walled city about 1.5 km north of Angkor Wat."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Angkor Enterprise (official ticket office)",
+      "url": "https://www.angkorenterprise.gov.kh"
+    },
+    { "name": "APSARA National Authority", "url": "https://apsara.gov.kh" },
+    { "name": "UNESCO World Heritage: Angkor", "url": "https://whc.unesco.org/en/list/668" }
+  ]
+}
