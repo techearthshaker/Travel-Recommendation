@@ -1,6 +1,11 @@
 import { test, expect } from "@playwright/test";
+import { readFileSync, readdirSync } from "node:fs";
 
-const guides = ["angkor-wat", "bayon", "ta-prohm", "banteay-srei"];
+const sites = readdirSync("content/sites").map((f) =>
+  JSON.parse(readFileSync(`content/sites/${f}`, "utf8")),
+);
+
+const guides = sites.map((s) => s.slug);
 
 for (const slug of guides) {
   test(`/sites/${slug}/ has every guide section and no console errors`, async ({ page }) => {
@@ -52,13 +57,18 @@ test("guide links lead to the hub and to nearby guides", async ({ page }) => {
 test("the hub lists every site, filters by tradition and maps them", async ({ page }) => {
   await page.goto("/destinations/siem-reap/");
   const cards = page.locator(".site-card");
-  await expect(cards).toHaveCount(4);
+  const hub = sites.filter((s) => s.destination === "siem-reap");
+  const hindu = hub
+    .filter((s) => s.tradition === "hindu")
+    .map((s) => s.name)
+    .sort();
+  await expect(cards).toHaveCount(hub.length);
   await page.getByRole("button", { name: "Hindu", exact: true }).click();
-  await expect(page.locator(".site-card:visible")).toHaveCount(1);
-  await expect(page.locator(".site-card:visible h3")).toHaveText("Banteay Srei");
+  await expect(page.locator(".site-card:visible")).toHaveCount(hindu.length);
+  expect((await page.locator(".site-card:visible h3").allTextContents()).sort()).toEqual(hindu);
   await page.getByRole("button", { name: "All" }).click();
-  await expect(page.locator(".site-card:visible")).toHaveCount(4);
-  await expect(page.locator(".site-map circle")).toHaveCount(4);
+  await expect(page.locator(".site-card:visible")).toHaveCount(hub.length);
+  await expect(page.locator(".site-map circle")).toHaveCount(hub.length);
 });
 
 test("home search finds guides with a typo and links to them", async ({ page }) => {

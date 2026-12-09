@@ -1,0 +1,127 @@
+{
+  "slug": "preah-khan",
+  "name": "Preah Khan",
+  "altNames": ["Prah Khan", "Nagara Jayasri"],
+  "destination": "siem-reap",
+  "tradition": "buddhist",
+  "siteType": "monastery",
+  "siteTypeLabel": "Temple monastery",
+  "unesco": true,
+  "geo": {
+    "lat": 13.4622,
+    "lng": 103.8716
+  },
+  "status": "draft",
+  "keywords": ["Jayavarman", "Grand Circuit", "Hall of Dancers", "sacred sword", "Angkor"],
+  "summary": "A vast, half-ruined Buddhist monastery-temple of long vaulted corridors, carved doorways and trees, much quieter than Ta Prohm.",
+  "image": {
+    "src": "images/preah-khan.jpg",
+    "alt": "Stone causeway lined with carved figures leading to the entrance gate of Preah Khan",
+    "credit": "Satdeep Gill",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Entrance_to_the_Preah_Khan_temple,_Angkor,_Cambodia.jpg",
+    "width": 1280,
+    "height": 0
+  },
+  "overview": [
+    "Preah Khan was built in the late 12th century by King Jayavarman VII, on the site of a victory over the Cham, and dedicated to his father. Its name means \"sacred sword\". Like Ta Prohm, it was a Buddhist monastery and a centre of learning, with a large community living and working within its walls.",
+    "The temple is a maze of corridors on one long east–west axis, with Buddhist, Shiva and Vishnu shrines off to the sides. Parts are collapsed and overgrown, which gives it much of the atmosphere of Ta Prohm with far fewer people.",
+    "A conservation project has stabilised the main buildings while leaving many trees in place, so some areas are roped off."
+  ],
+  "facts": {
+    "hours": {
+      "text": "About 7:30 to 17:30.",
+      "source": "https://www.angkorenterprise.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "ticket_price": {
+      "text": "Entry is included in the Angkor Pass. [See pass prices](../../destinations/siem-reap/#ticket-price).",
+      "source": "https://www.angkorenterprise.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "dress_code": {
+      "text": "Cover shoulders and knees, as at all Angkor temples.",
+      "source": "https://apsara.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "best_time": {
+      "text": "Early morning or late afternoon, when the light comes low through the corridors. It is rarely crowded at any time.",
+      "source": "https://www.tourismcambodia.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "time_needed": {
+      "short": "1–1.5 hours",
+      "text": "One to one and a half hours to walk the main axis and some side corridors.",
+      "source": "https://www.tourismcambodia.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "getting_there": {
+      "text": "About 2 km north of Angkor Thom, on the Grand Circuit. Many drivers drop visitors at the west entrance and wait at the east, so you walk straight through.",
+      "source": "https://www.tourismcambodia.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "accessibility": {
+      "text": "Uneven stone floors, high thresholds in every doorway and fallen blocks. Not suitable for wheelchairs.",
+      "source": "https://apsara.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    }
+  },
+  "etiquette": [
+    "Cover shoulders and knees.",
+    "Don't climb on fallen stones or tree roots.",
+    "Stay behind ropes around unstable areas.",
+    "There may be small active shrines: leave offerings undisturbed."
+  ],
+  "whatToSee": [
+    {
+      "title": "The central axis",
+      "text": "Walk from the west gate to the east, through doorway after doorway that shrinks toward the central stupa. The light at each end is beautiful in the early morning."
+    },
+    {
+      "title": "The two-storey building",
+      "text": "North-east of the centre stands a building with round columns on two levels, unique at Angkor. Its purpose is unknown; one idea is that it held a sacred relic."
+    },
+    {
+      "title": "The Hall of Dancers",
+      "text": "A hall near the east entrance is carved with rows of dancing apsaras above its doorways."
+    },
+    {
+      "title": "Garudas on the outer wall",
+      "text": "The outer wall is decorated with huge carved garudas, the bird-mount of Vishnu, holding nagas."
+    }
+  ],
+  "nearby": ["neak-pean", "ta-prohm", "bayon"],
+  "tours": [],
+  "faq": [
+    {
+      "q": "Is Preah Khan worth visiting if I've seen Ta Prohm?",
+      "a": "Yes. It has a similar mix of ruins and trees, but it's larger and much quieter, and its long corridors give it a different feel."
+    },
+    {
+      "q": "How long does Preah Khan take?",
+      "a": "About an hour to an hour and a half to walk the main axis and look into the side corridors."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Angkor Enterprise (official ticket office)",
+      "url": "https://www.angkorenterprise.gov.kh"
+    },
+    {
+      "name": "APSARA National Authority",
+      "url": "https://apsara.gov.kh"
+    },
+    {
+      "name": "UNESCO World Heritage: Angkor",
+      "url": "https://whc.unesco.org/en/list/668"
+    }
+  ]
+}

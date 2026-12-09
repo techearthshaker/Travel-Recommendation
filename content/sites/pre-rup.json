@@ -1,0 +1,122 @@
+{
+  "slug": "pre-rup",
+  "name": "Pre Rup",
+  "altNames": ["Prerup"],
+  "destination": "siem-reap",
+  "tradition": "hindu",
+  "siteType": "temple",
+  "siteTypeLabel": "Temple-mountain",
+  "unesco": true,
+  "geo": {
+    "lat": 13.435,
+    "lng": 103.9216
+  },
+  "status": "draft",
+  "keywords": ["sunset", "brick", "Rajendravarman", "Shiva", "Grand Circuit", "Angkor"],
+  "summary": "A 10th-century Hindu temple-mountain of warm brick and laterite on the Grand Circuit, and a quieter alternative to Phnom Bakheng at sunset.",
+  "image": {
+    "src": "images/pre-rup.jpg",
+    "alt": "The brick towers of Pre Rup temple rising above its laterite terraces",
+    "credit": "Marcin Konsek",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016_Angkor,_Pre_Rup_(01).jpg",
+    "width": 1280,
+    "height": 0
+  },
+  "overview": [
+    "Pre Rup was consecrated in the early 960s by King Rajendravarman II as his state temple, dedicated to Shiva. It is built of brick and laterite, which glow red and orange in the late afternoon.",
+    "Its name is often translated as \"turning the body\", from a belief that funerals were held here, with the body's outline turned in the ashes. Historians aren't sure this is true.",
+    "Five brick towers stand on top of a stepped pyramid, with views across the rice fields to the East Mebon."
+  ],
+  "facts": {
+    "hours": {
+      "text": "About 5:00 to 19:00, later than most temples, so you can stay for sunset.",
+      "source": "https://www.angkorenterprise.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "ticket_price": {
+      "text": "Entry is included in the Angkor Pass. [See pass prices](../../destinations/siem-reap/#ticket-price).",
+      "source": "https://www.angkorenterprise.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "dress_code": {
+      "text": "Cover shoulders and knees, as at all Angkor temples.",
+      "source": "https://apsara.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "best_time": {
+      "text": "Late afternoon to sunset, when the brick glows. It is popular at sunset but less crowded than Phnom Bakheng.",
+      "source": "https://www.tourismcambodia.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "time_needed": {
+      "short": "45 minutes–1 hour",
+      "text": "About 45 minutes to an hour; longer if you stay for sunset.",
+      "source": "https://www.tourismcambodia.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "getting_there": {
+      "text": "On the Grand Circuit, about 1 km south of the East Mebon and near Srah Srang.",
+      "source": "https://www.tourismcambodia.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "accessibility": {
+      "text": "Steep, narrow steps to the upper terraces. The lower enclosure is reached by a few steps.",
+      "source": "https://apsara.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    }
+  },
+  "etiquette": [
+    "Cover shoulders and knees.",
+    "Use the steps on the east side and take care: they are steep.",
+    "Don't sit on carvings or the edges of the towers."
+  ],
+  "whatToSee": [
+    {
+      "title": "Sunset from the top",
+      "text": "Climb to the upper terrace and face west: the sun sets over the forest and rice fields."
+    },
+    {
+      "title": "The brick towers",
+      "text": "Look closely at the towers for remains of the lime stucco that once covered and decorated the brick."
+    },
+    {
+      "title": "The East Mebon",
+      "text": "The similar temple to the north once stood on an island in a huge reservoir, now dry."
+    }
+  ],
+  "nearby": ["neak-pean", "ta-prohm", "preah-khan"],
+  "tours": [],
+  "faq": [
+    {
+      "q": "Is Pre Rup better than Phnom Bakheng for sunset?",
+      "a": "It's usually less crowded, with no limit on numbers, and the brick looks beautiful in the late light. Phnom Bakheng has the view toward Angkor Wat."
+    },
+    {
+      "q": "What does Pre Rup mean?",
+      "a": "It is often translated as \"turning the body\", linked to cremation rites, but historians are not certain."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Angkor Enterprise (official ticket office)",
+      "url": "https://www.angkorenterprise.gov.kh"
+    },
+    {
+      "name": "APSARA National Authority",
+      "url": "https://apsara.gov.kh"
+    },
+    {
+      "name": "UNESCO World Heritage: Angkor",
+      "url": "https://whc.unesco.org/en/list/668"
+    }
+  ]
+}

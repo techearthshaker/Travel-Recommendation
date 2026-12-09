@@ -1,0 +1,122 @@
+{
+  "slug": "baphuon",
+  "name": "Baphuon",
+  "altNames": ["Baphuon temple", "Prasat Baphuon"],
+  "destination": "siem-reap",
+  "tradition": "multi-faith",
+  "siteType": "temple",
+  "siteTypeLabel": "Temple-mountain",
+  "unesco": true,
+  "geo": {
+    "lat": 13.4434,
+    "lng": 103.8565
+  },
+  "status": "draft",
+  "keywords": ["Angkor Thom", "reclining Buddha", "jigsaw", "Udayadityavarman", "Shiva", "Angkor"],
+  "summary": "A towering 11th-century temple-mountain in Angkor Thom, famous for being taken apart and put back together, stone by stone.",
+  "image": {
+    "src": "images/baphuon.jpg",
+    "alt": "The Baphuon temple-mountain rising in tiers at the end of a long raised causeway",
+    "credit": "Marcin Konsek",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016_Angkor,_Angkor_Thom,_Baphuon_(03).jpg",
+    "width": 1280,
+    "height": 0
+  },
+  "overview": [
+    "The Baphuon was built in the mid-11th century as the state temple of King Udayadityavarman II, dedicated to Shiva. It stood at the centre of the royal city before Angkor Thom, and was one of the tallest temples of its time.",
+    "In the 15th or 16th century, its west side was rebuilt as an enormous reclining Buddha, still visible if you look carefully at the wall.",
+    "In the 1960s, French archaeologists took the unstable temple apart to rebuild it on a stronger core. The civil war stopped the work and the records of where each stone belonged were lost. Restoration resumed in the 1990s, and the finished temple reopened in 2011: one of the largest puzzles in archaeology."
+  ],
+  "facts": {
+    "hours": {
+      "text": "About 7:30 to 17:30. The upper levels may close earlier.",
+      "source": "https://www.angkorenterprise.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "ticket_price": {
+      "text": "Entry is included in the Angkor Pass. [See pass prices](../../destinations/siem-reap/#ticket-price).",
+      "source": "https://www.angkorenterprise.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "dress_code": {
+      "text": "Shoulders and knees must be covered to climb to the upper levels.",
+      "source": "https://apsara.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "best_time": {
+      "text": "Late morning or early afternoon fits a walk through Angkor Thom after Bayon. Climb early if you want to avoid the heat on the open stairs.",
+      "source": "https://www.tourismcambodia.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "time_needed": {
+      "short": "45 minutes–1 hour",
+      "text": "About 45 minutes to an hour, including the climb.",
+      "source": "https://www.tourismcambodia.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "getting_there": {
+      "text": "Inside Angkor Thom, about 200 m north-west of Bayon. Walk on from Bayon; the Terrace of the Elephants is just north.",
+      "source": "https://www.tourismcambodia.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "accessibility": {
+      "text": "The raised causeway is level. The upper levels are reached by steep wooden and stone stairs.",
+      "source": "https://apsara.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    }
+  },
+  "etiquette": [
+    "Cover shoulders and knees.",
+    "Take care on the steep stairs and don't climb outside the marked route.",
+    "Speak quietly near the reclining Buddha, which some visitors still honour."
+  ],
+  "whatToSee": [
+    {
+      "title": "The raised causeway",
+      "text": "The approach from the east runs along a 200-metre causeway on short pillars, with views of the temple rising ahead."
+    },
+    {
+      "title": "The reclining Buddha",
+      "text": "From the west side, step back and look at the whole wall: the shape of a huge reclining Buddha, about 70 metres long, emerges from the stonework."
+    },
+    {
+      "title": "The view from the top",
+      "text": "The upper terrace looks out over the forest of Angkor Thom."
+    }
+  ],
+  "nearby": ["bayon", "angkor-wat", "phnom-bakheng"],
+  "tours": [],
+  "faq": [
+    {
+      "q": "Why is the Baphuon called the world's largest jigsaw puzzle?",
+      "a": "French archaeologists dismantled it in the 1960s to rebuild it on a stronger base, but the plans showing where each of its many thousands of stones belonged were lost during the civil war. It took restorers until 2011 to reassemble it."
+    },
+    {
+      "q": "Is the Baphuon Hindu or Buddhist?",
+      "a": "It was built as a Hindu temple to Shiva and later partly rebuilt as a Buddhist monument with a reclining Buddha."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Angkor Enterprise (official ticket office)",
+      "url": "https://www.angkorenterprise.gov.kh"
+    },
+    {
+      "name": "APSARA National Authority",
+      "url": "https://apsara.gov.kh"
+    },
+    {
+      "name": "UNESCO World Heritage: Angkor",
+      "url": "https://whc.unesco.org/en/list/668"
+    }
+  ]
+}
