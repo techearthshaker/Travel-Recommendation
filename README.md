@@ -27,6 +27,8 @@ Then open http://localhost:8080.
 | `npm run lint:html`    | HTML validation, including accessibility rules        |
 | `npm run format:check` | Prettier formatting check (`npm run format` fixes it) |
 | `npm run check`        | All three of the above                                |
+| `npm run test:unit`    | Unit tests (Node test runner)                         |
+| `npm run check:branch` | Checks the branch name against the convention         |
 | `npm run test:e2e`     | Playwright smoke tests on desktop and mobile          |
 
 The first time you run the smoke tests, install the browser:

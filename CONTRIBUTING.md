@@ -15,15 +15,48 @@ Priorities follow the PRD: **P0** must ship in the current phase, **P1** ships i
 
 Branch from `master`. Never commit to `master` directly.
 
-| Change  | Branch name                  |
-| ------- | ---------------------------- |
-| Feature | `feature/<issue>-short-name` |
-| Bug fix | `fix/<issue>-short-name`     |
-| Content | `content/<site-slug>`        |
-| Tooling | `chore/short-name`           |
-| Docs    | `docs/short-name`            |
+### Naming convention
 
-Keep branches short-lived: open the pull request within a few days.
+```text
+<type>/<description>
+<type>/<issue>-<description>
+```
+
+| Type       | Use it for                                     | Example                     |
+| ---------- | ---------------------------------------------- | --------------------------- |
+| `feature`  | New functionality                              | `feature/42-planner-inputs` |
+| `fix`      | Bug fixes                                      | `fix/57-search-commas`      |
+| `hotfix`   | Urgent fixes to what is live in production     | `hotfix/contact-form-crash` |
+| `content`  | New or updated site guides, one site or region | `content/fushimi-inari`     |
+| `chore`    | Tooling, dependencies, CI, configuration       | `chore/ci-cache`            |
+| `docs`     | Documentation only                             | `docs/branch-naming`        |
+| `refactor` | Code changes that do not change behaviour      | `refactor/card-rendering`   |
+| `test`     | Adding or fixing tests only                    | `test/contact-form`         |
+
+Rules for the description:
+
+- Lowercase letters, digits and single hyphens only: no spaces, underscores, capitals or `--`.
+- 3 to 50 characters, with one slash only (after the type).
+- Start with the issue number when there is one: `feature/42-planner-inputs`.
+- Say what the branch does, not who made it: `fix/57-search-commas`, not `fix/jack-stuff`.
+- For content branches, use the site's slug from its URL: `content/angkor-wat`.
+
+Branches created by tools are exempt: `claude/…`, `dependabot/…` and `renovate/…`.
+
+### Enforcement
+
+- `npm run check:branch` checks the current branch.
+- A pre-push hook runs the same check, so a misnamed branch cannot be pushed.
+- CI runs it on every pull request; the **Lint and format** check fails if the name is wrong.
+
+To rename a branch before pushing:
+
+```bash
+git branch -m feature/42-planner-inputs
+```
+
+Keep branches short-lived: open the pull request within a few days, and delete the branch after
+merging.
 
 ## 3. Commit
 
