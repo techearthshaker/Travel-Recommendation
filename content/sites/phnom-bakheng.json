@@ -1,0 +1,119 @@
+{
+  "slug": "phnom-bakheng",
+  "name": "Phnom Bakheng",
+  "altNames": ["Bakheng", "Phnom Kandal"],
+  "destination": "siem-reap",
+  "tradition": "hindu",
+  "siteType": "temple",
+  "siteTypeLabel": "Temple-mountain",
+  "unesco": true,
+  "geo": {
+    "lat": 13.424,
+    "lng": 103.856
+  },
+  "status": "draft",
+  "keywords": ["sunset", "hill", "Yasovarman", "Shiva", "Angkor"],
+  "summary": "The first great temple-mountain of Angkor, on a hill between Angkor Wat and Angkor Thom. Best known for its sunset views.",
+  "image": {
+    "src": "images/phnom-bakheng.jpg",
+    "alt": "A small carved sandstone shrine with guardian figures on the summit terrace of Phnom Bakheng",
+    "credit": "Satdeep Gill",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phnom_Bakheng_temple_at_Angkor,_Cambodia.jpg",
+    "width": 1280,
+    "height": 855
+  },
+  "overview": [
+    "Phnom Bakheng was built around the year 900 by King Yasovarman I, on a natural hill at the centre of his new capital, Yasodharapura. It was dedicated to Shiva and is the oldest of the great temple-mountains of Angkor.",
+    "Its tiers once held 108 small towers, a number with deep meaning in Hindu and Buddhist cosmology. Most are now ruined.",
+    "Today it is best known as a sunset viewpoint over the forest toward Angkor Wat. The number of people allowed on top at once is limited, so it gets busy late in the day."
+  ],
+  "facts": {
+    "hours": {
+      "text": "Open later than most temples, until after sunset. Numbers on the summit are limited (around 300 at a time), and staff stop letting people up once it is full.",
+      "source": "https://www.angkorenterprise.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "ticket_price": {
+      "text": "Entry is included in the Angkor Pass. [See pass prices](../../destinations/siem-reap/#ticket-price).",
+      "source": "https://www.angkorenterprise.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "dress_code": {
+      "text": "Cover shoulders and knees: this is checked before you climb the temple.",
+      "source": "https://apsara.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "best_time": {
+      "text": "For sunset, start the walk up by about 16:00 to get a place on top. For far fewer people, go early in the morning instead.",
+      "source": "https://www.tourismcambodia.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "time_needed": {
+      "short": "1–1.5 hours",
+      "text": "Allow an hour, or an hour and a half for sunset including the walk up and down.",
+      "source": "https://www.tourismcambodia.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "getting_there": {
+      "text": "Between Angkor Wat and the South Gate of Angkor Thom. A path climbs the hill in about 15 to 20 minutes on foot.",
+      "source": "https://www.tourismcambodia.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "accessibility": {
+      "text": "A steady uphill walk on a path, then steep steps up the temple itself. There is no other way up.",
+      "source": "https://apsara.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    }
+  },
+  "etiquette": [
+    "Cover shoulders and knees.",
+    "Don't climb on the small towers or the edges of the terraces.",
+    "At sunset, share the best spots and don't block others' views.",
+    "Take your litter back down."
+  ],
+  "whatToSee": [
+    {
+      "title": "The sunset view",
+      "text": "From the top, look south-east to the towers of Angkor Wat in the forest, and west to the West Baray reservoir."
+    },
+    {
+      "title": "The temple-mountain",
+      "text": "Walk around the base and imagine the 108 towers on its five tiers, standing for Mount Meru."
+    }
+  ],
+  "nearby": ["angkor-wat", "baphuon", "bayon"],
+  "tours": [],
+  "faq": [
+    {
+      "q": "Is Phnom Bakheng good for sunset?",
+      "a": "Yes, it's the classic sunset spot at Angkor, but it is crowded and numbers are limited. Arrive early, or choose Pre Rup for a quieter sunset."
+    },
+    {
+      "q": "How long is the walk up Phnom Bakheng?",
+      "a": "About 15 to 20 minutes on a sloping path, then steep steps up the temple."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Angkor Enterprise (official ticket office)",
+      "url": "https://www.angkorenterprise.gov.kh"
+    },
+    {
+      "name": "APSARA National Authority",
+      "url": "https://apsara.gov.kh"
+    },
+    {
+      "name": "UNESCO World Heritage: Angkor",
+      "url": "https://whc.unesco.org/en/list/668"
+    }
+  ]
+}

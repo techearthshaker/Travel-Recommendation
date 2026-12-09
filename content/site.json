@@ -1,4 +1,12 @@
 {
   "siteUrl": "https://techearthshaker.github.io/Travel-Recommendation",
-  "note": "Change siteUrl when the domain is decided. It is used for canonical links and structured data."
+  "note": "Change siteUrl when the domain is decided. It is used for canonical links and structured data.",
+  "email": {
+    "provider": null,
+    "endpoint": null,
+    "emailField": "email_address",
+    "title": "Get the temple etiquette checklist and new guides",
+    "pitch": "One email a week: a sacred site worth the trip, festivals coming up and practical tips. We start with our printable Buddhist temple etiquette checklist.",
+    "note": "Set provider and endpoint once the email platform is chosen (see docs/email/README.md). Until then the signup form is hidden."
+  }
 }

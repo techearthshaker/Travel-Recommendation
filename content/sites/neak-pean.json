@@ -1,0 +1,122 @@
+{
+  "slug": "neak-pean",
+  "name": "Neak Pean",
+  "altNames": ["Neak Poan", "Coiled Serpents"],
+  "destination": "siem-reap",
+  "tradition": "buddhist",
+  "siteType": "temple",
+  "siteTypeLabel": "Island shrine",
+  "unesco": true,
+  "geo": {
+    "lat": 13.4625,
+    "lng": 103.8948
+  },
+  "status": "draft",
+  "keywords": ["pool", "island", "healing", "Jayavarman", "Grand Circuit", "Angkor"],
+  "summary": "A small 12th-century Buddhist shrine on an island in a square pool, built as a place of healing. Reached by a long walkway across a lake.",
+  "image": {
+    "src": "images/neak-pean.jpg",
+    "alt": "A carved stone pavilion with a dark vaulted opening beside the pools of Neak Pean",
+    "credit": "Marcin Konsek",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016_Angkor,_Neak_Pean_(01).jpg",
+    "width": 1280,
+    "height": 853
+  },
+  "overview": [
+    "Neak Pean was built in the late 12th century by King Jayavarman VII, at the centre of a great reservoir, the Jayatataka. Its name means \"coiled serpents\", after the two nagas wrapped around the base of the shrine.",
+    "The central pool is surrounded by four smaller ones, each fed through a spout in the shape of a human, lion, horse or elephant head. Pilgrims are thought to have come to bathe here for healing.",
+    "Visitors can't enter the pools, but they can walk around them from a path. The approach crosses a lake on a long wooden walkway."
+  ],
+  "facts": {
+    "hours": {
+      "text": "About 7:30 to 17:30.",
+      "source": "https://www.angkorenterprise.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "ticket_price": {
+      "text": "Entry is included in the Angkor Pass. [See pass prices](../../destinations/siem-reap/#ticket-price).",
+      "source": "https://www.angkorenterprise.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "dress_code": {
+      "text": "Cover shoulders and knees, as at all Angkor temples.",
+      "source": "https://apsara.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "best_time": {
+      "text": "The pools are fullest in the wet season and soon after (roughly August to December). In the dry season they can be almost empty.",
+      "source": "https://www.tourismcambodia.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "time_needed": {
+      "short": "30–45 minutes",
+      "text": "About 30 to 45 minutes, including the walkway.",
+      "source": "https://www.tourismcambodia.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "getting_there": {
+      "text": "On the Grand Circuit, a short drive east of Preah Khan. A wooden walkway of a few hundred metres crosses the lake from the road.",
+      "source": "https://www.tourismcambodia.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "accessibility": {
+      "text": "The walkway is level. The pools are seen from a path around them.",
+      "source": "https://apsara.gov.kh",
+      "verifiedAt": null,
+      "verifiedBy": null
+    }
+  },
+  "etiquette": [
+    "Cover shoulders and knees.",
+    "Don't step into the pools or onto the island: they are closed to visitors.",
+    "Stay on the walkway across the lake."
+  ],
+  "whatToSee": [
+    {
+      "title": "The island shrine",
+      "text": "The round island in the central pool carries a small shrine, with two nagas coiled around its base and a horse, Balaha, swimming toward it: a form of Avalokiteshvara rescuing shipwrecked sailors."
+    },
+    {
+      "title": "The four spouts",
+      "text": "Each smaller pool was fed by a spout shaped as a head: human, lion, horse and elephant, linked to the four elements."
+    },
+    {
+      "title": "The walk across the lake",
+      "text": "The walkway across the Jayatataka gives quiet views of dead trees standing in the water."
+    }
+  ],
+  "nearby": ["preah-khan", "pre-rup", "ta-prohm"],
+  "tours": [],
+  "faq": [
+    {
+      "q": "Can you go into the pools at Neak Pean?",
+      "a": "No. Visitors can only look at the pools from a path around them."
+    },
+    {
+      "q": "When is Neak Pean best?",
+      "a": "In and after the rainy season, roughly August to December, when the pools are full."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Angkor Enterprise (official ticket office)",
+      "url": "https://www.angkorenterprise.gov.kh"
+    },
+    {
+      "name": "APSARA National Authority",
+      "url": "https://apsara.gov.kh"
+    },
+    {
+      "name": "UNESCO World Heritage: Angkor",
+      "url": "https://whc.unesco.org/en/list/668"
+    }
+  ]
+}

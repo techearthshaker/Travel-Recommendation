@@ -112,7 +112,7 @@ function photo(image, prefix, { eager = false } = {}) {
 </figure>`;
 }
 
-function layout({ title, description, canonical, prefix, draft, jsonLd, body }) {
+function layout({ title, description, canonical, prefix, draft, jsonLd, body, signup = "" }) {
   const ld = jsonLd
     .map((data) => `<script type="application/ld+json">${JSON.stringify(data)}</script>`)
     .join("\n");
@@ -142,12 +142,13 @@ function layout({ title, description, canonical, prefix, draft, jsonLd, body }) 
     </nav>
     ${
       draft
-        ? `<p class="draft-banner" role="note"><strong>Draft.</strong> This guide has not been fact-checked yet. Confirm hours, prices and rules with the official sources before you travel.</p>`
+        ? `<p class="draft-banner" role="note"><strong>Draft.</strong> This page has not been fact-checked yet. Confirm hours, prices and rules with the official sources before you travel.</p>`
         : ""
     }
     <main class="guide">
 ${body}
     </main>
+    ${signup}
     <footer class="site-footer">
       <a href="${prefix}privacy.html">Privacy</a>
       <a href="${prefix}terms.html">Terms</a>
@@ -188,6 +189,55 @@ function breadcrumbNav(crumbs, prefix) {
   return `<nav class="breadcrumbs" aria-label="Breadcrumb"><ol>${items.join("")}</ol></nav>`;
 }
 
+// Email signup box (PRD D1). Hidden until content/site.json has an email endpoint; signup.js
+// reveals it.
+export function signupBox(email, prefix, source) {
+  return `<aside class="signup" aria-labelledby="signup-title" hidden>
+  <h2 id="signup-title">${escapeHtml(email.title)}</h2>
+  <p>${escapeHtml(email.pitch)}</p>
+  <form data-endpoint="${escapeHtml(email.endpoint ?? "")}" data-email-field="${escapeHtml(email.emailField ?? "email")}" data-source="${escapeHtml(source)}" novalidate>
+    <label for="signup-email">Email address</label>
+    <div class="signup-row">
+      <input type="email" id="signup-email" name="email" autocomplete="email" required />
+      <button type="submit">Sign up</button>
+    </div>
+    <div class="hp-field" aria-hidden="true">
+      <label for="signup-website">Leave this field empty</label>
+      <input type="text" id="signup-website" name="website" tabindex="-1" autocomplete="off" />
+    </div>
+    <p class="fact-meta">We'll email you to confirm first. Unsubscribe any time. See our <a href="${prefix}privacy.html">privacy policy</a>.</p>
+  </form>
+  <p class="signup-status" role="status" aria-live="polite"></p>
+</aside>
+<script src="${prefix}signup.js"></script>`;
+}
+
+// "Book this visit" (PRD section 6): the top three tours for a site, all through /go.
+export function bookModule(site, offers) {
+  const tours = (site.tours ?? []).filter((t) => offers[t.partner]?.[t.offer]).slice(0, 3);
+  if (tours.length === 0) return "";
+  const items = tours
+    .map((t, i) => {
+      const price =
+        t.priceFrom && t.currency
+          ? `<span class="book-price">From ${escapeHtml(t.currency)} ${escapeHtml(t.priceFrom)}</span>`
+          : "";
+      const meta = [t.duration, t.partnerName].filter(Boolean).map(escapeHtml).join(" · ");
+      return `<li class="book-item">
+  <a href="../../go/?partner=${escapeHtml(t.partner)}&amp;offer=${escapeHtml(t.offer)}&amp;p=${site.slug}&amp;pos=book-${i + 1}" rel="sponsored noopener">${escapeHtml(t.label)}</a>
+  ${meta ? `<span class="fact-meta">${meta}</span>` : ""}${price}
+</li>`;
+    })
+    .join("");
+  return `<section id="book" class="book-module" aria-labelledby="book-title">
+  <h2 id="book-title">Book this visit</h2>
+  <ul>${items}</ul>
+  <p class="fact-meta">Affiliate links: we may earn a commission at no extra cost to you. <a href="../../disclosure.html">How we make money</a>.</p>
+</section>`;
+}
+
+const CHECKLIST_FOR = { buddhist: "buddhist-etiquette", "multi-faith": "buddhist-etiquette" };
+
 function toursSection(site, offers) {
   const links = (site.tours ?? []).filter((t) => offers[t.partner]?.[t.offer]);
   const body = links.length
@@ -214,6 +264,7 @@ export function renderSite(site, ctx) {
   const draft = site.status !== "published";
   const canonical = `${ctx.siteUrl}/sites/${site.slug}/`;
   const facts = site.facts ?? {};
+  const checklist = ctx.checklists.find((c) => c.slug === CHECKLIST_FOR[site.tradition]);
   const nearby = (site.nearby ?? [])
     .map((slug) => ctx.sites.find((s) => s.slug === slug))
     .filter(Boolean);
@@ -275,7 +326,12 @@ ${photo(site.image, prefix, { eager: true })}
 <div class="fact-grid">
 ${factOrder.map((t) => factBlock(t, facts[t])).join("\n")}
 </div>
-<section id="etiquette"><h2>Etiquette</h2><ul>${(site.etiquette ?? []).map((e) => `<li>${inline(e)}</li>`).join("")}</ul></section>
+${bookModule(site, ctx.offers)}
+<section id="etiquette"><h2>Etiquette</h2><ul>${(site.etiquette ?? []).map((e) => `<li>${inline(e)}</li>`).join("")}</ul>${
+    checklist
+      ? `<p class="checklist-link"><a href="../../checklists/${checklist.slug}/">${escapeHtml(checklist.linkText)}</a></p>`
+      : ""
+  }</section>
 <section id="what-to-see"><h2>What to see</h2>${(site.whatToSee ?? [])
     .map((w) => `<h3>${escapeHtml(w.title)}</h3>${paragraphs([w.text])}`)
     .join("\n")}</section>
@@ -305,6 +361,7 @@ ${toursSection(site, ctx.offers)}
     draft,
     jsonLd: [attraction, breadcrumbsLd(ctx.siteUrl, crumbs), faqLd(site.faq ?? [])],
     body,
+    signup: signupBox(ctx.email, prefix, `site:${site.slug}`),
   });
 }
 
@@ -426,6 +483,57 @@ ${(destination.sections ?? [])
     draft,
     jsonLd: [place, breadcrumbsLd(ctx.siteUrl, crumbs), faqLd(destination.faq ?? [])],
     body,
+    signup: signupBox(ctx.email, prefix, `destination:${destination.slug}`),
+  });
+}
+
+// Printable etiquette checklist (PRD A4).
+export function renderChecklist(checklist, ctx) {
+  const prefix = "../../";
+  const crumbs = [
+    { name: "Home", path: "" },
+    { name: checklist.title, path: `checklists/${checklist.slug}/` },
+  ];
+  const canonical = `${ctx.siteUrl}/checklists/${checklist.slug}/`;
+  if (checklist.items.length > 15) {
+    throw new Error(`${checklist.slug}: a checklist has at most 15 items (PRD A4)`);
+  }
+  const related = ctx.sites.filter((s) => CHECKLIST_FOR[s.tradition] === checklist.slug);
+  const body = `
+${breadcrumbNav(crumbs, prefix)}
+<header class="guide-header">
+  <p class="guide-kicker">Printable checklist</p>
+  <h1>${escapeHtml(checklist.title)}</h1>
+  <p class="guide-summary">${inline(checklist.summary)}</p>
+</header>
+<p class="no-print"><button type="button" class="print-btn" data-print>Print this checklist</button></p>
+<ol class="checklist">
+${checklist.items
+  .map(
+    (item) => `<li><span class="checklist-icon" aria-hidden="true">${escapeHtml(item.icon)}</span>
+  <div><strong>${escapeHtml(item.title)}</strong> ${inline(item.text)}</div></li>`,
+  )
+  .join("\n")}
+</ol>
+<section class="no-print"><h2>Why it matters</h2>${paragraphs(checklist.why)}</section>
+${
+  related.length
+    ? `<section class="no-print"><h2>Guides that use this checklist</h2><ul>${related
+        .map((s) => `<li><a href="../../sites/${s.slug}/">${escapeHtml(s.name)}</a></li>`)
+        .join("")}</ul></section>`
+    : ""
+}
+<p class="print-only">TravelBloom · ${escapeHtml(canonical)}</p>
+<script src="${prefix}print.js"></script>`;
+  return layout({
+    title: `${checklist.title} | TravelBloom`,
+    description: checklist.summary,
+    canonical,
+    prefix,
+    draft: checklist.status !== "published",
+    jsonLd: [breadcrumbsLd(ctx.siteUrl, crumbs)],
+    body,
+    signup: signupBox(ctx.email, prefix, `checklist:${checklist.slug}`),
   });
 }
 
@@ -451,6 +559,16 @@ export function buildSearchIndex(ctx, legacy) {
         "temple",
         ...(s.keywords ?? []),
       ].filter(Boolean),
+    });
+  }
+  for (const c of ctx.checklists) {
+    entries.push({
+      type: "checklist",
+      name: c.title,
+      url: `checklists/${c.slug}/`,
+      summary: c.summary,
+      draft: c.status !== "published",
+      keywords: ["etiquette", "checklist", "dress code", "printable", ...(c.keywords ?? [])],
     });
   }
   for (const d of ctx.destinations) {
@@ -511,7 +629,9 @@ export async function buildAll() {
     siteUrl: config.siteUrl.replace(/\/$/, ""),
     sites: readJsonDir("content/sites"),
     destinations: readJsonDir("content/destinations"),
+    checklists: readJsonDir("content/checklists"),
     offers: JSON.parse(readFileSync("go/config.json", "utf8")).offers,
+    email: config.email,
   };
   for (const item of [...ctx.sites, ...ctx.destinations]) {
     if (item.status === "published") {
@@ -528,6 +648,9 @@ export async function buildAll() {
   }
   for (const destination of ctx.destinations) {
     files.set(`destinations/${destination.slug}/index.html`, renderDestination(destination, ctx));
+  }
+  for (const checklist of ctx.checklists) {
+    files.set(`checklists/${checklist.slug}/index.html`, renderChecklist(checklist, ctx));
   }
   for (const [path, html] of files) {
     files.set(path, await format(html, { parser: "html", printWidth: 100 }));
@@ -556,6 +679,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   } else {
     rmSync("sites", { recursive: true, force: true });
     rmSync("destinations", { recursive: true, force: true });
+    rmSync("checklists", { recursive: true, force: true });
     for (const [path, content] of files) {
       mkdirSync(path.split("/").slice(0, -1).join("/") || ".", { recursive: true });
       writeFileSync(path, content);

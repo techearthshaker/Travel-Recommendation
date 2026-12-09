@@ -6,6 +6,7 @@ Guides live as JSON in `content/`. `npm run build` turns them into pages and the
 | ---------------------------------- | -------------------------------- |
 | `content/sites/<slug>.json`        | `sites/<slug>/index.html`        |
 | `content/destinations/<slug>.json` | `destinations/<slug>/index.html` |
+| `content/checklists/<slug>.json`   | `checklists/<slug>/index.html`   |
 
 The generated pages and `search-index.json` are committed, because GitHub Pages has no build step.
 CI runs `npm run build:check` and fails if they are out of date.

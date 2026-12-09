@@ -35,7 +35,10 @@ test("result cards show photo credits", async ({ page }) => {
   await expect(cards.first()).toBeVisible();
   const count = await cards.count();
   expect(count).toBeGreaterThanOrEqual(data.temples.length);
-  await expect(cards.locator(".photo-credit")).toHaveCount(count);
+  // Every card with a photo credits it (checklist cards have no photo).
+  const withPhotos = await cards.filter({ has: page.locator("img") }).count();
+  expect(withPhotos).toBeGreaterThanOrEqual(data.temples.length);
+  await expect(cards.locator(".photo-credit")).toHaveCount(withPhotos);
   await expect(page.locator("#result")).toContainText(data.temples[1].image.credit);
   await expect(page.locator("#result")).not.toContainText(/^,/);
 });

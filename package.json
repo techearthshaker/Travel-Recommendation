@@ -7,7 +7,7 @@
   "scripts": {
     "start": "http-server . -p 8080 -c-1 --silent",
     "lint": "eslint .",
-    "lint:html": "html-validate \"*.html\" \"go/*.html\" \"sites/**/*.html\" \"destinations/**/*.html\"",
+    "lint:html": "html-validate \"*.html\" \"go/*.html\" \"sites/**/*.html\" \"destinations/**/*.html\" \"checklists/**/*.html\"",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "test:e2e": "playwright test --trace off",
