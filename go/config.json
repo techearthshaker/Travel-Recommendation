@@ -1,0 +1,26 @@
+{
+  "clickEndpoint": null,
+  "partners": {
+    "getyourguide": {
+      "name": "GetYourGuide",
+      "hosts": ["www.getyourguide.com"],
+      "affiliate": null
+    },
+    "viator": {
+      "name": "Viator",
+      "hosts": ["www.viator.com"],
+      "affiliate": null
+    },
+    "klook": {
+      "name": "Klook",
+      "hosts": ["www.klook.com"],
+      "affiliate": null
+    },
+    "booking": {
+      "name": "Booking.com",
+      "hosts": ["www.booking.com"],
+      "affiliate": null
+    }
+  },
+  "offers": {}
+}

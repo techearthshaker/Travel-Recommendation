@@ -9,6 +9,10 @@ export default [
     languageOptions: { sourceType: "script", globals: globals.browser },
   },
   {
+    files: ["go/**/*.js"],
+    languageOptions: { sourceType: "module", globals: globals.browser },
+  },
+  {
     files: ["*.config.js", "eslint.config.js", "tests/**/*.js", "scripts/**/*.js"],
     languageOptions: { globals: globals.node },
   },

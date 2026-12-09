@@ -28,6 +28,7 @@ jobs:
         if: github.event_name == 'pull_request'
         run: npm run check:branch
       - run: npm run test:unit
+      - run: npm run db:check
       - run: npm run lint
       - run: npm run lint:html
       - run: npm run format:check
