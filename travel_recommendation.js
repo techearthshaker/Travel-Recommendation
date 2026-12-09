@@ -6,7 +6,7 @@ const clearBtn = document.getElementById("clearBtn");
 
 function showRecommended(data) {
   const resultDiv = document.getElementById("result");
-  if (data.length == 0) {
+  if (data.length === 0) {
     resultDiv.innerHTML = "<p>No Recommendation Result</p>";
   } else {
     resultDiv.innerHTML = data
@@ -39,33 +39,36 @@ function showRecommended(data) {
   }
 }
 
-searchBtn.addEventListener("click", () => {
-  const query = searchInput.value;
+// The search bar only exists on the home page; this script is also loaded by other pages.
+if (searchBtn && clearBtn) {
+  searchBtn.addEventListener("click", () => {
+    const query = searchInput.value;
 
-  fetch(API_URL)
-    .then((response) => response.json())
-    .then((data) => {
-      console.log("fetched data", data);
-      const _query = query.toLowerCase();
-      const recommended = [];
-      if (["beach", "beaches"].includes(_query)) {
-        recommended.push(...data.beaches);
-      } else if (["temple", "temples"].includes(_query)) {
-        recommended.push(...data.temples);
-      } else if (["country", "countries"].includes(_query)) {
-        recommended.push(...data.countries);
-      } else {
-        console.log("No recommend data");
-      }
-      showRecommended(recommended);
-    })
-    .catch((error) => {
-      console.error("Error fetching data:", error);
-    });
-});
+    fetch(API_URL)
+      .then((response) => response.json())
+      .then((data) => {
+        console.log("fetched data", data);
+        const _query = query.toLowerCase();
+        const recommended = [];
+        if (["beach", "beaches"].includes(_query)) {
+          recommended.push(...data.beaches);
+        } else if (["temple", "temples"].includes(_query)) {
+          recommended.push(...data.temples);
+        } else if (["country", "countries"].includes(_query)) {
+          recommended.push(...data.countries);
+        } else {
+          console.log("No recommend data");
+        }
+        showRecommended(recommended);
+      })
+      .catch((error) => {
+        console.error("Error fetching data:", error);
+      });
+  });
 
-clearBtn.addEventListener("click", () => {
-  searchInput.value = "";
-  const resultDiv = document.getElementById("result");
-  resultDiv.innerHTML = "Enter keywork like beaches, temples or countries";
-});
+  clearBtn.addEventListener("click", () => {
+    searchInput.value = "";
+    const resultDiv = document.getElementById("result");
+    resultDiv.innerHTML = "Enter keywork like beaches, temples or countries";
+  });
+}
