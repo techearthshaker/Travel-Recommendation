@@ -27,15 +27,39 @@
         <p>Get in touch.</p>
       </div>
       <div class="right">
-        <form id="contact_form">
+        <!--
+          Set data-endpoint to a form service URL that accepts a JSON POST and returns 2xx
+          (for example a Formspree form URL). While it is empty, the form is hidden and a notice is shown.
+        -->
+        <form id="contact_form" data-endpoint="" novalidate hidden>
           <label for="name">Name</label>
-          <input type="text" id="name" name="name" placeholder="Enter your name" />
+          <input type="text" id="name" name="name" placeholder="Enter your name" required />
           <label for="email">Email</label>
-          <input type="email" id="email" name="email" placeholder="Enter your email address" />
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email address"
+            required
+          />
           <label for="message">Message</label>
-          <textarea id="message" placeholder="Enter your message" col="50" row="5"></textarea>
+          <textarea
+            id="message"
+            name="message"
+            placeholder="Enter your message"
+            rows="5"
+            required
+          ></textarea>
+          <div class="hp-field" aria-hidden="true">
+            <label for="website">Leave this field empty</label>
+            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
+          </div>
           <button type="submit" id="submitBtn">Submit</button>
+          <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
         </form>
+        <p id="formUnavailable" class="form-unavailable" hidden>
+          Our contact form opens soon. Thank you for your patience.
+        </p>
       </div>
     </section>
 
@@ -46,6 +70,6 @@
       <a href="#" class="fa fa-youtube" aria-label="YouTube"></a>
     </div>
 
-    <script src="travel_recommendation.js"></script>
+    <script src="contact.js"></script>
   </body>
 </html>

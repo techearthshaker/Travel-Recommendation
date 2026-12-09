@@ -5,7 +5,7 @@ export default [
   { ignores: ["node_modules/", "test-results/", "playwright-report/"] },
   js.configs.recommended,
   {
-    files: ["travel_recommendation.js"],
+    files: ["travel_recommendation.js", "contact.js"],
     languageOptions: { sourceType: "script", globals: globals.browser },
   },
   {
