@@ -1,0 +1,32 @@
+name: Site guide
+description: A new heritage-site guide, or a correction to an existing one
+labels: [content]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Request type
+      options: [New guide, Fact correction, Refresh (re-verify)]
+    validations:
+      required: true
+  - type: input
+    id: site
+    attributes:
+      label: Site and location
+      placeholder: "Fushimi Inari Taisha, Kyoto, Japan"
+    validations:
+      required: true
+  - type: textarea
+    id: facts
+    attributes:
+      label: Facts to add or correct
+      description: Include an official source link for every fact (hours, tickets, dress code, closures).
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before publishing
+      options:
+        - label: Hours, ticket, dress code, best time, time needed and getting there are filled in
+        - label: Every fact has a source and a "Last verified" date
+        - label: Images are licensed or our own, with attribution
+        - label: Reviewed for religious and cultural sensitivity

@@ -1,0 +1,37 @@
+{
+  "name": "travel-recommendation",
+  "version": "0.1.0",
+  "private": true,
+  "description": "TravelBloom: heritage and sacred-site trip planner",
+  "type": "module",
+  "scripts": {
+    "start": "http-server . -p 8080 -c-1 --silent",
+    "lint": "eslint .",
+    "lint:html": "html-validate \"*.html\"",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test:e2e": "playwright test --trace off",
+    "check": "npm run lint && npm run lint:html && npm run format:check",
+    "prepare": "husky"
+  },
+  "lint-staged": {
+    "*.js": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "*.{html,css,json,md,yml,yaml}": [
+      "prettier --write"
+    ]
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@playwright/test": "^1.65.2",
+    "eslint": "^9.39.5",
+    "globals": "^17.15.0",
+    "html-validate": "^11.27.0",
+    "http-server": "^14.1.1",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.7.0",
+    "prettier": "^3.10.2"
+  }
+}
