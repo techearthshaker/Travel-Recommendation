@@ -13,7 +13,7 @@ export default [
     languageOptions: { sourceType: "module", globals: globals.browser },
   },
   {
-    files: ["*.config.js", "eslint.config.js", "tests/**/*.js", "scripts/**/*.js"],
+    files: ["*.config.js", "eslint.config.js", "tests/**/*.js", "scripts/**/*.js", "api/**/*.js"],
     languageOptions: { globals: globals.node },
   },
   {

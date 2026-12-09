@@ -526,10 +526,12 @@ The recommended path is **lean: about $5,500 cash in year 1**, with the founder 
 
 ## 13. Open questions
 
-Four decisions are still needed before week 1 starts; the starting region is decided. The first two change the plan the most.
+Most open questions are now decided; see [decisions.md](decisions.md) for the reasons and follow-ups.
 
-- [ ] **Niche:** confirm temples, pilgrimage and heritage sites, or choose an alternative (halal-friendly, accessible or family travel, or one country in depth). The data model and roadmap carry over to any of them with new content batches.
-- [ ] **Time and money:** founder hours per week, and lean (about $5.5K) or accelerated (about $36K) budget for year 1.
-- [ ] **Brand:** keep "TravelBloom" or rebrand. A distinctive name is recommended, because many identical course-template sites use this one.
-- [ ] **Starting region:** decided. Southeast Asia + Japan first, then worldwide in the order set in section 5, ending with the Arctic.
+- [x] **Niche:** temples, pilgrimage and heritage sites.
+- [x] **Time and money:** lean budget (about $5.5K) for year 1. Founder hours per week are still to be confirmed.
+- [x] **Brand:** rebrand before launch. Name proposals are in [brand-names.md](brand-names.md).
+- [x] **Starting region:** Southeast Asia + Japan first, then worldwide in the order set in section 5, ending with the Arctic.
+- [x] **Hosting and email:** Vercel from Phase 0, and Brevo for the newsletter and contact form.
 - [ ] **Developer:** will you build it yourself, or hire a freelancer for about 60 hours in Phase 0?
+- [ ] **Founder hours per week:** sets how realistic the 5-guides-a-week pace is.

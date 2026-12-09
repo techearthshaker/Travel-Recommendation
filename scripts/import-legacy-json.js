@@ -6,15 +6,15 @@ import { readFileSync, writeFileSync } from "node:fs";
 const SOURCE = "travel_recommendation_api.json";
 const OUTPUT = "db/seed/001_legacy_temples.sql";
 
-// What the legacy JSON does not hold. Tradition is left null where it needs an editor's call
-// (Angkor Wat was built as a Hindu temple and later became Buddhist).
+// What the legacy JSON does not hold. Angkor Wat is "multi-faith": built as a Hindu temple to
+// Vishnu, and a Buddhist place of worship since (see docs/decisions.md).
 export const LEGACY_SITES = {
   "Angkor Wat, Cambodia": {
     slug: "angkor-wat",
     name: "Angkor Wat",
     country: { slug: "cambodia", name: "Cambodia", code: "KH" },
     city: { slug: "siem-reap", name: "Siem Reap" },
-    tradition: null,
+    tradition: "multi-faith",
     siteType: "temple",
     unesco: true,
   },

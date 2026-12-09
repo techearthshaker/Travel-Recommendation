@@ -16,7 +16,8 @@ CI runs `npm run build:check` and fails if they are out of date.
 1. **Draft** (`"status": "draft"`). The page is built with a "Draft" banner and a `noindex` tag,
    and every unverified fact says "Not yet verified. Check locally before you go".
 2. **Fact-check.** A second person, not the writer, checks every fact against its `source`
-   using the [fact-check checklist](fact-check-checklist.md). For each fact they confirm:
+   using the [fact-check checklist](fact-check-checklist.md) and the page's generated
+   [worksheet](fact-check/README.md). For each fact they confirm:
 
    ```json
    "hours": {

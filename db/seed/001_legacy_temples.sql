@@ -10,7 +10,7 @@ insert into destination (slug, name, kind, country_code, parent_id)
 
 insert into site (slug, name, destination_id, tradition, site_type, unesco, summary)
   values ('angkor-wat', 'Angkor Wat', (select id from destination where slug = 'siem-reap'),
-          null, 'temple', true, 'A UNESCO World Heritage site and the largest religious monument in the world.');
+          'multi-faith', 'temple', true, 'A UNESCO World Heritage site and the largest religious monument in the world.');
 insert into site (slug, name, destination_id, tradition, site_type, unesco, summary)
   values ('taj-mahal', 'Taj Mahal', (select id from destination where slug = 'agra'),
           'islamic', 'mausoleum', true, 'An iconic symbol of love and a masterpiece of Mughal architecture.');

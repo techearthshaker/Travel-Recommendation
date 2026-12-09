@@ -21,19 +21,22 @@ Then open http://localhost:8080.
 
 ## Checks
 
-| Command                | What it does                                            |
-| ---------------------- | ------------------------------------------------------- |
-| `npm run lint`         | ESLint on the JavaScript                                |
-| `npm run lint:html`    | HTML validation, including accessibility rules          |
-| `npm run format:check` | Prettier formatting check (`npm run format` fixes it)   |
-| `npm run check`        | All three of the above                                  |
-| `npm run test:unit`    | Unit tests (Node test runner)                           |
-| `npm run check:branch` | Checks the branch name against the convention           |
-| `npm run test:e2e`     | Playwright smoke tests on desktop and mobile            |
-| `npm run db:seed`      | Regenerates the seed SQL from the legacy JSON           |
-| `npm run db:check`     | Fails if the seed SQL is out of date                    |
-| `npm run build`        | Builds guide pages and the search index from `content/` |
-| `npm run build:check`  | Fails if the generated pages are out of date            |
+| Command                   | What it does                                            |
+| ------------------------- | ------------------------------------------------------- |
+| `npm run lint`            | ESLint on the JavaScript                                |
+| `npm run lint:html`       | HTML validation, including accessibility rules          |
+| `npm run format:check`    | Prettier formatting check (`npm run format` fixes it)   |
+| `npm run check`           | All three of the above                                  |
+| `npm run test:unit`       | Unit tests (Node test runner)                           |
+| `npm run check:branch`    | Checks the branch name against the convention           |
+| `npm run test:e2e`        | Playwright smoke tests on desktop and mobile            |
+| `npm run db:seed`         | Regenerates the seed SQL from the legacy JSON           |
+| `npm run db:check`        | Fails if the seed SQL is out of date                    |
+| `npm run build`           | Builds guide pages and the search index from `content/` |
+| `npm run build:check`     | Fails if the generated pages are out of date            |
+| `npm run factcheck`       | Regenerates the fact-check worksheets from `content/`   |
+| `npm run factcheck:check` | Fails if the fact-check worksheets are out of date      |
+| `npm run build:public`    | Copies the public site files into `public/` (Vercel)    |
 
 The first time you run the smoke tests, install the browser:
 
@@ -62,7 +65,12 @@ The same checks run in CI on every pull request. A pre-commit hook formats and l
 | `docs/`                                                       | Research, PRD, roadmap and image credits                         |
 | `docs/content/`                                               | Editorial guidelines, guide template, fact-check list            |
 | `docs/content/briefs/`                                        | Research briefs for upcoming guides                              |
-| `docs/email/`                                                 | Email platform setup and email copy                              |
+| `docs/email/`                                                 | Email copy and conversion tracking                               |
+| `docs/decisions.md`                                           | Product decisions and their follow-ups                           |
+| `docs/setup/`                                                 | One setup guide per third-party service (start with README)      |
+| `docs/brand-names.md`                                         | Name proposals for the rebrand                                   |
+| `docs/content/fact-check/`                                    | Generated fact-check worksheets; `npm run factcheck`             |
+| `api/contact.js`, `vercel.json`                               | Contact form function (Brevo) and Vercel config                  |
 | `docs/affiliate-applications.md`                              | What to send affiliate programmes, and how to switch on tracking |
 
 ## Contributing

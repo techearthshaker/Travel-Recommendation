@@ -18,7 +18,10 @@
     "db:seed": "node scripts/import-legacy-json.js",
     "db:check": "node scripts/import-legacy-json.js --check",
     "build": "node scripts/build-site.js",
-    "build:check": "node scripts/build-site.js --check"
+    "build:check": "node scripts/build-site.js --check",
+    "build:public": "node scripts/build-public.js",
+    "factcheck": "node scripts/fact-check-worksheet.js",
+    "factcheck:check": "node scripts/fact-check-worksheet.js --check"
   },
   "lint-staged": {
     "*.js": [
