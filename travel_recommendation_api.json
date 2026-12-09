@@ -6,13 +6,27 @@
       "cities": [
         {
           "name": "Sydney, Australia",
-          "imageUrl": "https://i.natgeofe.com/n/bd48279e-be5a-4f28-9551-5cb917c6766e/GettyImages-103455489cropped.jpg",
-          "description": "A vibrant city known for its iconic landmarks like the Sydney Opera House and Sydney Harbour Bridge."
+          "description": "A vibrant city known for its iconic landmarks like the Sydney Opera House and Sydney Harbour Bridge.",
+          "image": {
+            "src": "images/sydney.jpg",
+            "alt": "Sydney Opera House lit up at night beside the harbour",
+            "credit": "Diliff",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_-_Dec_2008.jpg"
+          }
         },
         {
           "name": "Melbourne, Australia",
-          "imageUrl": "https://i.natgeofe.com/n/266ce018-c09f-4fc5-ab00-479f99c6c707/beach-melbourne-australia.jpg",
-          "description": "A cultural hub famous for its art, food, and diverse neighborhoods."
+          "description": "A cultural hub famous for its art, food, and diverse neighborhoods.",
+          "image": {
+            "src": "images/melbourne.jpg",
+            "alt": "Aerial view of Melbourne's city centre and the Yarra River",
+            "credit": "Diliff",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Melbourne_Skyline_from_Rialto_Crop_-_Nov_2008.jpg"
+          }
         }
       ]
     },
@@ -22,13 +36,27 @@
       "cities": [
         {
           "name": "Tokyo, Japan",
-          "imageUrl": "https://wanderlustcrew.com/wp-content/uploads/2018/10/What-to-do-in-Tokyo-Japan-Itinerary-1100x597.jpg",
-          "description": "A bustling metropolis blending tradition and modernity, famous for its cherry blossoms and rich culture."
+          "description": "A bustling metropolis blending tradition and modernity, famous for its cherry blossoms and rich culture.",
+          "image": {
+            "src": "images/tokyo.jpg",
+            "alt": "Tokyo skyline at night with Tokyo Tower lit in orange",
+            "credit": "David Kernan",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower,_Minato_City.jpg"
+          }
         },
         {
           "name": "Kyoto, Japan",
-          "imageUrl": "https://media.shermanstravel.com/952x460_kyoto_istock.jpg",
-          "description": "Known for its historic temples, gardens, and traditional tea houses."
+          "description": "Known for its historic temples, gardens, and traditional tea houses.",
+          "image": {
+            "src": "images/kyoto.jpg",
+            "alt": "Founder's Hall of Higashi Hongan-ji temple in Kyoto reflected in a pond",
+            "credit": "Basile Morin",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Founder%27s_Hall_gate_of_Higashi-Honganji_Temple,_with_water_reflection,_Kyoto,_Japan.jpg"
+          }
         }
       ]
     },
@@ -38,13 +66,27 @@
       "cities": [
         {
           "name": "Rio de Janeiro, Brazil",
-          "imageUrl": "https://i.natgeofe.com/n/560b293d-80b2-4449-ad6c-036a249d46f8/rio-de-janeiro-travel_square.jpg",
-          "description": "A lively city known for its stunning beaches, vibrant carnival celebrations, and iconic landmarks."
+          "description": "A lively city known for its stunning beaches, vibrant carnival celebrations, and iconic landmarks.",
+          "image": {
+            "src": "images/rio-de-janeiro.jpg",
+            "alt": "Sunset over Rio de Janeiro with Christ the Redeemer and Sugarloaf Mountain",
+            "credit": "Donatas Dabravolskas",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boca_da_Ba%C3%ADa_de_Guanabara_e_orlas_artificiais_-_Parque_do_Flamengo,_Fortes_Hist%C3%B3ricos_de_Niter%C3%B3i,_Monumento_Natural_do_P%C3%A3o_de_A%C3%A7%C3%BAcar,_orla_mar%C3%ADtima_de_Copacabana_-_Rio_de_Janeiro_-_20240623064031.jpg"
+          }
         },
         {
           "name": "São Paulo, Brazil",
-          "imageUrl": "https://i.natgeofe.com/n/c4e193b2-a612-4e00-9e4b-026f33bf8ad6/skyline-sao-paulo-brazil_4x3.jpg",
-          "description": "The financial hub with diverse culture, arts, and a vibrant nightlife."
+          "description": "The financial hub with diverse culture, arts, and a vibrant nightlife.",
+          "image": {
+            "src": "images/sao-paulo.jpg",
+            "alt": "Facade of the Conjunto Nacional building on Avenida Paulista, São Paulo",
+            "credit": "Wilfredo Rodríguez (Wilfredor)",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Facade_of_the_Conjunto_Nacional_cropped_version.jpg"
+          }
         }
       ]
     }
@@ -53,28 +95,56 @@
     {
       "id": 1,
       "name": "Angkor Wat, Cambodia",
-      "imageUrl": "https://i.natgeofe.com/n/33aea450-9f28-4594-9149-398ef5c16c17/3293.jpg",
-      "description": "A UNESCO World Heritage site and the largest religious monument in the world."
+      "description": "A UNESCO World Heritage site and the largest religious monument in the world.",
+      "image": {
+        "src": "images/angkor-wat.jpg",
+        "alt": "Angkor Wat temple reflected in a pond under a blue sky",
+        "credit": "Satdeep Gill",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_with_its_reflection_(cropped).jpg"
+      }
     },
     {
       "id": 2,
       "name": "Taj Mahal, India",
-      "imageUrl": "https://i.natgeofe.com/n/a95542a2-c8e3-4817-91a9-ba9d89cec383/00000161-7323-d279-ad6f-f7ff7a2a0000.jpg",
-      "description": "An iconic symbol of love and a masterpiece of Mughal architecture."
+      "description": "An iconic symbol of love and a masterpiece of Mughal architecture.",
+      "image": {
+        "src": "images/taj-mahal.jpg",
+        "alt": "The Taj Mahal framed by a red sandstone archway",
+        "credit": "Diego Delso",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Taj_Mahal-Agra_India0023.JPG"
+      }
     }
   ],
   "beaches": [
     {
       "id": 1,
       "name": "Bora Bora, French Polynesia",
-      "imageUrl": "https://cache.marriott.com/content/dam/marriott-renditions/BOBXR/bobxr-exterior-aerialview-1580-hor-wide.jpg",
-      "description": "An island known for its stunning turquoise waters and luxurious overwater bungalows."
+      "description": "An island known for its stunning turquoise waters and luxurious overwater bungalows.",
+      "image": {
+        "src": "images/bora-bora.jpg",
+        "alt": "Mount Otemanu rising above the turquoise lagoon of Bora Bora",
+        "credit": "rachel_thecat",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bora_Bora_-_Mt_Otemanu.jpg"
+      }
     },
     {
       "id": 2,
       "name": "Copacabana Beach, Brazil",
-      "imageUrl": "https://lp-cms-production.imgix.net/2019-06/GettyImages-547005343_super.jpg",
-      "description": "A famous beach in Rio de Janeiro, Brazil, with a vibrant atmosphere and scenic views."
+      "description": "A famous beach in Rio de Janeiro, Brazil, with a vibrant atmosphere and scenic views.",
+      "image": {
+        "src": "images/copacabana.jpg",
+        "alt": "Palm trees above the wave-patterned promenade of Copacabana Beach",
+        "credit": "Donatas Dabravolskas",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Top_Down_View_of_Copacabana_Mosaic_and_Palm_Trees_3.jpg"
+      }
     }
   ]
 }

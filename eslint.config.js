@@ -5,11 +5,11 @@ export default [
   { ignores: ["node_modules/", "test-results/", "playwright-report/"] },
   js.configs.recommended,
   {
-    files: ["travel_recommendation.js"],
+    files: ["travel_recommendation.js", "contact.js"],
     languageOptions: { sourceType: "script", globals: globals.browser },
   },
   {
-    files: ["*.config.js", "eslint.config.js", "tests/**/*.js"],
+    files: ["*.config.js", "eslint.config.js", "tests/**/*.js", "scripts/**/*.js"],
     languageOptions: { globals: globals.node },
   },
   {

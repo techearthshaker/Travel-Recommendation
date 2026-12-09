@@ -27,6 +27,8 @@ Then open http://localhost:8080.
 | `npm run lint:html`    | HTML validation, including accessibility rules        |
 | `npm run format:check` | Prettier formatting check (`npm run format` fixes it) |
 | `npm run check`        | All three of the above                                |
+| `npm run test:unit`    | Unit tests (Node test runner)                         |
+| `npm run check:branch` | Checks the branch name against the convention         |
 | `npm run test:e2e`     | Playwright smoke tests on desktop and mobile          |
 
 The first time you run the smoke tests, install the browser:
@@ -39,14 +41,17 @@ The same checks run in CI on every pull request. A pre-commit hook formats and l
 
 ## Project layout
 
-| Path                                             | Purpose                   |
-| ------------------------------------------------ | ------------------------- |
-| `index.html`, `about_us.html`, `contact_us.html` | Pages                     |
-| `travel_recommendation.js`                       | Search and results        |
-| `travel_recommendation.css`                      | Styles                    |
-| `travel_recommendation_api.json`                 | Destination data          |
-| `tests/`                                         | Playwright smoke tests    |
-| `docs/`                                          | Research, PRD and roadmap |
+| Path                                             | Purpose                                                 |
+| ------------------------------------------------ | ------------------------------------------------------- |
+| `index.html`, `about_us.html`, `contact_us.html` | Pages                                                   |
+| `travel_recommendation.js`                       | Search and result cards                                 |
+| `contact.js`                                     | Contact form (set `data-endpoint` in `contact_us.html`) |
+| `travel_recommendation.css`                      | Styles                                                  |
+| `travel_recommendation_api.json`                 | Destination data, including image credits               |
+| `images/`                                        | Licensed photos (credits in `docs/image-credits.md`)    |
+| `tests/`                                         | Playwright tests                                        |
+| `docs/`                                          | Research, PRD, roadmap and image credits                |
+| `docs/content/`                                  | Editorial guidelines, guide template, fact-check list   |
 
 ## Contributing
 

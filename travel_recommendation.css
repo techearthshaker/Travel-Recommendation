@@ -4,6 +4,10 @@
   box-sizing: border-box;
 }
 
+[hidden] {
+  display: none !important;
+}
+
 body {
   font-family: Arial, sans-serif;
   position: relative;
@@ -19,7 +23,7 @@ body::before {
   left: 0;
   right: 0;
   bottom: 0;
-  background-image: url("los_angeles.jpg");
+  background-image: url("images/hero-angkor-wat.jpg");
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -149,6 +153,24 @@ body::before {
   width: 500px;
 }
 
+.card img {
+  display: block;
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px 12px 0 0;
+}
+
+.photo-credit {
+  padding: 4px 12px 0;
+  font-size: 11px;
+  color: #555;
+}
+
+.photo-credit a {
+  color: inherit;
+}
+
 .card .inner {
   padding: 8px 12px;
 }
@@ -207,60 +229,54 @@ body::before {
   border-radius: 8px;
 }
 
-.our-team {
-  padding: 60px 0;
+.about-us p + p {
+  margin-top: 12px;
+}
+
+.principles {
+  padding: 40px 0 60px;
   text-align: center;
   color: white;
 }
 
-.our-team h2 {
+.principles h2 {
   font-size: 36px;
-  margin-bottom: 40px;
+  margin-bottom: 32px;
 }
 
-.team-members {
+.principle-list {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   gap: 20px;
+  padding: 0 20px;
 }
 
-.team-member {
+.principle {
   background-color: #0008;
   border-radius: 10px;
-  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
   padding: 20px;
-  text-align: center;
-  max-width: 200px;
+  text-align: left;
+  max-width: 260px;
 }
 
-.team-member img {
-  width: 100px;
-  height: 100px;
-  border-radius: 50%;
-  margin-bottom: 15px;
-}
-
-.team-member h3 {
-  font-size: 24px;
+.principle h3 {
+  font-size: 22px;
   margin-bottom: 10px;
 }
 
-.team-member p {
-  font-size: 14px;
-  margin-bottom: 15px;
+.principle p {
+  font-size: 15px;
+  line-height: 1.5;
 }
 
-.team-role {
-  background-color: #16a085;
-  color: white;
-  padding: 10px 20px;
-  border: none;
-  border-radius: 5px;
-  cursor: pointer;
+.principles-note {
+  margin-top: 28px;
+  font-size: 16px;
 }
 
-.team-role:hover {
-  background-color: #1abc9c;
+.principles-note a {
+  color: #7fe3cf;
 }
 
 .contact-us {
@@ -330,4 +346,50 @@ body::before {
   padding-bottom: 8px;
   background-color: green;
   color: white;
+}
+
+.hp-field {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.form-status {
+  margin-top: 10px;
+  min-height: 1.2em;
+}
+
+.form-status[data-kind="error"] {
+  color: #ffb4a8;
+}
+
+.form-status[data-kind="success"] {
+  color: #9ff0c5;
+}
+
+.form-unavailable {
+  background-color: #0006;
+  border-radius: 4px;
+  padding: 16px;
+  margin-right: 12px;
+  font-size: 18px;
+}
+
+.right form button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.bg-credit {
+  margin-top: auto;
+  padding: 8px 16px;
+  font-size: 11px;
+  color: #ffffffcc;
+  text-align: right;
+}
+
+.bg-credit a {
+  color: inherit;
 }
