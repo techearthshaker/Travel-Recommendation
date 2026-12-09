@@ -18,7 +18,7 @@ The exact domain as entered in Plausible.
 
 ## Then, in the repository
 
-- Add the Plausible script to every page, and connect the existing `tb:track` events
+- Add the Plausible script to every page, and connect the existing `threshold:track` events
   (see [docs/email/README.md](../email/README.md)) to Plausible goals.
 - Update `privacy.html` (analytics section) and `docs/legal-review.md`.
 - Tests confirm the script loads only from Plausible and no other tracker is added.

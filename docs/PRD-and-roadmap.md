@@ -1,10 +1,10 @@
-# TravelBloom — PRD & Roadmap
+# Threshold — PRD & Roadmap
 
 Dec 9, 2026 · Exported from the [live doc](https://claude.ai/artifact/R3BbiS89aCfqwqzRNupJXi), which has the diagrams and comments.
 
 ## 1. Summary and recommendation
 
-Rebuild TravelBloom as **the trip planner for temples, pilgrimage routes and heritage sites**, earning from tour and hotel commissions. Validate the niche in 12 weeks before building the full product. The target is about $25–55K a year by month 24, and the go/no-go gates in section 12 stop spending early if traction doesn't appear.
+Rebuild the project (formerly TravelBloom, now **Threshold**) as **the trip planner for temples, pilgrimage routes and heritage sites**, earning from tour and hotel commissions. Validate the niche in 12 weeks before building the full product. The target is about $25–55K a year by month 24, and the go/no-go gates in section 12 stop spending early if traction doesn't appear.
 
 ### Why this niche
 
@@ -110,7 +110,7 @@ The MVP has 14 P0 requirements across 4 epics, all shippable by month 9. P0 = mu
 | D2  | Accounts with magic link or Google sign-in                   | P0       | 1     | Saved trips, preferences. GDPR export and delete.                                                       |
 | D3  | **Affiliate link layer**                                     | P0       | 0     | Central link service with partner, sub-ID, page and position tracking. Disclosure shown above the fold. |
 | D4  | Display ads                                                  | P1       | 2     | Only after 50K sessions/month. Never inside the planner flow. Core Web Vitals stay green.               |
-| D5  | Premium tier ("TravelBloom Plus")                            | P1       | 2     | Offline PDF, unlimited plans, closure and price alerts, ad-free. Stripe billing.                        |
+| D5  | Premium tier ("Threshold Plus")                              | P1       | 2     | Offline PDF, unlimited plans, closure and price alerts, ad-free. Stripe billing.                        |
 | D6  | Trip reminder emails                                         | P1       | 1     | T–30, T–7 and T–1 day emails: what to pack, closures, tickets not yet booked                            |
 | D7  | Contact form that works                                      | P0       | 0     | Sends to inbox and CRM. Spam-protected. Auto-reply.                                                     |
 
@@ -239,7 +239,7 @@ Targets: p95 latency under 20 s (stream day by day), LLM cost under $0.05 per pl
 
 ### Migration from the current repository
 
-- Keep: colour palette and hero styling as a reference, the TravelBloom logo (if the brand is kept).
+- Keep: colour palette and hero styling as a reference, nothing from the old TravelBloom branding: the brand is now Threshold, and `logo.png` (of unknown origin) is to be replaced.
 - Convert: the `temples` entries in `travel_recommendation_api.json` become the first `site` rows, with images replaced.
 - Retire: the keyword `if/else` search, the comma `.join()` bug and the empty BOOK NOW and Visit buttons.
 
@@ -255,7 +255,7 @@ Tours and tickets are the primary revenue line, hotels the secondary one, then a
 | **Hotels near sites**                | Booking.com, Agoda (Asia), Expedia; or one aggregator such as Stay22 or Travelpayouts to start | about 4% of booking value (Booking.com), 2–6% (Expedia) | Phase 0, week 2                | "Where to stay near X" block, plus a planner nightly slot                                     |
 | **Transfers, rail, eSIM, insurance** | 12Go (Asia rail and bus), airport transfers, eSIM and travel insurance programs                | Varies, flat fee or %                                   | Phase 1                        | Contextual, only where the guide's "getting there" section needs it                           |
 | **Display ads**                      | Mediavine, then Raptive                                                                        | Travel RPM about $6–20                                  | Phase 2, at 50K sessions/month | Guides only. Never in the planner or checkout path. Max 1 ad per 600 words.                   |
-| **TravelBloom Plus**                 | Stripe                                                                                         | $5/month or $29/year                                    | Phase 2                        | Offline PDF, unlimited plans, closure alerts, ad-free                                         |
+| **Threshold Plus**                   | Stripe                                                                                         | $5/month or $29/year                                    | Phase 2                        | Offline PDF, unlimited plans, closure alerts, ad-free                                         |
 | **Sponsorships**                     | Tourism boards, heritage foundations, local tour operators                                     | $500–5,000 per campaign                                 | Phase 3                        | Clearly labelled "Sponsored". Never alters verified facts.                                    |
 | **B2B itinerary tool**               | Small tour operators, community groups                                                         | $29–99/month                                            | Phase 3                        | White-label PDF and share link                                                                |
 
@@ -370,7 +370,7 @@ Two blockers must be cleared before any public launch: **every hot-linked image 
 - [ ] Remove all images hot-linked from National Geographic and other third-party sites in `travel_recommendation_api.json`. Use only CC0/licensed (Unsplash, Pexels, Wikimedia Commons with attribution) or our own photos.
 - [ ] Replace the placeholder About page and fictional team ("John Doe", "Mike Tyson") with real founders or a plain brand story.
 - [ ] Make the contact form actually send, or remove it.
-- [ ] Choose and register a distinctive brand and domain, and check trademarks (the "TravelBloom" name and layout match a widely used course template).
+- [ ] Choose and register a distinctive brand and domain, and check trademarks (the "TravelBloom" name and layout match a widely used course template). Brand chosen: **Threshold** (2026-12-09); domain and trademark check still to do.
 
 ### Legal and policy
 
@@ -530,7 +530,7 @@ Most open questions are now decided; see [decisions.md](decisions.md) for the re
 
 - [x] **Niche:** temples, pilgrimage and heritage sites.
 - [x] **Time and money:** lean budget (about $5.5K) for year 1. Founder hours per week are still to be confirmed.
-- [x] **Brand:** rebrand before launch. Name proposals are in [brand-names.md](brand-names.md).
+- [x] **Brand:** rebranded to **Threshold** (2026-12-09). Domain still to buy; see [brand-names.md](brand-names.md).
 - [x] **Starting region:** Southeast Asia + Japan first, then worldwide in the order set in section 5, ending with the Arctic.
 - [x] **Hosting and email:** Vercel from Phase 0, and Brevo for the newsletter and contact form.
 - [ ] **Developer:** will you build it yourself, or hire a freelancer for about 60 hours in Phase 0?

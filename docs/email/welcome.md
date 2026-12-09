@@ -11,7 +11,7 @@ expectations.
 
 Hello,
 
-Welcome to TravelBloom. Here's the checklist you signed up for:
+Welcome to Threshold. Here's the checklist you signed up for:
 
 **[Print the Buddhist temple etiquette checklist]** → `/checklists/buddhist-etiquette/`
 
@@ -35,7 +35,7 @@ practical tip. Every fact in our guides shows when we last checked it against an
 Reply to this email any time. A real person reads every reply, and we love hearing what you're
 planning.
 
-The TravelBloom team
+The Threshold team
 
 ---
 

@@ -9,11 +9,11 @@ setup are in [docs/setup/brevo.md](../setup/brevo.md).
 
 ## Tracking conversions
 
-On a successful signup, the page fires a `tb:track` browser event named `email_signup`, with the
+On a successful signup, the page fires a `threshold:track` browser event named `email_signup`, with the
 page as `source` (for example `site:angkor-wat`). When analytics is added, listen for it:
 
 ```js
-window.addEventListener("tb:track", (e) => analytics.track(e.detail.name, e.detail));
+window.addEventListener("threshold:track", (e) => analytics.track(e.detail.name, e.detail));
 ```
 
 ## Emails

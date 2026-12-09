@@ -31,6 +31,6 @@ link)_
 
 Happy planning,
 
-The TravelBloom team
+The Threshold team
 
-_You're getting this because you signed up at TravelBloom. [Unsubscribe]_
+_You're getting this because you signed up at Threshold. [Unsubscribe]_

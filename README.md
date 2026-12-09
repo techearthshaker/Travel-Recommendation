@@ -1,4 +1,4 @@
-# TravelBloom
+# Threshold
 
 A trip planner for temples, pilgrimage routes and heritage sites. Today it is a static site
 (HTML, CSS, vanilla JavaScript, and a JSON data file). The plan to grow it into a product is in
