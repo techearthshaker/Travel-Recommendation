@@ -39,14 +39,17 @@ The same checks run in CI on every pull request. A pre-commit hook formats and l
 
 ## Project layout
 
-| Path                                             | Purpose                   |
-| ------------------------------------------------ | ------------------------- |
-| `index.html`, `about_us.html`, `contact_us.html` | Pages                     |
-| `travel_recommendation.js`                       | Search and results        |
-| `travel_recommendation.css`                      | Styles                    |
-| `travel_recommendation_api.json`                 | Destination data          |
-| `tests/`                                         | Playwright smoke tests    |
-| `docs/`                                          | Research, PRD and roadmap |
+| Path                                             | Purpose                                                 |
+| ------------------------------------------------ | ------------------------------------------------------- |
+| `index.html`, `about_us.html`, `contact_us.html` | Pages                                                   |
+| `travel_recommendation.js`                       | Search and result cards                                 |
+| `contact.js`                                     | Contact form (set `data-endpoint` in `contact_us.html`) |
+| `travel_recommendation.css`                      | Styles                                                  |
+| `travel_recommendation_api.json`                 | Destination data, including image credits               |
+| `images/`                                        | Licensed photos (credits in `docs/image-credits.md`)    |
+| `tests/`                                         | Playwright tests                                        |
+| `docs/`                                          | Research, PRD, roadmap and image credits                |
+| `docs/content/`                                  | Editorial guidelines, guide template, fact-check list   |
 
 ## Contributing
 

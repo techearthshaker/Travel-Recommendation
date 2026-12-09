@@ -4,6 +4,10 @@
   box-sizing: border-box;
 }
 
+[hidden] {
+  display: none !important;
+}
+
 body {
   font-family: Arial, sans-serif;
   position: relative;
@@ -19,7 +23,7 @@ body::before {
   left: 0;
   right: 0;
   bottom: 0;
-  background-image: url("los_angeles.jpg");
+  background-image: url("images/hero-angkor-wat.jpg");
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -376,4 +380,16 @@ body::before {
 .right form button:disabled {
   opacity: 0.6;
   cursor: wait;
+}
+
+.bg-credit {
+  margin-top: auto;
+  padding: 8px 16px;
+  font-size: 11px;
+  color: #ffffffcc;
+  text-align: right;
+}
+
+.bg-credit a {
+  color: inherit;
 }

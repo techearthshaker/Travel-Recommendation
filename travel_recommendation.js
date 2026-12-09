@@ -21,11 +21,10 @@ function photoCredit(image) {
 }
 
 function cardHtml(place) {
-  // Older entries only have imageUrl and no credit; they are being replaced with licensed images.
-  const image = place.image || { src: place.imageUrl, alt: place.name };
+  const { image } = place;
   return `<div class="card">
     <img src="${escapeHtml(image.src)}" alt="${escapeHtml(image.alt)}" width="500" height="300" loading="lazy" />
-    ${image.credit ? photoCredit(image) : ""}
+    ${photoCredit(image)}
     <div class="inner">
       <h3>${escapeHtml(place.name)}</h3>
       <p>${escapeHtml(place.description)}</p>
