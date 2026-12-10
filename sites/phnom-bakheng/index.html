@@ -13,6 +13,20 @@
       rel="canonical"
       href="https://techearthshaker.github.io/Travel-Recommendation/sites/phnom-bakheng/"
     />
+    <link
+      rel="preload"
+      href="../../fonts/alegreya-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="../../fonts/alegreya-sans-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <link rel="stylesheet" href="../../travel_recommendation.css" />
 
     <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
@@ -86,17 +100,26 @@
     </script>
   </head>
   <body class="guide-page">
-    <nav class="navbar" aria-label="Main">
-      <div class="logo">
-        <img src="../../logo.png" alt="" />
-        <span>Threshold</span>
-      </div>
-      <ul class="nav-links">
-        <li><a href="../../index.html">Home</a></li>
-        <li><a href="../../about_us.html">About Us</a></li>
-        <li><a href="../../contact_us.html">Contact Us</a></li>
-      </ul>
-    </nav>
+    <header class="site-header">
+      <nav class="navbar" aria-label="Main">
+        <a class="brand" href="../../index.html"
+          ><svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+            <path
+              d="M2 6.5h28M6 12.5h20M9.5 8v21M22.5 8v21"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="3"
+            /></svg
+          ><span>Threshold</span></a
+        >
+        <ul class="nav-links">
+          <li><a href="../../index.html#destinations">Destinations</a></li>
+          <li><a href="../../index.html#etiquette">Etiquette</a></li>
+          <li><a href="../../about_us.html">About</a></li>
+          <li><a href="../../contact_us.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
     <p class="draft-banner" role="note">
       <strong>Draft.</strong> This page has not been fact-checked yet. Confirm hours, prices and
       rules with the official sources before you travel.
@@ -110,7 +133,10 @@
         </ol>
       </nav>
       <header class="guide-header">
-        <p class="guide-kicker">Hindu · Temple-mountain · UNESCO World Heritage</p>
+        <p class="guide-kicker">
+          Hindu temple-mountain in Siem Reap, Cambodia
+          <span class="unesco">UNESCO World Heritage Site</span>
+        </p>
         <h1>Phnom Bakheng</h1>
         <p class="guide-summary">
           The first great temple-mountain of Angkor, on a hill between Angkor Wat and Angkor Thom.
@@ -156,209 +182,228 @@
           >
         </figcaption>
       </figure>
-      <nav class="toc" aria-label="On this page">
-        <ul>
-          <li><a href="#overview">Overview</a></li>
-          <li><a href="#hours">Opening hours</a></li>
-          <li><a href="#ticket-price">Tickets</a></li>
-          <li><a href="#dress-code">Dress code</a></li>
-          <li><a href="#best-time">Best time to visit</a></li>
-          <li><a href="#time-needed">How long to spend</a></li>
-          <li><a href="#getting-there">Getting there</a></li>
-          <li><a href="#accessibility">Accessibility</a></li>
-          <li><a href="#etiquette">Etiquette</a></li>
-          <li><a href="#what-to-see">What to see</a></li>
-          <li><a href="#nearby">Nearby</a></li>
-          <li><a href="#tours">Tours</a></li>
-          <li><a href="#faq">FAQ</a></li>
-        </ul>
-      </nav>
-      <section id="overview">
-        <h2>Overview</h2>
-        <p>
-          Phnom Bakheng was built around the year 900 by King Yasovarman I, on a natural hill at the
-          centre of his new capital, Yasodharapura. It was dedicated to Shiva and is the oldest of
-          the great temple-mountains of Angkor.
-        </p>
-        <p>
-          Its tiers once held 108 small towers, a number with deep meaning in Hindu and Buddhist
-          cosmology. Most are now ruined.
-        </p>
-        <p>
-          Today it is best known as a sunset viewpoint over the forest toward Angkor Wat. The number
-          of people allowed on top at once is limited, so it gets busy late in the day.
-        </p>
-      </section>
+      <div class="guide-body">
+        <nav class="toc" aria-labelledby="toc-title">
+          <h2 id="toc-title">On this page</h2>
+          <ul>
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#plan">Plan your visit</a></li>
+            <li><a href="#etiquette">Etiquette</a></li>
+            <li><a href="#what-to-see">What to see</a></li>
+            <li><a href="#nearby">Nearby</a></li>
+            <li><a href="#tours">Tours</a></li>
+            <li><a href="#faq">Questions</a></li>
+          </ul>
+        </nav>
+        <div class="guide-main">
+          <section id="overview">
+            <h2>Overview</h2>
+            <p>
+              Phnom Bakheng was built around the year 900 by King Yasovarman I, on a natural hill at
+              the centre of his new capital, Yasodharapura. It was dedicated to Shiva and is the
+              oldest of the great temple-mountains of Angkor.
+            </p>
+            <p>
+              Its tiers once held 108 small towers, a number with deep meaning in Hindu and Buddhist
+              cosmology. Most are now ruined.
+            </p>
+            <p>
+              Today it is best known as a sunset viewpoint over the forest toward Angkor Wat. The
+              number of people allowed on top at once is limited, so it gets busy late in the day.
+            </p>
+          </section>
 
-      <div class="fact-grid">
-        <section class="fact" id="hours">
-          <h2>Opening hours</h2>
-          <p>
-            Open later than most temples, until after sunset. Numbers on the summit are limited
-            (around 300 at a time), and staff stop letting people up once it is full.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.angkorenterprise.gov.kh" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
+          <section id="plan" class="essentials" aria-labelledby="plan-title">
+            <h2 id="plan-title">Plan your visit</h2>
+            <div class="fact-grid">
+              <section class="fact" id="hours">
+                <h3>Opening hours</h3>
+                <div class="fact-body">
+                  <p>
+                    Open later than most temples, until after sunset. Numbers on the summit are
+                    limited (around 300 at a time), and staff stop letting people up once it is
+                    full.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.angkorenterprise.gov.kh" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
 
-        <section class="fact" id="ticket-price">
-          <h2>Tickets</h2>
-          <p>
-            Entry is included in the Angkor Pass.
-            <a href="../../destinations/siem-reap/#ticket-price">See pass prices</a>.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.angkorenterprise.gov.kh" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="dress-code">
-          <h2>Dress code</h2>
-          <p>Cover shoulders and knees: this is checked before you climb the temple.</p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://apsara.gov.kh" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
+              <section class="fact" id="ticket-price">
+                <h3>Tickets</h3>
+                <div class="fact-body">
+                  <p>
+                    Entry is included in the Angkor Pass.
+                    <a href="../../destinations/siem-reap/#ticket-price">See pass prices</a>.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.angkorenterprise.gov.kh" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="dress-code">
+                <h3>Dress code</h3>
+                <div class="fact-body">
+                  <p>Cover shoulders and knees: this is checked before you climb the temple.</p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://apsara.gov.kh" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
 
-        <section class="fact" id="best-time">
-          <h2>Best time to visit</h2>
-          <p>
-            For sunset, start the walk up by about 16:00 to get a place on top. For far fewer
-            people, go early in the morning instead.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.tourismcambodia.org" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="time-needed">
-          <h2>How long to spend</h2>
-          <p>Allow an hour, or an hour and a half for sunset including the walk up and down.</p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.tourismcambodia.org" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="getting-there">
-          <h2>Getting there</h2>
-          <p>
-            Between Angkor Wat and the South Gate of Angkor Thom. A path climbs the hill in about 15
-            to 20 minutes on foot.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.tourismcambodia.org" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="accessibility">
-          <h2>Accessibility</h2>
-          <p>
-            A steady uphill walk on a path, then steep steps up the temple itself. There is no other
-            way up.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://apsara.gov.kh" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
+              <section class="fact" id="best-time">
+                <h3>Best time to visit</h3>
+                <div class="fact-body">
+                  <p>
+                    For sunset, start the walk up by about 16:00 to get a place on top. For far
+                    fewer people, go early in the morning instead.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.tourismcambodia.org" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="time-needed">
+                <h3>How long to spend</h3>
+                <div class="fact-body">
+                  <p>
+                    Allow an hour, or an hour and a half for sunset including the walk up and down.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.tourismcambodia.org" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="getting-there">
+                <h3>Getting there</h3>
+                <div class="fact-body">
+                  <p>
+                    Between Angkor Wat and the South Gate of Angkor Thom. A path climbs the hill in
+                    about 15 to 20 minutes on foot.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.tourismcambodia.org" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="accessibility">
+                <h3>Accessibility</h3>
+                <div class="fact-body">
+                  <p>
+                    A steady uphill walk on a path, then steep steps up the temple itself. There is
+                    no other way up.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://apsara.gov.kh" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+            </div>
+          </section>
+
+          <section id="etiquette">
+            <h2>Etiquette</h2>
+            <ul>
+              <li>Cover shoulders and knees.</li>
+              <li>Don&#39;t climb on the small towers or the edges of the terraces.</li>
+              <li>At sunset, share the best spots and don&#39;t block others&#39; views.</li>
+              <li>Take your litter back down.</li>
+            </ul>
+          </section>
+          <section id="what-to-see">
+            <h2>What to see</h2>
+            <h3>The sunset view</h3>
+            <p>
+              From the top, look south-east to the towers of Angkor Wat in the forest, and west to
+              the West Baray reservoir.
+            </p>
+            <h3>The temple-mountain</h3>
+            <p>
+              Walk around the base and imagine the 108 towers on its five tiers, standing for Mount
+              Meru.
+            </p>
+          </section>
+          <section id="nearby">
+            <h2>Nearby sites</h2>
+            <ul>
+              <li>
+                <a href="../angkor-wat/">Angkor Wat</a>: The largest temple of Angkor, built as a
+                Hindu temple to Vishnu and used for Buddhist worship for centuries. Famous for
+                sunrise over its five towers and nearly a kilometre of carved galleries.
+              </li>
+              <li>
+                <a href="../baphuon/">Baphuon</a>: A towering 11th-century temple-mountain in Angkor
+                Thom, famous for being taken apart and put back together, stone by stone.
+              </li>
+              <li>
+                <a href="../bayon/">Bayon</a>: The state temple at the heart of Angkor Thom, crowded
+                with towers carved with huge, calm stone faces. Its bas-reliefs show daily life and
+                battles in the Khmer Empire.
+              </li>
+              <li><a href="../../destinations/siem-reap/">All sites around Siem Reap</a></li>
+            </ul>
+          </section>
+          <section id="tours">
+            <h2>Tours and guides</h2>
+            <p>
+              We're still choosing which tours and guides to recommend here. Until then, you can
+              hire a licensed local guide: ask to see their guide licence before you agree a price.
+            </p>
+          </section>
+          <section id="faq">
+            <h2>Frequently asked questions</h2>
+            <h3>Is Phnom Bakheng good for sunset?</h3>
+            <p>
+              Yes, it&#39;s the classic sunset spot at Angkor, but it is crowded and numbers are
+              limited. Arrive early, or choose Pre Rup for a quieter sunset.
+            </p>
+            <h3>How long is the walk up Phnom Bakheng?</h3>
+            <p>About 15 to 20 minutes on a sloping path, then steep steps up the temple.</p>
+          </section>
+          <section id="sources" class="sources">
+            <h2>Sources</h2>
+            <ul>
+              <li>
+                <a href="https://www.angkorenterprise.gov.kh" target="_blank" rel="noopener"
+                  >Angkor Enterprise (official ticket office)</a
+                >
+              </li>
+              <li>
+                <a href="https://apsara.gov.kh" target="_blank" rel="noopener"
+                  >APSARA National Authority</a
+                >
+              </li>
+              <li>
+                <a href="https://whc.unesco.org/en/list/668" target="_blank" rel="noopener"
+                  >UNESCO World Heritage: Angkor</a
+                >
+              </li>
+            </ul>
+          </section>
+        </div>
       </div>
-
-      <section id="etiquette">
-        <h2>Etiquette</h2>
-        <ul>
-          <li>Cover shoulders and knees.</li>
-          <li>Don&#39;t climb on the small towers or the edges of the terraces.</li>
-          <li>At sunset, share the best spots and don&#39;t block others&#39; views.</li>
-          <li>Take your litter back down.</li>
-        </ul>
-      </section>
-      <section id="what-to-see">
-        <h2>What to see</h2>
-        <h3>The sunset view</h3>
-        <p>
-          From the top, look south-east to the towers of Angkor Wat in the forest, and west to the
-          West Baray reservoir.
-        </p>
-        <h3>The temple-mountain</h3>
-        <p>
-          Walk around the base and imagine the 108 towers on its five tiers, standing for Mount
-          Meru.
-        </p>
-      </section>
-      <section id="nearby">
-        <h2>Nearby sites</h2>
-        <ul>
-          <li>
-            <a href="../angkor-wat/">Angkor Wat</a>: The largest temple of Angkor, built as a Hindu
-            temple to Vishnu and used for Buddhist worship for centuries. Famous for sunrise over
-            its five towers and nearly a kilometre of carved galleries.
-          </li>
-          <li>
-            <a href="../baphuon/">Baphuon</a>: A towering 11th-century temple-mountain in Angkor
-            Thom, famous for being taken apart and put back together, stone by stone.
-          </li>
-          <li>
-            <a href="../bayon/">Bayon</a>: The state temple at the heart of Angkor Thom, crowded
-            with towers carved with huge, calm stone faces. Its bas-reliefs show daily life and
-            battles in the Khmer Empire.
-          </li>
-          <li><a href="../../destinations/siem-reap/">All sites around Siem Reap</a></li>
-        </ul>
-      </section>
-      <section id="tours">
-        <h2>Tours and guides</h2>
-        <p>
-          We're still choosing which tours and guides to recommend here. Until then, you can hire a
-          licensed local guide: ask to see their guide licence before you agree a price.
-        </p>
-      </section>
-      <section id="faq">
-        <h2>Frequently asked questions</h2>
-        <h3>Is Phnom Bakheng good for sunset?</h3>
-        <p>
-          Yes, it&#39;s the classic sunset spot at Angkor, but it is crowded and numbers are
-          limited. Arrive early, or choose Pre Rup for a quieter sunset.
-        </p>
-        <h3>How long is the walk up Phnom Bakheng?</h3>
-        <p>About 15 to 20 minutes on a sloping path, then steep steps up the temple.</p>
-      </section>
-      <section id="sources" class="sources">
-        <h2>Sources</h2>
-        <ul>
-          <li>
-            <a href="https://www.angkorenterprise.gov.kh" target="_blank" rel="noopener"
-              >Angkor Enterprise (official ticket office)</a
-            >
-          </li>
-          <li>
-            <a href="https://apsara.gov.kh" target="_blank" rel="noopener"
-              >APSARA National Authority</a
-            >
-          </li>
-          <li>
-            <a href="https://whc.unesco.org/en/list/668" target="_blank" rel="noopener"
-              >UNESCO World Heritage: Angkor</a
-            >
-          </li>
-        </ul>
-      </section>
     </main>
     <aside class="signup" aria-labelledby="signup-title" hidden>
       <h2 id="signup-title">Get the temple etiquette checklist and new guides</h2>
@@ -391,9 +436,23 @@
     <script src="../../signup.js"></script>
 
     <footer class="site-footer">
-      <a href="../../privacy.html">Privacy</a>
-      <a href="../../terms.html">Terms</a>
-      <a href="../../disclosure.html">Affiliate disclosure</a>
+      <p class="footer-brand">
+        <svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <path
+            d="M2 6.5h28M6 12.5h20M9.5 8v21M22.5 8v21"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3"
+          /></svg
+        ><span>Threshold: practical, respectful guides to sacred sites.</span>
+      </p>
+      <ul class="footer-links">
+        <li><a href="../../about_us.html">About</a></li>
+        <li><a href="../../contact_us.html">Contact</a></li>
+        <li><a href="../../privacy.html">Privacy</a></li>
+        <li><a href="../../terms.html">Terms</a></li>
+        <li><a href="../../disclosure.html">Affiliate disclosure</a></li>
+      </ul>
     </footer>
   </body>
 </html>

@@ -13,6 +13,20 @@
       rel="canonical"
       href="https://techearthshaker.github.io/Travel-Recommendation/sites/angkor-wat/"
     />
+    <link
+      rel="preload"
+      href="../../fonts/alegreya-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="../../fonts/alegreya-sans-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <link rel="stylesheet" href="../../travel_recommendation.css" />
 
     <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
@@ -102,17 +116,26 @@
     </script>
   </head>
   <body class="guide-page">
-    <nav class="navbar" aria-label="Main">
-      <div class="logo">
-        <img src="../../logo.png" alt="" />
-        <span>Threshold</span>
-      </div>
-      <ul class="nav-links">
-        <li><a href="../../index.html">Home</a></li>
-        <li><a href="../../about_us.html">About Us</a></li>
-        <li><a href="../../contact_us.html">Contact Us</a></li>
-      </ul>
-    </nav>
+    <header class="site-header">
+      <nav class="navbar" aria-label="Main">
+        <a class="brand" href="../../index.html"
+          ><svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+            <path
+              d="M2 6.5h28M6 12.5h20M9.5 8v21M22.5 8v21"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="3"
+            /></svg
+          ><span>Threshold</span></a
+        >
+        <ul class="nav-links">
+          <li><a href="../../index.html#destinations">Destinations</a></li>
+          <li><a href="../../index.html#etiquette">Etiquette</a></li>
+          <li><a href="../../about_us.html">About</a></li>
+          <li><a href="../../contact_us.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
     <p class="draft-banner" role="note">
       <strong>Draft.</strong> This page has not been fact-checked yet. Confirm hours, prices and
       rules with the official sources before you travel.
@@ -126,7 +149,10 @@
         </ol>
       </nav>
       <header class="guide-header">
-        <p class="guide-kicker">Hindu and Buddhist · Temple · UNESCO World Heritage</p>
+        <p class="guide-kicker">
+          Hindu and Buddhist temple in Siem Reap, Cambodia
+          <span class="unesco">UNESCO World Heritage Site</span>
+        </p>
         <h1>Angkor Wat</h1>
         <p class="guide-summary">
           The largest temple of Angkor, built as a Hindu temple to Vishnu and used for Buddhist
@@ -171,282 +197,304 @@
           >
         </figcaption>
       </figure>
-      <nav class="toc" aria-label="On this page">
-        <ul>
-          <li><a href="#overview">Overview</a></li>
-          <li><a href="#hours">Opening hours</a></li>
-          <li><a href="#closure">Closures</a></li>
-          <li><a href="#ticket-price">Tickets</a></li>
-          <li><a href="#dress-code">Dress code</a></li>
-          <li><a href="#photo-rule">Photography</a></li>
-          <li><a href="#best-time">Best time to visit</a></li>
-          <li><a href="#time-needed">How long to spend</a></li>
-          <li><a href="#getting-there">Getting there</a></li>
-          <li><a href="#accessibility">Accessibility</a></li>
-          <li><a href="#etiquette">Etiquette</a></li>
-          <li><a href="#what-to-see">What to see</a></li>
-          <li><a href="#nearby">Nearby</a></li>
-          <li><a href="#tours">Tours</a></li>
-          <li><a href="#faq">FAQ</a></li>
-        </ul>
-      </nav>
-      <section id="overview">
-        <h2>Overview</h2>
-        <p>
-          Angkor Wat was built in the first half of the 12th century for King Suryavarman II, as a
-          temple to the Hindu god Vishnu and, most likely, as the king&#39;s funerary temple. Its
-          five towers stand for the peaks of Mount Meru, home of the gods, and its moat for the
-          ocean that surrounds the world.
-        </p>
-        <p>
-          Unusually for a Khmer temple, it faces west, the direction associated with Vishnu and with
-          death. That is why sunrise is seen from the front, with the towers in silhouette, and why
-          the main facade glows in the late afternoon.
-        </p>
-        <p>
-          Over the following centuries Angkor Wat became a Buddhist temple, and it has never been
-          abandoned. Monks still live nearby, and you will see Buddha images, incense and offerings
-          inside. It is also on Cambodia&#39;s flag.
-        </p>
-      </section>
+      <div class="guide-body">
+        <nav class="toc" aria-labelledby="toc-title">
+          <h2 id="toc-title">On this page</h2>
+          <ul>
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#plan">Plan your visit</a></li>
+            <li><a href="#etiquette">Etiquette</a></li>
+            <li><a href="#what-to-see">What to see</a></li>
+            <li><a href="#nearby">Nearby</a></li>
+            <li><a href="#tours">Tours</a></li>
+            <li><a href="#faq">Questions</a></li>
+          </ul>
+        </nav>
+        <div class="guide-main">
+          <section id="overview">
+            <h2>Overview</h2>
+            <p>
+              Angkor Wat was built in the first half of the 12th century for King Suryavarman II, as
+              a temple to the Hindu god Vishnu and, most likely, as the king&#39;s funerary temple.
+              Its five towers stand for the peaks of Mount Meru, home of the gods, and its moat for
+              the ocean that surrounds the world.
+            </p>
+            <p>
+              Unusually for a Khmer temple, it faces west, the direction associated with Vishnu and
+              with death. That is why sunrise is seen from the front, with the towers in silhouette,
+              and why the main facade glows in the late afternoon.
+            </p>
+            <p>
+              Over the following centuries Angkor Wat became a Buddhist temple, and it has never
+              been abandoned. Monks still live nearby, and you will see Buddha images, incense and
+              offerings inside. It is also on Cambodia&#39;s flag.
+            </p>
+          </section>
 
-      <div class="fact-grid">
-        <section class="fact" id="hours">
-          <h2>Opening hours</h2>
-          <p>
-            About 5:00 to 17:30. The early opening is for sunrise. The upper level (Bakan) opens
-            later and closes earlier than the rest of the temple.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.angkorenterprise.gov.kh" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="closure">
-          <h2>Closures</h2>
-          <p>
-            The Bakan, the steep upper level, closes on Buddhist holy days, which follow the lunar
-            calendar, usually four days a month. The rest of the temple stays open.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://apsara.gov.kh" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="ticket-price">
-          <h2>Tickets</h2>
-          <p>
-            Entry is included in the Angkor Pass (1, 3 or 7 days). There is no separate ticket.
-            <a href="../../destinations/siem-reap/#ticket-price">See pass prices</a>.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.angkorenterprise.gov.kh" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="dress-code">
-          <h2>Dress code</h2>
-          <p>
-            Shoulders and knees must be covered, and this is strictly enforced at the entrance to
-            the Bakan, where hats must also be removed. Children under 12 are not allowed up to the
-            Bakan.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://apsara.gov.kh" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="photo-rule">
-          <h2>Photography</h2>
-          <p>
-            Photos are fine for personal use. Ask before photographing monks or people at prayer.
-            Drones are not allowed without a permit.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://apsara.gov.kh" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="best-time">
-          <h2>Best time to visit</h2>
-          <p>
-            Arrive by about 5:00 for sunrise, and stay afterwards: most of the sunrise crowd leaves
-            by 7:00 for breakfast, which is the quietest time to explore. Late afternoon light is
-            best on the west facade.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.tourismcambodia.org" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="time-needed">
-          <h2>How long to spend</h2>
-          <p>
-            Two to three hours for the main temple. Allow half a day if you want to walk the whole
-            gallery of bas-reliefs and climb to the Bakan.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.tourismcambodia.org" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="getting-there">
-          <h2>Getting there</h2>
-          <p>
-            About 6 km north of Siem Reap, around 20 minutes by tuk-tuk. Stop at the official ticket
-            office on the way, unless you bought your pass online.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.tourismcambodia.org" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="accessibility">
-          <h2>Accessibility</h2>
-          <p>
-            The causeway and lower galleries are mostly level, with some steps. The stairs to the
-            Bakan are very steep, with a handrail. There is no step-free access to the upper levels.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://apsara.gov.kh" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
+          <section id="plan" class="essentials" aria-labelledby="plan-title">
+            <h2 id="plan-title">Plan your visit</h2>
+            <div class="fact-grid">
+              <section class="fact" id="hours">
+                <h3>Opening hours</h3>
+                <div class="fact-body">
+                  <p>
+                    About 5:00 to 17:30. The early opening is for sunrise. The upper level (Bakan)
+                    opens later and closes earlier than the rest of the temple.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.angkorenterprise.gov.kh" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="closure">
+                <h3>Closures</h3>
+                <div class="fact-body">
+                  <p>
+                    The Bakan, the steep upper level, closes on Buddhist holy days, which follow the
+                    lunar calendar, usually four days a month. The rest of the temple stays open.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://apsara.gov.kh" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="ticket-price">
+                <h3>Tickets</h3>
+                <div class="fact-body">
+                  <p>
+                    Entry is included in the Angkor Pass (1, 3 or 7 days). There is no separate
+                    ticket.
+                    <a href="../../destinations/siem-reap/#ticket-price">See pass prices</a>.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.angkorenterprise.gov.kh" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="dress-code">
+                <h3>Dress code</h3>
+                <div class="fact-body">
+                  <p>
+                    Shoulders and knees must be covered, and this is strictly enforced at the
+                    entrance to the Bakan, where hats must also be removed. Children under 12 are
+                    not allowed up to the Bakan.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://apsara.gov.kh" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="photo-rule">
+                <h3>Photography</h3>
+                <div class="fact-body">
+                  <p>
+                    Photos are fine for personal use. Ask before photographing monks or people at
+                    prayer. Drones are not allowed without a permit.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://apsara.gov.kh" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="best-time">
+                <h3>Best time to visit</h3>
+                <div class="fact-body">
+                  <p>
+                    Arrive by about 5:00 for sunrise, and stay afterwards: most of the sunrise crowd
+                    leaves by 7:00 for breakfast, which is the quietest time to explore. Late
+                    afternoon light is best on the west facade.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.tourismcambodia.org" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="time-needed">
+                <h3>How long to spend</h3>
+                <div class="fact-body">
+                  <p>
+                    Two to three hours for the main temple. Allow half a day if you want to walk the
+                    whole gallery of bas-reliefs and climb to the Bakan.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.tourismcambodia.org" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="getting-there">
+                <h3>Getting there</h3>
+                <div class="fact-body">
+                  <p>
+                    About 6 km north of Siem Reap, around 20 minutes by tuk-tuk. Stop at the
+                    official ticket office on the way, unless you bought your pass online.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.tourismcambodia.org" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="accessibility">
+                <h3>Accessibility</h3>
+                <div class="fact-body">
+                  <p>
+                    The causeway and lower galleries are mostly level, with some steps. The stairs
+                    to the Bakan are very steep, with a handrail. There is no step-free access to
+                    the upper levels.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://apsara.gov.kh" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+            </div>
+          </section>
+
+          <section id="etiquette">
+            <h2>Etiquette</h2>
+            <ul>
+              <li>
+                Cover shoulders and knees. Bring a scarf or sarong if you are wearing a vest top.
+              </li>
+              <li>Take off your hat inside the shrines and on the Bakan.</li>
+              <li>Don&#39;t climb on carvings or sit on the balustrades.</li>
+              <li>Women should not touch monks or hand things to them directly.</li>
+              <li>Ask before you photograph monks or people who are praying.</li>
+              <li>
+                At sunrise, keep your voice down and your phone screen dim: people come here to
+                watch in quiet.
+              </li>
+            </ul>
+            <p class="checklist-link">
+              <a href="../../checklists/buddhist-etiquette/"
+                >Print our Buddhist temple etiquette checklist</a
+              >
+            </p>
+          </section>
+          <section id="what-to-see">
+            <h2>What to see</h2>
+            <h3>Sunrise from the reflecting pools</h3>
+            <p>
+              The classic view is from the north pool, on the left as you walk in along the
+              causeway. The pool on the right is usually quieter. The sun rises behind the towers,
+              so the best colour is often in the 20 minutes before sunrise.
+            </p>
+            <h3>The bas-relief galleries</h3>
+            <p>
+              The outer gallery is lined with nearly 800 metres of carvings. Walk it anticlockwise
+              to follow the stories in order: the Battle of Kurukshetra from the Mahabharata,
+              Suryavarman II&#39;s army, heaven and hell, and the famous Churning of the Ocean of
+              Milk on the east side.
+            </p>
+            <h3>The Bakan, the upper level</h3>
+            <p>
+              The highest level, reached by very steep stairs, was once open only to the king and
+              high priests. From the top you look down over the galleries and out across the moat to
+              the forest. Expect a queue mid-morning.
+            </p>
+            <h3>Apsaras</h3>
+            <p>
+              More than a thousand carved apsaras, the celestial dancers, decorate the walls. Look
+              for the rare one showing her teeth, near the west entrance.
+            </p>
+          </section>
+          <section id="nearby">
+            <h2>Nearby sites</h2>
+            <ul>
+              <li>
+                <a href="../bayon/">Bayon</a>: The state temple at the heart of Angkor Thom, crowded
+                with towers carved with huge, calm stone faces. Its bas-reliefs show daily life and
+                battles in the Khmer Empire.
+              </li>
+              <li>
+                <a href="../ta-prohm/">Ta Prohm</a>: A great Buddhist monastery-temple left partly
+                as the forest found it, with giant trees growing out of its galleries and towers.
+              </li>
+              <li>
+                <a href="../banteay-srei/">Banteay Srei</a>: A small 10th-century Hindu temple to
+                Shiva in pink sandstone, with some of the finest carving anywhere in Angkor.
+              </li>
+              <li><a href="../../destinations/siem-reap/">All sites around Siem Reap</a></li>
+            </ul>
+          </section>
+          <section id="tours">
+            <h2>Tours and guides</h2>
+            <p>
+              We're still choosing which tours and guides to recommend here. Until then, you can
+              hire a licensed local guide: ask to see their guide licence before you agree a price.
+            </p>
+          </section>
+          <section id="faq">
+            <h2>Frequently asked questions</h2>
+            <h3>What time should I arrive for sunrise at Angkor Wat?</h3>
+            <p>
+              Aim to be at the reflecting pools by about 5:00. Sunrise is between about 5:30 and
+              6:30 depending on the season, and the sky starts changing colour well before.
+            </p>
+            <h3>What should I wear to Angkor Wat?</h3>
+            <p>
+              Clothes that cover your shoulders and knees, and shoes you can climb steep stairs in.
+              The dress code is enforced at the Bakan, the upper level.
+            </p>
+            <h3>Is Angkor Wat Hindu or Buddhist?</h3>
+            <p>
+              Both. It was built as a Hindu temple to Vishnu in the 12th century and gradually
+              became a Buddhist temple. It is still an active place of Buddhist worship.
+            </p>
+            <h3>Do I need a separate ticket for Angkor Wat?</h3>
+            <p>
+              No. Entry is included in the Angkor Pass, which covers all the main temples in the
+              archaeological park.
+            </p>
+          </section>
+          <section id="sources" class="sources">
+            <h2>Sources</h2>
+            <ul>
+              <li>
+                <a href="https://www.angkorenterprise.gov.kh" target="_blank" rel="noopener"
+                  >Angkor Enterprise (official ticket office)</a
+                >
+              </li>
+              <li>
+                <a href="https://apsara.gov.kh" target="_blank" rel="noopener"
+                  >APSARA National Authority</a
+                >
+              </li>
+              <li>
+                <a href="https://whc.unesco.org/en/list/668" target="_blank" rel="noopener"
+                  >UNESCO World Heritage: Angkor</a
+                >
+              </li>
+            </ul>
+          </section>
+        </div>
       </div>
-
-      <section id="etiquette">
-        <h2>Etiquette</h2>
-        <ul>
-          <li>Cover shoulders and knees. Bring a scarf or sarong if you are wearing a vest top.</li>
-          <li>Take off your hat inside the shrines and on the Bakan.</li>
-          <li>Don&#39;t climb on carvings or sit on the balustrades.</li>
-          <li>Women should not touch monks or hand things to them directly.</li>
-          <li>Ask before you photograph monks or people who are praying.</li>
-          <li>
-            At sunrise, keep your voice down and your phone screen dim: people come here to watch in
-            quiet.
-          </li>
-        </ul>
-        <p class="checklist-link">
-          <a href="../../checklists/buddhist-etiquette/"
-            >Print our Buddhist temple etiquette checklist</a
-          >
-        </p>
-      </section>
-      <section id="what-to-see">
-        <h2>What to see</h2>
-        <h3>Sunrise from the reflecting pools</h3>
-        <p>
-          The classic view is from the north pool, on the left as you walk in along the causeway.
-          The pool on the right is usually quieter. The sun rises behind the towers, so the best
-          colour is often in the 20 minutes before sunrise.
-        </p>
-        <h3>The bas-relief galleries</h3>
-        <p>
-          The outer gallery is lined with nearly 800 metres of carvings. Walk it anticlockwise to
-          follow the stories in order: the Battle of Kurukshetra from the Mahabharata, Suryavarman
-          II&#39;s army, heaven and hell, and the famous Churning of the Ocean of Milk on the east
-          side.
-        </p>
-        <h3>The Bakan, the upper level</h3>
-        <p>
-          The highest level, reached by very steep stairs, was once open only to the king and high
-          priests. From the top you look down over the galleries and out across the moat to the
-          forest. Expect a queue mid-morning.
-        </p>
-        <h3>Apsaras</h3>
-        <p>
-          More than a thousand carved apsaras, the celestial dancers, decorate the walls. Look for
-          the rare one showing her teeth, near the west entrance.
-        </p>
-      </section>
-      <section id="nearby">
-        <h2>Nearby sites</h2>
-        <ul>
-          <li>
-            <a href="../bayon/">Bayon</a>: The state temple at the heart of Angkor Thom, crowded
-            with towers carved with huge, calm stone faces. Its bas-reliefs show daily life and
-            battles in the Khmer Empire.
-          </li>
-          <li>
-            <a href="../ta-prohm/">Ta Prohm</a>: A great Buddhist monastery-temple left partly as
-            the forest found it, with giant trees growing out of its galleries and towers.
-          </li>
-          <li>
-            <a href="../banteay-srei/">Banteay Srei</a>: A small 10th-century Hindu temple to Shiva
-            in pink sandstone, with some of the finest carving anywhere in Angkor.
-          </li>
-          <li><a href="../../destinations/siem-reap/">All sites around Siem Reap</a></li>
-        </ul>
-      </section>
-      <section id="tours">
-        <h2>Tours and guides</h2>
-        <p>
-          We're still choosing which tours and guides to recommend here. Until then, you can hire a
-          licensed local guide: ask to see their guide licence before you agree a price.
-        </p>
-      </section>
-      <section id="faq">
-        <h2>Frequently asked questions</h2>
-        <h3>What time should I arrive for sunrise at Angkor Wat?</h3>
-        <p>
-          Aim to be at the reflecting pools by about 5:00. Sunrise is between about 5:30 and 6:30
-          depending on the season, and the sky starts changing colour well before.
-        </p>
-        <h3>What should I wear to Angkor Wat?</h3>
-        <p>
-          Clothes that cover your shoulders and knees, and shoes you can climb steep stairs in. The
-          dress code is enforced at the Bakan, the upper level.
-        </p>
-        <h3>Is Angkor Wat Hindu or Buddhist?</h3>
-        <p>
-          Both. It was built as a Hindu temple to Vishnu in the 12th century and gradually became a
-          Buddhist temple. It is still an active place of Buddhist worship.
-        </p>
-        <h3>Do I need a separate ticket for Angkor Wat?</h3>
-        <p>
-          No. Entry is included in the Angkor Pass, which covers all the main temples in the
-          archaeological park.
-        </p>
-      </section>
-      <section id="sources" class="sources">
-        <h2>Sources</h2>
-        <ul>
-          <li>
-            <a href="https://www.angkorenterprise.gov.kh" target="_blank" rel="noopener"
-              >Angkor Enterprise (official ticket office)</a
-            >
-          </li>
-          <li>
-            <a href="https://apsara.gov.kh" target="_blank" rel="noopener"
-              >APSARA National Authority</a
-            >
-          </li>
-          <li>
-            <a href="https://whc.unesco.org/en/list/668" target="_blank" rel="noopener"
-              >UNESCO World Heritage: Angkor</a
-            >
-          </li>
-        </ul>
-      </section>
     </main>
     <aside class="signup" aria-labelledby="signup-title" hidden>
       <h2 id="signup-title">Get the temple etiquette checklist and new guides</h2>
@@ -479,9 +527,23 @@
     <script src="../../signup.js"></script>
 
     <footer class="site-footer">
-      <a href="../../privacy.html">Privacy</a>
-      <a href="../../terms.html">Terms</a>
-      <a href="../../disclosure.html">Affiliate disclosure</a>
+      <p class="footer-brand">
+        <svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <path
+            d="M2 6.5h28M6 12.5h20M9.5 8v21M22.5 8v21"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3"
+          /></svg
+        ><span>Threshold: practical, respectful guides to sacred sites.</span>
+      </p>
+      <ul class="footer-links">
+        <li><a href="../../about_us.html">About</a></li>
+        <li><a href="../../contact_us.html">Contact</a></li>
+        <li><a href="../../privacy.html">Privacy</a></li>
+        <li><a href="../../terms.html">Terms</a></li>
+        <li><a href="../../disclosure.html">Affiliate disclosure</a></li>
+      </ul>
     </footer>
   </body>
 </html>

@@ -51,4 +51,5 @@ For your top two or three:
 1. Register the domain ([setup/domain.md](setup/domain.md)).
 2. Tell me the name and domain. I'll rename the site, pages, emails and docs, and update
    `content/site.json`.
-3. A simple logo: the current `logo.png` is of unknown origin and must be replaced at the same time.
+3. A simple logo: done. The gate mark (two posts under a lintel) replaced the old template
+   `logo.png`.

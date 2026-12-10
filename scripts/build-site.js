@@ -89,17 +89,19 @@ const formatDate = (iso) =>
 function factBlock(type, fact) {
   if (!fact) return "";
   const status = isVerified(fact)
-    ? `<p class="fact-meta">Last verified ${formatDate(fact.verifiedAt)} · <a href="${escapeHtml(fact.source)}" target="_blank" rel="noopener">Source</a></p>`
-    : `<p class="fact-meta fact-unverified">Not yet verified. Check locally before you go${
+    ? `<p class="fact-meta">Verified ${formatDate(fact.verifiedAt)}. <a href="${escapeHtml(fact.source)}" target="_blank" rel="noopener">Source</a></p>`
+    : `<p class="fact-meta fact-unverified">Not yet verified: check locally before you go.${
         fact.source
-          ? ` · <a href="${escapeHtml(fact.source)}" target="_blank" rel="noopener">Official source to check</a>`
+          ? ` <a href="${escapeHtml(fact.source)}" target="_blank" rel="noopener">Official source</a>`
           : ""
       }</p>`;
   const lines = Array.isArray(fact.text) ? fact.text : [fact.text];
   return `<section class="fact" id="${type.replace("_", "-")}">
-  <h2>${FACT_LABELS[type]}</h2>
+  <h3>${FACT_LABELS[type]}</h3>
+  <div class="fact-body">
   ${paragraphs(lines)}
   ${status}
+  </div>
 </section>`;
 }
 
@@ -135,6 +137,44 @@ function photo(image, prefix, { eager = false, images = {} } = {}) {
 </figure>`;
 }
 
+// The Threshold mark: a gateway, two posts under a lintel, the one shape that temples, shrines and
+// gopuras share. The same geometry is drawn as the lintel over page titles in the stylesheet.
+export const GATE_MARK =
+  '<svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M2 6.5h28M6 12.5h20M9.5 8v21M22.5 8v21" fill="none" stroke="currentColor" stroke-width="3" /></svg>';
+
+// Shared by the generated pages and, copied by hand, the static pages (index is generated too).
+export function siteHeader(prefix) {
+  return `<header class="site-header">
+      <nav class="navbar" aria-label="Main">
+        <a class="brand" href="${prefix}index.html">${GATE_MARK}<span>Threshold</span></a>
+        <ul class="nav-links">
+          <li><a href="${prefix}index.html#destinations">Destinations</a></li>
+          <li><a href="${prefix}index.html#etiquette">Etiquette</a></li>
+          <li><a href="${prefix}about_us.html">About</a></li>
+          <li><a href="${prefix}contact_us.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>`;
+}
+
+export function siteFooter(prefix) {
+  return `<footer class="site-footer">
+      <p class="footer-brand">${GATE_MARK}<span>Threshold: practical, respectful guides to sacred sites.</span></p>
+      <ul class="footer-links">
+        <li><a href="${prefix}about_us.html">About</a></li>
+        <li><a href="${prefix}contact_us.html">Contact</a></li>
+        <li><a href="${prefix}privacy.html">Privacy</a></li>
+        <li><a href="${prefix}terms.html">Terms</a></li>
+        <li><a href="${prefix}disclosure.html">Affiliate disclosure</a></li>
+      </ul>
+    </footer>`;
+}
+
+// Preload the two fonts every page draws first, so text doesn't reflow when they arrive.
+export const fontPreload = (prefix) =>
+  `<link rel="preload" href="${prefix}fonts/alegreya-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="${prefix}fonts/alegreya-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />`;
+
 function layout({
   title,
   description,
@@ -159,23 +199,14 @@ function layout({
     <meta name="description" content="${escapeHtml(description)}" />
     ${draft ? '<meta name="robots" content="noindex, nofollow" />' : ""}
     <link rel="canonical" href="${canonical}" />
+    ${fontPreload(prefix)}
     <link rel="stylesheet" href="${prefix}travel_recommendation.css" />
     ${head}
     <link rel="icon" href="${prefix}favicon.svg" type="image/svg+xml" />
     ${ld}
   </head>
   <body class="guide-page">
-    <nav class="navbar" aria-label="Main">
-      <div class="logo">
-        <img src="${prefix}logo.png" alt="" />
-        <span>Threshold</span>
-      </div>
-      <ul class="nav-links">
-        <li><a href="${prefix}index.html">Home</a></li>
-        <li><a href="${prefix}about_us.html">About Us</a></li>
-        <li><a href="${prefix}contact_us.html">Contact Us</a></li>
-      </ul>
-    </nav>
+    ${siteHeader(prefix)}
     ${
       draft
         ? `<p class="draft-banner" role="note"><strong>Draft.</strong> This page has not been fact-checked yet. Confirm hours, prices and rules with the official sources before you travel.</p>`
@@ -186,11 +217,7 @@ ${body}
     </main>
     ${signup}
     ${scripts}
-    <footer class="site-footer">
-      <a href="${prefix}privacy.html">Privacy</a>
-      <a href="${prefix}terms.html">Terms</a>
-      <a href="${prefix}disclosure.html">Affiliate disclosure</a>
-    </footer>
+    ${siteFooter(prefix)}
   </body>
 </html>
 `;
@@ -267,7 +294,7 @@ export function bookModule(site, offers, { slot } = {}) {
         t.priceFrom && t.currency
           ? `<span class="book-price">From ${escapeHtml(t.currency)} ${escapeHtml(t.priceFrom)}</span>`
           : "";
-      const meta = [t.duration, t.partnerName].filter(Boolean).map(escapeHtml).join(" · ");
+      const meta = [t.duration, t.partnerName].filter(Boolean).map(escapeHtml).join(", ");
       return `<li class="book-item">
   <a href="../../go/?partner=${escapeHtml(t.partner)}&amp;offer=${escapeHtml(t.offer)}&amp;p=${site.slug}&amp;pos=book-${i + 1}${slot ? `-${slot}` : ""}" rel="sponsored noopener">${escapeHtml(t.label)}</a>
   ${meta ? `<span class="fact-meta">${meta}</span>` : ""}${price}
@@ -308,6 +335,18 @@ function toursSection(site, offers) {
 export function guideTitle(name) {
   const full = `${name}: hours, tickets, dress code and tips | Threshold`;
   return full.length <= 70 ? full : `${name}: visitor guide | Threshold`;
+}
+
+// "Buddhist Zen temple", "Shinto shrine", "Hindu and Buddhist temple-mountain": the tradition and
+// the kind of site in one phrase. Common nouns are lowercased; names (Zen, Tendai) are kept.
+const COMMON_WORDS = new Set(["temple", "temple-mountain", "island", "mountain", "royal", "grand"]);
+export function siteKind(site) {
+  const tradition = TRADITION_LABELS[site.tradition] ?? "";
+  const label = site.siteTypeLabel ?? "site";
+  if (tradition && label.toLowerCase().includes(tradition.toLowerCase())) return label;
+  const [first, ...rest] = label.split(" ");
+  const lead = COMMON_WORDS.has(first.toLowerCase()) ? first.toLowerCase() : first;
+  return [tradition, lead, ...rest].filter(Boolean).join(" ");
 }
 
 export function renderSite(site, ctx) {
@@ -365,30 +404,35 @@ export function renderSite(site, ctx) {
   const body = `
 ${breadcrumbNav(crumbs, prefix)}
 <header class="guide-header">
-  <p class="guide-kicker">${escapeHtml([TRADITION_LABELS[site.tradition], site.siteTypeLabel, site.unesco ? "UNESCO World Heritage" : null].filter(Boolean).join(" · "))}</p>
+  <p class="guide-kicker">${escapeHtml(`${siteKind(site)} in ${destination.name}, ${destination.country}`)}${
+    site.unesco ? ' <span class="unesco">UNESCO World Heritage Site</span>' : ""
+  }</p>
   <h1>${escapeHtml(site.name)}</h1>
   <p class="guide-summary">${inline(site.summary)}</p>
 </header>
 ${photo(site.image, prefix, { eager: true, images: ctx.images })}
-<nav class="toc" aria-label="On this page">
+<div class="guide-body">
+<nav class="toc" aria-labelledby="toc-title">
+  <h2 id="toc-title">On this page</h2>
   <ul>
     <li><a href="#overview">Overview</a></li>
-    ${factOrder
-      .filter((t) => facts[t])
-      .map((t) => `<li><a href="#${t.replace("_", "-")}">${FACT_LABELS[t]}</a></li>`)
-      .join("")}
+    <li><a href="#plan">Plan your visit</a></li>
     <li><a href="#etiquette">Etiquette</a></li>
     <li><a href="#what-to-see">What to see</a></li>
     <li><a href="#nearby">Nearby</a></li>
     <li><a href="#tours">Tours</a></li>
-    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#faq">Questions</a></li>
   </ul>
 </nav>
+<div class="guide-main">
 <section id="overview"><h2>Overview</h2>${paragraphs(site.overview)}</section>
 ${bookingTest ? bookModule(site, ctx.offers, { slot: "above" }) : ""}
+<section id="plan" class="essentials" aria-labelledby="plan-title">
+<h2 id="plan-title">Plan your visit</h2>
 <div class="fact-grid">
 ${factOrder.map((t) => factBlock(t, facts[t])).join("\n")}
 </div>
+</section>
 ${bookingTest ? bookModule(site, ctx.offers, { slot: "below" }) : bookModule(site, ctx.offers)}
 <section id="etiquette"><h2>Etiquette</h2><ul>${(site.etiquette ?? []).map((e) => `<li>${inline(e)}</li>`).join("")}</ul>${
     checklist
@@ -414,7 +458,9 @@ ${toursSection(site, ctx.offers)}
       (s) =>
         `<li><a href="${escapeHtml(s.url)}" target="_blank" rel="noopener">${escapeHtml(s.name)}</a></li>`,
     )
-    .join("")}</ul></section>`;
+    .join("")}</ul></section>
+</div>
+</div>`;
 
   return layout({
     title: guideTitle(site.name),
@@ -484,7 +530,7 @@ export function renderDestination(destination, ctx) {
     <h3>${escapeHtml(s.name)}</h3>
   </a>
   <p>${escapeHtml(s.summary)}</p>
-  <p class="fact-meta">${escapeHtml([TRADITION_LABELS[s.tradition], s.facts?.time_needed?.short].filter(Boolean).join(" · "))}</p>
+  <p class="fact-meta">${escapeHtml(siteKind(s))}${s.facts?.time_needed?.short ? `. Allow ${escapeHtml(s.facts.time_needed.short)}.` : "."}</p>
 </li>`,
     )
     .join("\n");
@@ -493,7 +539,7 @@ export function renderDestination(destination, ctx) {
   const body = `
 ${breadcrumbNav(crumbs, prefix)}
 <header class="guide-header">
-  <p class="guide-kicker">${escapeHtml(destination.kicker ?? "")}</p>
+  <p class="guide-kicker">${escapeHtml(`${destination.name}, ${destination.country}`)}</p>
   <h1>${escapeHtml(destination.title ?? destination.name)}</h1>
   <p class="guide-summary">${inline(destination.summary)}</p>
 </header>
@@ -508,11 +554,14 @@ ${photo(destination.image, prefix, { eager: true, images: ctx.images })}
   <ul class="site-cards">${cards}</ul>
   ${siteMap(sites)}
 </section>
+<section id="plan" class="essentials" aria-labelledby="plan-title">
+<h2 id="plan-title">Plan your visit</h2>
 <div class="fact-grid">
 ${Object.keys(facts)
   .map((t) => factBlock(t, facts[t]))
   .join("\n")}
 </div>
+</section>
 ${(destination.sections ?? [])
   .map(
     (s) =>
@@ -580,7 +629,9 @@ ${breadcrumbNav(crumbs, prefix)}
 <ol class="checklist">
 ${checklist.items
   .map(
-    (item) => `<li><span class="checklist-icon" aria-hidden="true">${escapeHtml(item.icon)}</span>
+    // The items follow the order of a visit, so the marker is the step number. The content's
+    // emoji (item.icon) is kept for a future set of drawn icons.
+    (item, i) => `<li><span class="checklist-icon" aria-hidden="true">${i + 1}</span>
   <div><strong>${escapeHtml(item.title)}</strong> ${inline(item.text)}</div></li>`,
   )
   .join("\n")}
@@ -705,6 +756,116 @@ export function buildSearchIndex(ctx, legacy) {
   }));
 }
 
+// "Cambodia, Thailand and Japan"
+const listJoin = (items) =>
+  items.length < 2 ? items.join("") : `${items.slice(0, -1).join(", ")} and ${items.at(-1)}`;
+
+const HERO_IMAGE = {
+  src: "images/hero-angkor-wat.jpg",
+  alt: "Angkor Wat's five towers reflected in the still water of a pond at dawn",
+  credit: "Satdeep Gill",
+  license: "CC BY-SA 4.0",
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Angkor_Wat_with_its_reflection_(cropped).jpg",
+  width: 1200,
+  height: 605,
+};
+
+// The home page: search first, then every destination hub and checklist, so each guide is two
+// links from the front door.
+export function renderHome(ctx) {
+  const prefix = "";
+  const countries = [...new Set(ctx.destinations.map((d) => d.country))].sort();
+  const guideCount = (d) => ctx.sites.filter((s) => s.destination === d.slug).length;
+  const popular = ["angkor-wat", "fushimi-inari-taisha", "todai-ji", "wat-phra-kaew"]
+    .map((slug) => ctx.sites.find((s) => s.slug === slug))
+    .filter(Boolean);
+  const destinations = [...ctx.destinations]
+    .sort((a, b) => a.country.localeCompare(b.country) || a.name.localeCompare(b.name))
+    .map(
+      (d) => `<li class="destination">
+  <a href="destinations/${d.slug}/">
+    ${d.image ? picture(d.image, prefix, ctx.images) : ""}
+    <h3>${escapeHtml(d.name)}</h3>
+  </a>
+  <p class="fact-meta">${escapeHtml(d.country)}. ${guideCount(d)} site ${guideCount(d) === 1 ? "guide" : "guides"}.</p>
+</li>`,
+    )
+    .join("\n");
+  const checklists = ctx.checklists
+    .map(
+      (c) => `<li>
+  <h3><a href="checklists/${c.slug}/">${escapeHtml(c.title)}</a></h3>
+  <p>${inline(c.summary)}</p>
+</li>`,
+    )
+    .join("\n");
+
+  return `<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Threshold: plan respectful visits to temples and sacred sites</title>
+    <meta name="description" content="Plan respectful, well-timed visits to temples, pilgrimage routes and sacred heritage sites: opening hours, tickets, dress codes and etiquette, checked against official sources." />
+    ${fontPreload(prefix)}
+    <link rel="stylesheet" href="travel_recommendation.css" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  </head>
+  <body class="home-page">
+    ${siteHeader(prefix)}
+    <main>
+      <section class="home-hero" aria-labelledby="home-title">
+        <div class="home-intro">
+          <span class="lintel" aria-hidden="true"></span>
+          <h1 id="home-title">Plan respectful visits to temples, shrines and sacred sites.</h1>
+          <p class="home-lede">Opening hours, tickets, dress codes and etiquette for ${ctx.sites.length} sites in ${escapeHtml(listJoin(countries))}, with the official source for every fact.</p>
+          <div class="search" role="search">
+            <label for="searchInput">Search a site, city or tradition</label>
+            <div class="search-row">
+              <input type="search" id="searchInput" placeholder="Angkor Wat, Kyoto, Shinto…" autocomplete="off" />
+              <button type="button" id="searchBtn">Search</button>
+              <button type="button" id="clearBtn" class="quiet-btn">Clear</button>
+            </div>
+          </div>
+          <p class="popular">Popular: ${popular.map((s) => `<a href="sites/${s.slug}/">${escapeHtml(s.name)}</a>`).join(", ")}</p>
+        </div>
+        <figure class="home-photo">
+          ${picture(HERO_IMAGE, prefix, ctx.images, { sizes: "(max-width: 56rem) 100vw, 50vw", eager: true })}
+          <figcaption class="photo-credit">Angkor Wat, Cambodia. Photo: <a href="${HERO_IMAGE.sourceUrl}" target="_blank" rel="noopener">${HERO_IMAGE.credit}</a>, <a href="${HERO_IMAGE.licenseUrl}" target="_blank" rel="noopener">${HERO_IMAGE.license}</a></figcaption>
+        </figure>
+      </section>
+      <section id="result" class="results" aria-live="polite" aria-label="Search results"></section>
+      <section id="destinations" class="home-section" aria-labelledby="destinations-title">
+        <h2 id="destinations-title">Destinations</h2>
+        <p class="section-lede">Each destination has a planning guide with a route, ticket prices and how to get there, and a guide to every site.</p>
+        <ul class="destination-list">
+${destinations}
+        </ul>
+      </section>
+      <section id="etiquette" class="home-section home-etiquette" aria-labelledby="etiquette-title">
+        <h2 id="etiquette-title">Before you visit</h2>
+        <p class="section-lede">Short, printable checklists on how to dress, where to walk and how to pray.</p>
+        <ul class="checklist-list">
+${checklists}
+        </ul>
+      </section>
+      <section class="home-section home-method" aria-labelledby="method-title">
+        <h2 id="method-title">How we check our facts</h2>
+        <div class="method">
+          <p><strong>Every fact has a source.</strong> Hours, prices and rules link to the temple's own website or the official tourism office.</p>
+          <p><strong>Every fact has a date.</strong> Each one shows when we last checked it, and we recheck them on a schedule.</p>
+          <p><strong>Drafts say so.</strong> Until a guide has been checked, a banner at the top tells you to confirm details locally.</p>
+        </div>
+      </section>
+    </main>
+    ${siteFooter(prefix)}
+    <script type="module" src="travel_recommendation.js"></script>
+  </body>
+</html>
+`;
+}
+
 // Pages that are not generated from content/ but belong in the sitemap.
 export const STATIC_PAGES = [
   "",
@@ -793,6 +954,7 @@ export async function buildAll() {
   for (const checklist of ctx.checklists) {
     files.set(`checklists/${checklist.slug}/index.html`, renderChecklist(checklist, ctx));
   }
+  files.set("index.html", renderHome(ctx));
   for (const [path, html] of files) {
     files.set(path, await format(html, { parser: "html", printWidth: 100 }));
   }

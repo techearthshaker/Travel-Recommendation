@@ -2,7 +2,7 @@
 // An allow-list, so docs, tests, the database and node_modules are never published.
 import { cpSync, existsSync, readdirSync, rmSync, mkdirSync } from "node:fs";
 
-export const PUBLIC_DIRS = ["images", "go", "sites", "destinations", "checklists"];
+export const PUBLIC_DIRS = ["images", "fonts", "go", "sites", "destinations", "checklists"];
 export const PUBLIC_FILE = /\.(html|css|js|json|png|ico|svg|txt|xml|webmanifest)$/;
 const EXCLUDE = new Set([
   "package.json",

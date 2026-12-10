@@ -50,5 +50,8 @@ Images were resized to 1000–1280 px wide, and smaller AVIF and WebP copies are
 | `images/wat-phra-that-doi-suthep.jpg` | [Wat Phra That Doi Suthep (I).jpg](<https://commons.wikimedia.org/wiki/File:Wat_Phra_That_Doi_Suthep_(I).jpg>)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       | Supanut Arunoprayote           | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)        |
 | `images/wat-saket.jpg`                | [Golden Mount of Wat Saket.jpg](https://commons.wikimedia.org/wiki/File:Golden_Mount_of_Wat_Saket.jpg)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               | Christophe95                   | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)  |
 
-`logo.png` is a project asset carried over from the original template. Its origin is not recorded,
-so it should be replaced when the brand is finalised.
+The logo and favicon are the Threshold gate mark: two posts under a lintel, drawn in SVG for this
+project (`GATE_MARK` in `scripts/build-site.js` and `favicon.svg`). The old template `logo.png`, of
+unknown origin, has been removed.
+
+Fonts are listed with their licences in [fonts/README.md](../fonts/README.md).

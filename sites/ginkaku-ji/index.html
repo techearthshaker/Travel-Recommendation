@@ -13,6 +13,20 @@
       rel="canonical"
       href="https://techearthshaker.github.io/Travel-Recommendation/sites/ginkaku-ji/"
     />
+    <link
+      rel="preload"
+      href="../../fonts/alegreya-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="../../fonts/alegreya-sans-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <link rel="stylesheet" href="../../travel_recommendation.css" />
 
     <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
@@ -90,17 +104,26 @@
     </script>
   </head>
   <body class="guide-page">
-    <nav class="navbar" aria-label="Main">
-      <div class="logo">
-        <img src="../../logo.png" alt="" />
-        <span>Threshold</span>
-      </div>
-      <ul class="nav-links">
-        <li><a href="../../index.html">Home</a></li>
-        <li><a href="../../about_us.html">About Us</a></li>
-        <li><a href="../../contact_us.html">Contact Us</a></li>
-      </ul>
-    </nav>
+    <header class="site-header">
+      <nav class="navbar" aria-label="Main">
+        <a class="brand" href="../../index.html"
+          ><svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+            <path
+              d="M2 6.5h28M6 12.5h20M9.5 8v21M22.5 8v21"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="3"
+            /></svg
+          ><span>Threshold</span></a
+        >
+        <ul class="nav-links">
+          <li><a href="../../index.html#destinations">Destinations</a></li>
+          <li><a href="../../index.html#etiquette">Etiquette</a></li>
+          <li><a href="../../about_us.html">About</a></li>
+          <li><a href="../../contact_us.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
     <p class="draft-banner" role="note">
       <strong>Draft.</strong> This page has not been fact-checked yet. Confirm hours, prices and
       rules with the official sources before you travel.
@@ -114,7 +137,9 @@
         </ol>
       </nav>
       <header class="guide-header">
-        <p class="guide-kicker">Buddhist · Zen temple · UNESCO World Heritage</p>
+        <p class="guide-kicker">
+          Buddhist Zen temple in Kyoto, Japan <span class="unesco">UNESCO World Heritage Site</span>
+        </p>
         <h1>Ginkaku-ji</h1>
         <p class="guide-summary">
           The Silver Pavilion: a quiet Zen temple with raked sand gardens and moss, at the foot of
@@ -160,223 +185,243 @@
           >
         </figcaption>
       </figure>
-      <nav class="toc" aria-label="On this page">
-        <ul>
-          <li><a href="#overview">Overview</a></li>
-          <li><a href="#hours">Opening hours</a></li>
-          <li><a href="#ticket-price">Tickets</a></li>
-          <li><a href="#dress-code">Dress code</a></li>
-          <li><a href="#best-time">Best time to visit</a></li>
-          <li><a href="#time-needed">How long to spend</a></li>
-          <li><a href="#getting-there">Getting there</a></li>
-          <li><a href="#accessibility">Accessibility</a></li>
-          <li><a href="#etiquette">Etiquette</a></li>
-          <li><a href="#what-to-see">What to see</a></li>
-          <li><a href="#nearby">Nearby</a></li>
-          <li><a href="#tours">Tours</a></li>
-          <li><a href="#faq">FAQ</a></li>
-        </ul>
-      </nav>
-      <section id="overview">
-        <h2>Overview</h2>
-        <p>
-          Ginkaku-ji, officially Jishō-ji, began as the retirement villa of the shogun Ashikaga
-          Yoshimasa, grandson of the builder of the Golden Pavilion, in 1482. After his death it
-          became a Zen temple of the Rinzai school.
-        </p>
-        <p>
-          Despite its name, the pavilion was never covered in silver. Its quiet, unadorned style
-          shaped Japanese taste for centuries: the tea ceremony, flower arrangement and ink painting
-          all flourished in Yoshimasa&#39;s circle here.
-        </p>
-        <p>
-          Ginkaku-ji is part of the Historic Monuments of Ancient Kyoto, a UNESCO World Heritage
-          Site. It is smaller and calmer than Kinkaku-ji, and the gardens are the main attraction.
-        </p>
-      </section>
+      <div class="guide-body">
+        <nav class="toc" aria-labelledby="toc-title">
+          <h2 id="toc-title">On this page</h2>
+          <ul>
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#plan">Plan your visit</a></li>
+            <li><a href="#etiquette">Etiquette</a></li>
+            <li><a href="#what-to-see">What to see</a></li>
+            <li><a href="#nearby">Nearby</a></li>
+            <li><a href="#tours">Tours</a></li>
+            <li><a href="#faq">Questions</a></li>
+          </ul>
+        </nav>
+        <div class="guide-main">
+          <section id="overview">
+            <h2>Overview</h2>
+            <p>
+              Ginkaku-ji, officially Jishō-ji, began as the retirement villa of the shogun Ashikaga
+              Yoshimasa, grandson of the builder of the Golden Pavilion, in 1482. After his death it
+              became a Zen temple of the Rinzai school.
+            </p>
+            <p>
+              Despite its name, the pavilion was never covered in silver. Its quiet, unadorned style
+              shaped Japanese taste for centuries: the tea ceremony, flower arrangement and ink
+              painting all flourished in Yoshimasa&#39;s circle here.
+            </p>
+            <p>
+              Ginkaku-ji is part of the Historic Monuments of Ancient Kyoto, a UNESCO World Heritage
+              Site. It is smaller and calmer than Kinkaku-ji, and the gardens are the main
+              attraction.
+            </p>
+          </section>
 
-      <div class="fact-grid">
-        <section class="fact" id="hours">
-          <h2>Opening hours</h2>
-          <p>
-            About 8:30 to 17:00 from March to November, and 9:00 to 16:30 from December to February.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.shokoku-ji.jp/en/ginkakuji/" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
+          <section id="plan" class="essentials" aria-labelledby="plan-title">
+            <h2 id="plan-title">Plan your visit</h2>
+            <div class="fact-grid">
+              <section class="fact" id="hours">
+                <h3>Opening hours</h3>
+                <div class="fact-body">
+                  <p>
+                    About 8:30 to 17:00 from March to November, and 9:00 to 16:30 from December to
+                    February.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.shokoku-ji.jp/en/ginkakuji/" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
 
-        <section class="fact" id="ticket-price">
-          <h2>Tickets</h2>
-          <p>
-            <strong>500 yen</strong> for adults, 300 yen for school children. Like Kinkaku-ji, the
-            ticket is a paper talisman.
-            <a href="../../destinations/kyoto/#ticket-price">Compare Kyoto tickets</a>.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.shokoku-ji.jp/en/ginkakuji/" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="dress-code">
-          <h2>Dress code</h2>
-          <p>No dress code. The visit is outdoors along garden paths.</p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.shokoku-ji.jp/en/ginkakuji/" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
+              <section class="fact" id="ticket-price">
+                <h3>Tickets</h3>
+                <div class="fact-body">
+                  <p>
+                    <strong>500 yen</strong> for adults, 300 yen for school children. Like
+                    Kinkaku-ji, the ticket is a paper talisman.
+                    <a href="../../destinations/kyoto/#ticket-price">Compare Kyoto tickets</a>.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.shokoku-ji.jp/en/ginkakuji/" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="dress-code">
+                <h3>Dress code</h3>
+                <div class="fact-body">
+                  <p>No dress code. The visit is outdoors along garden paths.</p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.shokoku-ji.jp/en/ginkakuji/" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
 
-        <section class="fact" id="best-time">
-          <h2>Best time to visit</h2>
-          <p>
-            At opening time, or late afternoon. In early April and late November, combine it with
-            the Philosopher&#39;s Path for cherry blossom or autumn leaves.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://kyoto.travel/en/" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="time-needed">
-          <h2>How long to spend</h2>
-          <p>About 45 minutes for the gardens and the hillside path.</p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://kyoto.travel/en/" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="getting-there">
-          <h2>Getting there</h2>
-          <p>
-            In north-east Kyoto, at the northern end of the Philosopher&#39;s Path. From Kyoto
-            Station, take city bus 5, 17 or 100 to Ginkakuji-michi, then walk 10 minutes.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://kyoto.travel/en/" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="accessibility">
-          <h2>Accessibility</h2>
-          <p>
-            The sand garden and pond are on level ground. The path up the hillside behind them has
-            steps.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.shokoku-ji.jp/en/ginkakuji/" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
+              <section class="fact" id="best-time">
+                <h3>Best time to visit</h3>
+                <div class="fact-body">
+                  <p>
+                    At opening time, or late afternoon. In early April and late November, combine it
+                    with the Philosopher&#39;s Path for cherry blossom or autumn leaves.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://kyoto.travel/en/" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="time-needed">
+                <h3>How long to spend</h3>
+                <div class="fact-body">
+                  <p>About 45 minutes for the gardens and the hillside path.</p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://kyoto.travel/en/" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="getting-there">
+                <h3>Getting there</h3>
+                <div class="fact-body">
+                  <p>
+                    In north-east Kyoto, at the northern end of the Philosopher&#39;s Path. From
+                    Kyoto Station, take city bus 5, 17 or 100 to Ginkakuji-michi, then walk 10
+                    minutes.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://kyoto.travel/en/" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="accessibility">
+                <h3>Accessibility</h3>
+                <div class="fact-body">
+                  <p>
+                    The sand garden and pond are on level ground. The path up the hillside behind
+                    them has steps.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.shokoku-ji.jp/en/ginkakuji/" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+            </div>
+          </section>
+
+          <section id="etiquette">
+            <h2>Etiquette</h2>
+            <ul>
+              <li>Keep to the paths: don&#39;t step on the raked sand or the moss.</li>
+              <li>The halls are usually closed; don&#39;t climb onto the verandas for photos.</li>
+              <li>Keep your voice down: the temple is designed for quiet contemplation.</li>
+              <li>Follow the one-way route around the garden.</li>
+            </ul>
+            <p class="checklist-link">
+              <a href="../../checklists/japan-shrine-temple-etiquette/"
+                >Print our Japanese shrine and temple etiquette checklist</a
+              >
+            </p>
+          </section>
+          <section id="what-to-see">
+            <h2>What to see</h2>
+            <h3>The Silver Pavilion</h3>
+            <p>
+              The Kannon-den, a two-storey hall overlooking the pond. Its lower floor is in
+              residential style, the upper in the style of a Zen temple.
+            </p>
+            <h3>The sand garden</h3>
+            <p>
+              The Ginshadan, a raked &#39;sea of silver sand&#39;, and the Kōgetsudai, a flat-topped
+              cone of sand said to be for viewing the moon.
+            </p>
+            <h3>The hillside path</h3>
+            <p>
+              A path climbs through moss and trees to a viewpoint over the temple roofs and the
+              city.
+            </p>
+          </section>
+          <section id="nearby">
+            <h2>Nearby sites</h2>
+            <ul>
+              <li>
+                <a href="../kiyomizu-dera/">Kiyomizu-dera</a>: A hillside temple to Kannon, the
+                bodhisattva of compassion, with a great wooden stage built out over the trees.
+                Kyoto&#39;s most famous view, and one of its busiest temples.
+              </li>
+              <li>
+                <a href="../kinkaku-ji/">Kinkaku-ji</a>: The Golden Pavilion: a Zen temple hall
+                covered in gold leaf, reflected in a mirror-like pond. The classic image of Kyoto,
+                best seen early on a clear day.
+              </li>
+              <li><a href="../../destinations/kyoto/">All sites around Kyoto</a></li>
+            </ul>
+          </section>
+          <section id="tours">
+            <h2>Tours and guides</h2>
+            <p>
+              We're still choosing which tours and guides to recommend here. Until then, you can
+              hire a licensed local guide: ask to see their guide licence before you agree a price.
+            </p>
+          </section>
+          <section id="faq">
+            <h2>Frequently asked questions</h2>
+            <h3>Why is it called the Silver Pavilion if it isn&#39;t silver?</h3>
+            <p>
+              The name was probably given later, by comparison with the Golden Pavilion. There is no
+              evidence it was ever meant to be covered in silver.
+            </p>
+            <h3>What is the Philosopher&#39;s Path?</h3>
+            <p>
+              A stone path along a canal, about 2 km long, from Ginkaku-ji south towards Nanzen-ji.
+              It is named after the philosopher Nishida Kitarō, who walked it daily.
+            </p>
+            <h3>Can I go inside the Silver Pavilion?</h3>
+            <p>
+              No. The pavilion and the main halls are usually closed. Some halls open for special
+              viewings in spring and autumn.
+            </p>
+          </section>
+          <section id="sources" class="sources">
+            <h2>Sources</h2>
+            <ul>
+              <li>
+                <a href="https://www.shokoku-ji.jp/en/ginkakuji/" target="_blank" rel="noopener"
+                  >Shokoku-ji: Ginkaku-ji (official site)</a
+                >
+              </li>
+              <li>
+                <a href="https://whc.unesco.org/en/list/688" target="_blank" rel="noopener"
+                  >UNESCO World Heritage Centre: Historic Monuments of Ancient Kyoto</a
+                >
+              </li>
+              <li>
+                <a href="https://kyoto.travel/en/" target="_blank" rel="noopener"
+                  >Kyoto City Official Travel Guide</a
+                >
+              </li>
+            </ul>
+          </section>
+        </div>
       </div>
-
-      <section id="etiquette">
-        <h2>Etiquette</h2>
-        <ul>
-          <li>Keep to the paths: don&#39;t step on the raked sand or the moss.</li>
-          <li>The halls are usually closed; don&#39;t climb onto the verandas for photos.</li>
-          <li>Keep your voice down: the temple is designed for quiet contemplation.</li>
-          <li>Follow the one-way route around the garden.</li>
-        </ul>
-        <p class="checklist-link">
-          <a href="../../checklists/japan-shrine-temple-etiquette/"
-            >Print our Japanese shrine and temple etiquette checklist</a
-          >
-        </p>
-      </section>
-      <section id="what-to-see">
-        <h2>What to see</h2>
-        <h3>The Silver Pavilion</h3>
-        <p>
-          The Kannon-den, a two-storey hall overlooking the pond. Its lower floor is in residential
-          style, the upper in the style of a Zen temple.
-        </p>
-        <h3>The sand garden</h3>
-        <p>
-          The Ginshadan, a raked &#39;sea of silver sand&#39;, and the Kōgetsudai, a flat-topped
-          cone of sand said to be for viewing the moon.
-        </p>
-        <h3>The hillside path</h3>
-        <p>
-          A path climbs through moss and trees to a viewpoint over the temple roofs and the city.
-        </p>
-      </section>
-      <section id="nearby">
-        <h2>Nearby sites</h2>
-        <ul>
-          <li>
-            <a href="../kiyomizu-dera/">Kiyomizu-dera</a>: A hillside temple to Kannon, the
-            bodhisattva of compassion, with a great wooden stage built out over the trees.
-            Kyoto&#39;s most famous view, and one of its busiest temples.
-          </li>
-          <li>
-            <a href="../kinkaku-ji/">Kinkaku-ji</a>: The Golden Pavilion: a Zen temple hall covered
-            in gold leaf, reflected in a mirror-like pond. The classic image of Kyoto, best seen
-            early on a clear day.
-          </li>
-          <li><a href="../../destinations/kyoto/">All sites around Kyoto</a></li>
-        </ul>
-      </section>
-      <section id="tours">
-        <h2>Tours and guides</h2>
-        <p>
-          We're still choosing which tours and guides to recommend here. Until then, you can hire a
-          licensed local guide: ask to see their guide licence before you agree a price.
-        </p>
-      </section>
-      <section id="faq">
-        <h2>Frequently asked questions</h2>
-        <h3>Why is it called the Silver Pavilion if it isn&#39;t silver?</h3>
-        <p>
-          The name was probably given later, by comparison with the Golden Pavilion. There is no
-          evidence it was ever meant to be covered in silver.
-        </p>
-        <h3>What is the Philosopher&#39;s Path?</h3>
-        <p>
-          A stone path along a canal, about 2 km long, from Ginkaku-ji south towards Nanzen-ji. It
-          is named after the philosopher Nishida Kitarō, who walked it daily.
-        </p>
-        <h3>Can I go inside the Silver Pavilion?</h3>
-        <p>
-          No. The pavilion and the main halls are usually closed. Some halls open for special
-          viewings in spring and autumn.
-        </p>
-      </section>
-      <section id="sources" class="sources">
-        <h2>Sources</h2>
-        <ul>
-          <li>
-            <a href="https://www.shokoku-ji.jp/en/ginkakuji/" target="_blank" rel="noopener"
-              >Shokoku-ji: Ginkaku-ji (official site)</a
-            >
-          </li>
-          <li>
-            <a href="https://whc.unesco.org/en/list/688" target="_blank" rel="noopener"
-              >UNESCO World Heritage Centre: Historic Monuments of Ancient Kyoto</a
-            >
-          </li>
-          <li>
-            <a href="https://kyoto.travel/en/" target="_blank" rel="noopener"
-              >Kyoto City Official Travel Guide</a
-            >
-          </li>
-        </ul>
-      </section>
     </main>
     <aside class="signup" aria-labelledby="signup-title" hidden>
       <h2 id="signup-title">Get the temple etiquette checklist and new guides</h2>
@@ -409,9 +454,23 @@
     <script src="../../signup.js"></script>
 
     <footer class="site-footer">
-      <a href="../../privacy.html">Privacy</a>
-      <a href="../../terms.html">Terms</a>
-      <a href="../../disclosure.html">Affiliate disclosure</a>
+      <p class="footer-brand">
+        <svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <path
+            d="M2 6.5h28M6 12.5h20M9.5 8v21M22.5 8v21"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3"
+          /></svg
+        ><span>Threshold: practical, respectful guides to sacred sites.</span>
+      </p>
+      <ul class="footer-links">
+        <li><a href="../../about_us.html">About</a></li>
+        <li><a href="../../contact_us.html">Contact</a></li>
+        <li><a href="../../privacy.html">Privacy</a></li>
+        <li><a href="../../terms.html">Terms</a></li>
+        <li><a href="../../disclosure.html">Affiliate disclosure</a></li>
+      </ul>
     </footer>
   </body>
 </html>

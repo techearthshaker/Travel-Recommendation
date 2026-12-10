@@ -8,26 +8,49 @@
       name="description"
       content="Send a correction, a question or a suggestion to the Threshold team."
     />
+    <link
+      rel="preload"
+      href="fonts/alegreya-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="fonts/alegreya-sans-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <link rel="stylesheet" href="travel_recommendation.css" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   </head>
   <body>
-    <nav class="navbar">
-      <div class="logo">
-        <img src="logo.png" alt="" />
-        <span>Threshold</span>
-      </div>
-      <ul class="nav-links">
-        <li><a href="./index.html">Home</a></li>
-        <li><a href="./about_us.html">About Us</a></li>
-        <li><a href="#">Contact Us</a></li>
-      </ul>
-    </nav>
+    <header class="site-header">
+      <nav class="navbar" aria-label="Main">
+        <a class="brand" href="index.html"
+          ><svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+            <path
+              d="M2 6.5h28M6 12.5h20M9.5 8v21M22.5 8v21"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="3"
+            /></svg
+          ><span>Threshold</span></a
+        >
+        <ul class="nav-links">
+          <li><a href="index.html#destinations">Destinations</a></li>
+          <li><a href="index.html#etiquette">Etiquette</a></li>
+          <li><a href="about_us.html">About</a></li>
+          <li><a href="contact_us.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
 
     <main>
       <section class="contact-us">
         <div class="left">
-          <h1>CONTACT US</h1>
+          <h1>Contact us</h1>
           <p>Get in touch.</p>
         </div>
         <div class="right">
@@ -69,23 +92,24 @@
     </main>
 
     <footer class="site-footer">
-      <a href="./privacy.html">Privacy</a>
-      <a href="./terms.html">Terms</a>
-      <a href="./disclosure.html">Affiliate disclosure</a>
+      <p class="footer-brand">
+        <svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <path
+            d="M2 6.5h28M6 12.5h20M9.5 8v21M22.5 8v21"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3"
+          /></svg
+        ><span>Threshold: practical, respectful guides to sacred sites.</span>
+      </p>
+      <ul class="footer-links">
+        <li><a href="about_us.html">About</a></li>
+        <li><a href="contact_us.html">Contact</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="terms.html">Terms</a></li>
+        <li><a href="disclosure.html">Affiliate disclosure</a></li>
+      </ul>
     </footer>
-
-    <p class="bg-credit">
-      Background photo:
-      <a
-        href="https://commons.wikimedia.org/wiki/File:Angkor_Wat_with_its_reflection_(cropped).jpg"
-        target="_blank"
-        rel="noopener"
-        >Satdeep Gill</a
-      >,
-      <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener"
-        >CC BY-SA 4.0</a
-      >
-    </p>
 
     <script src="contact.js"></script>
   </body>

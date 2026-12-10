@@ -13,6 +13,20 @@
       rel="canonical"
       href="https://techearthshaker.github.io/Travel-Recommendation/destinations/kyoto/"
     />
+    <link
+      rel="preload"
+      href="../../fonts/alegreya-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="../../fonts/alegreya-sans-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <link rel="stylesheet" href="../../travel_recommendation.css" />
 
     <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
@@ -116,17 +130,26 @@
     </script>
   </head>
   <body class="guide-page">
-    <nav class="navbar" aria-label="Main">
-      <div class="logo">
-        <img src="../../logo.png" alt="" />
-        <span>Threshold</span>
-      </div>
-      <ul class="nav-links">
-        <li><a href="../../index.html">Home</a></li>
-        <li><a href="../../about_us.html">About Us</a></li>
-        <li><a href="../../contact_us.html">Contact Us</a></li>
-      </ul>
-    </nav>
+    <header class="site-header">
+      <nav class="navbar" aria-label="Main">
+        <a class="brand" href="../../index.html"
+          ><svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+            <path
+              d="M2 6.5h28M6 12.5h20M9.5 8v21M22.5 8v21"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="3"
+            /></svg
+          ><span>Threshold</span></a
+        >
+        <ul class="nav-links">
+          <li><a href="../../index.html#destinations">Destinations</a></li>
+          <li><a href="../../index.html#etiquette">Etiquette</a></li>
+          <li><a href="../../about_us.html">About</a></li>
+          <li><a href="../../contact_us.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
     <p class="draft-banner" role="note">
       <strong>Draft.</strong> This page has not been fact-checked yet. Confirm hours, prices and
       rules with the official sources before you travel.
@@ -139,7 +162,7 @@
         </ol>
       </nav>
       <header class="guide-header">
-        <p class="guide-kicker">Japan · Planning guide</p>
+        <p class="guide-kicker">Kyoto, Japan</p>
         <h1>Visiting Kyoto&#39;s temples and shrines</h1>
         <p class="guide-summary">
           How to plan two days among Kyoto&#39;s great temples and shrines: which to see, in what
@@ -233,7 +256,7 @@
               The head shrine of Inari, the kami of rice and prosperity, famous for thousands of
               vermilion torii gates winding up Mount Inari. Free and open day and night.
             </p>
-            <p class="fact-meta">Shinto · 1–3 hours</p>
+            <p class="fact-meta">Shinto shrine. Allow 1–3 hours.</p>
           </li>
           <li class="site-card" data-tradition="buddhist">
             <a href="../../sites/ginkaku-ji/">
@@ -268,7 +291,7 @@
               The Silver Pavilion: a quiet Zen temple with raked sand gardens and moss, at the foot
               of the eastern hills. Never covered in silver, and all the better for it.
             </p>
-            <p class="fact-meta">Buddhist · 45 minutes</p>
+            <p class="fact-meta">Buddhist Zen temple. Allow 45 minutes.</p>
           </li>
           <li class="site-card" data-tradition="buddhist">
             <a href="../../sites/kinkaku-ji/">
@@ -303,7 +326,7 @@
               The Golden Pavilion: a Zen temple hall covered in gold leaf, reflected in a
               mirror-like pond. The classic image of Kyoto, best seen early on a clear day.
             </p>
-            <p class="fact-meta">Buddhist · 45 minutes</p>
+            <p class="fact-meta">Buddhist Zen temple. Allow 45 minutes.</p>
           </li>
           <li class="site-card" data-tradition="buddhist">
             <a href="../../sites/kiyomizu-dera/">
@@ -339,7 +362,7 @@
               built out over the trees. Kyoto&#39;s most famous view, and one of its busiest
               temples.
             </p>
-            <p class="fact-meta">Buddhist · 1–1.5 hours</p>
+            <p class="fact-meta">Buddhist temple. Allow 1–1.5 hours.</p>
           </li>
           <li class="site-card" data-tradition="buddhist">
             <a href="../../sites/ryoan-ji/">
@@ -374,7 +397,7 @@
               The most famous Zen rock garden in Japan: fifteen stones set in raked white gravel, to
               be looked at quietly from a temple veranda. A 20-minute walk from Kinkaku-ji.
             </p>
-            <p class="fact-meta">Buddhist · 45 minutes</p>
+            <p class="fact-meta">Buddhist Zen temple. Allow 45 minutes.</p>
           </li>
           <li class="site-card" data-tradition="buddhist">
             <a href="../../sites/sanjusangen-do/">
@@ -410,7 +433,7 @@
               compassion, standing in ranks. One of the most striking sights in Kyoto, and a
               15-minute walk from Kyoto Station.
             </p>
-            <p class="fact-meta">Buddhist · 45 minutes</p>
+            <p class="fact-meta">Buddhist Tendai temple. Allow 45 minutes.</p>
           </li>
           <li class="site-card" data-tradition="buddhist">
             <a href="../../sites/tenryu-ji/">
@@ -445,7 +468,7 @@
               The great Zen temple of Arashiyama, with a 14th-century pond garden framed by the
               hills. Its north gate opens onto the bamboo grove.
             </p>
-            <p class="fact-meta">Buddhist · 1 hour</p>
+            <p class="fact-meta">Buddhist Zen temple. Allow 1 hour.</p>
           </li>
         </ul>
         <figure class="site-map">
@@ -489,83 +512,97 @@
           </figcaption>
         </figure>
       </section>
-      <div class="fact-grid">
-        <section class="fact" id="ticket-price">
-          <h2>Tickets</h2>
-          <p>
-            Most famous temples charge an entry fee of <strong>400 to 600 yen</strong>: Kinkaku-ji
-            and Ginkaku-ji 500 yen, Kiyomizu-dera about 500 yen, Ryōan-ji and Sanjūsangen-dō 600
-            yen, and Tenryū-ji 500 yen for the garden plus 300 yen for the halls. Many shrines,
-            including <strong>Fushimi Inari, are free</strong>.
-          </p>
-          <p>
-            Special openings of halls and gardens in spring and autumn cost extra. Small temples
-            often take cash only.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://kyoto.travel/en/" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="hours">
-          <h2>Opening hours</h2>
-          <p>
-            Most temples open between 8:00 and 9:00 and close at about 16:30 or 17:00, earlier in
-            winter. Kiyomizu-dera opens at 6:00, and Fushimi Inari&#39;s grounds are open 24 hours.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://kyoto.travel/en/" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="dress-code">
-          <h2>Dress code</h2>
-          <p>
-            There is no strict dress code, but dress neatly and take your hat off in halls. Wear
-            shoes that slip off easily and socks without holes: you&#39;ll take your shoes off at
-            many halls. See the checklist for shrine and temple manners.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://kyoto.travel/en/" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="best-time">
-          <h2>Best time to visit</h2>
-          <p>
-            Cherry blossom (late March to early April) and autumn leaves (mid to late November) are
-            the most beautiful and by far the busiest times. Winter and early summer are quieter.
-            Each day, start at opening time: the big sites are crowded from about 9:30.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://kyoto.travel/en/" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="getting-there">
-          <h2>Getting there</h2>
-          <p>
-            Kyoto Station is on the Tokaido Shinkansen, about 2 hours 15 minutes from Tokyo. From
-            Kansai International Airport, the JR Haruka express takes about 75 minutes. In the city,
-            combine trains with walking: buses are slow and crowded. An IC card such as ICOCA works
-            on trains and buses.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://kyoto.travel/en/" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-      </div>
+      <section id="plan" class="essentials" aria-labelledby="plan-title">
+        <h2 id="plan-title">Plan your visit</h2>
+        <div class="fact-grid">
+          <section class="fact" id="ticket-price">
+            <h3>Tickets</h3>
+            <div class="fact-body">
+              <p>
+                Most famous temples charge an entry fee of <strong>400 to 600 yen</strong>:
+                Kinkaku-ji and Ginkaku-ji 500 yen, Kiyomizu-dera about 500 yen, Ryōan-ji and
+                Sanjūsangen-dō 600 yen, and Tenryū-ji 500 yen for the garden plus 300 yen for the
+                halls. Many shrines, including <strong>Fushimi Inari, are free</strong>.
+              </p>
+              <p>
+                Special openings of halls and gardens in spring and autumn cost extra. Small temples
+                often take cash only.
+              </p>
+              <p class="fact-meta fact-unverified">
+                Not yet verified: check locally before you go.
+                <a href="https://kyoto.travel/en/" target="_blank" rel="noopener"
+                  >Official source</a
+                >
+              </p>
+            </div>
+          </section>
+          <section class="fact" id="hours">
+            <h3>Opening hours</h3>
+            <div class="fact-body">
+              <p>
+                Most temples open between 8:00 and 9:00 and close at about 16:30 or 17:00, earlier
+                in winter. Kiyomizu-dera opens at 6:00, and Fushimi Inari&#39;s grounds are open 24
+                hours.
+              </p>
+              <p class="fact-meta fact-unverified">
+                Not yet verified: check locally before you go.
+                <a href="https://kyoto.travel/en/" target="_blank" rel="noopener"
+                  >Official source</a
+                >
+              </p>
+            </div>
+          </section>
+          <section class="fact" id="dress-code">
+            <h3>Dress code</h3>
+            <div class="fact-body">
+              <p>
+                There is no strict dress code, but dress neatly and take your hat off in halls. Wear
+                shoes that slip off easily and socks without holes: you&#39;ll take your shoes off
+                at many halls. See the checklist for shrine and temple manners.
+              </p>
+              <p class="fact-meta fact-unverified">
+                Not yet verified: check locally before you go.
+                <a href="https://kyoto.travel/en/" target="_blank" rel="noopener"
+                  >Official source</a
+                >
+              </p>
+            </div>
+          </section>
+          <section class="fact" id="best-time">
+            <h3>Best time to visit</h3>
+            <div class="fact-body">
+              <p>
+                Cherry blossom (late March to early April) and autumn leaves (mid to late November)
+                are the most beautiful and by far the busiest times. Winter and early summer are
+                quieter. Each day, start at opening time: the big sites are crowded from about 9:30.
+              </p>
+              <p class="fact-meta fact-unverified">
+                Not yet verified: check locally before you go.
+                <a href="https://kyoto.travel/en/" target="_blank" rel="noopener"
+                  >Official source</a
+                >
+              </p>
+            </div>
+          </section>
+          <section class="fact" id="getting-there">
+            <h3>Getting there</h3>
+            <div class="fact-body">
+              <p>
+                Kyoto Station is on the Tokaido Shinkansen, about 2 hours 15 minutes from Tokyo.
+                From Kansai International Airport, the JR Haruka express takes about 75 minutes. In
+                the city, combine trains with walking: buses are slow and crowded. An IC card such
+                as ICOCA works on trains and buses.
+              </p>
+              <p class="fact-meta fact-unverified">
+                Not yet verified: check locally before you go.
+                <a href="https://kyoto.travel/en/" target="_blank" rel="noopener"
+                  >Official source</a
+                >
+              </p>
+            </div>
+          </section>
+        </div>
+      </section>
       <section id="two-day-plan">
         <h2>Kyoto&#39;s temples and shrines in two days</h2>
         <p>
@@ -697,9 +734,23 @@
     <script src="../../signup.js"></script>
 
     <footer class="site-footer">
-      <a href="../../privacy.html">Privacy</a>
-      <a href="../../terms.html">Terms</a>
-      <a href="../../disclosure.html">Affiliate disclosure</a>
+      <p class="footer-brand">
+        <svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <path
+            d="M2 6.5h28M6 12.5h20M9.5 8v21M22.5 8v21"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3"
+          /></svg
+        ><span>Threshold: practical, respectful guides to sacred sites.</span>
+      </p>
+      <ul class="footer-links">
+        <li><a href="../../about_us.html">About</a></li>
+        <li><a href="../../contact_us.html">Contact</a></li>
+        <li><a href="../../privacy.html">Privacy</a></li>
+        <li><a href="../../terms.html">Terms</a></li>
+        <li><a href="../../disclosure.html">Affiliate disclosure</a></li>
+      </ul>
     </footer>
   </body>
 </html>

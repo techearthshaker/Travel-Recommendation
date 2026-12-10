@@ -13,6 +13,20 @@
       rel="canonical"
       href="https://techearthshaker.github.io/Travel-Recommendation/destinations/siem-reap/"
     />
+    <link
+      rel="preload"
+      href="../../fonts/alegreya-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="../../fonts/alegreya-sans-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <link rel="stylesheet" href="../../travel_recommendation.css" />
 
     <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
@@ -126,17 +140,26 @@
     </script>
   </head>
   <body class="guide-page">
-    <nav class="navbar" aria-label="Main">
-      <div class="logo">
-        <img src="../../logo.png" alt="" />
-        <span>Threshold</span>
-      </div>
-      <ul class="nav-links">
-        <li><a href="../../index.html">Home</a></li>
-        <li><a href="../../about_us.html">About Us</a></li>
-        <li><a href="../../contact_us.html">Contact Us</a></li>
-      </ul>
-    </nav>
+    <header class="site-header">
+      <nav class="navbar" aria-label="Main">
+        <a class="brand" href="../../index.html"
+          ><svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+            <path
+              d="M2 6.5h28M6 12.5h20M9.5 8v21M22.5 8v21"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="3"
+            /></svg
+          ><span>Threshold</span></a
+        >
+        <ul class="nav-links">
+          <li><a href="../../index.html#destinations">Destinations</a></li>
+          <li><a href="../../index.html#etiquette">Etiquette</a></li>
+          <li><a href="../../about_us.html">About</a></li>
+          <li><a href="../../contact_us.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
     <p class="draft-banner" role="note">
       <strong>Draft.</strong> This page has not been fact-checked yet. Confirm hours, prices and
       rules with the official sources before you travel.
@@ -149,7 +172,7 @@
         </ol>
       </nav>
       <header class="guide-header">
-        <p class="guide-kicker">Cambodia · Planning guide</p>
+        <p class="guide-kicker">Siem Reap, Cambodia</p>
         <h1>Visiting Angkor from Siem Reap</h1>
         <p class="guide-summary">
           How to plan a visit to the temples of Angkor: which pass to buy, how many days you need,
@@ -253,7 +276,7 @@
               worship for centuries. Famous for sunrise over its five towers and nearly a kilometre
               of carved galleries.
             </p>
-            <p class="fact-meta">Hindu and Buddhist · 3 hours</p>
+            <p class="fact-meta">Hindu and Buddhist temple. Allow 3 hours.</p>
           </li>
           <li class="site-card" data-tradition="hindu">
             <a href="../../sites/banteay-srei/">
@@ -288,7 +311,7 @@
               A small 10th-century Hindu temple to Shiva in pink sandstone, with some of the finest
               carving anywhere in Angkor.
             </p>
-            <p class="fact-meta">Hindu · 1 hour (half a day with travel)</p>
+            <p class="fact-meta">Hindu temple. Allow 1 hour (half a day with travel).</p>
           </li>
           <li class="site-card" data-tradition="multi-faith">
             <a href="../../sites/baphuon/">
@@ -323,7 +346,7 @@
               A towering 11th-century temple-mountain in Angkor Thom, famous for being taken apart
               and put back together, stone by stone.
             </p>
-            <p class="fact-meta">Hindu and Buddhist · 45 minutes–1 hour</p>
+            <p class="fact-meta">Hindu and Buddhist temple-mountain. Allow 45 minutes–1 hour.</p>
           </li>
           <li class="site-card" data-tradition="buddhist">
             <a href="../../sites/bayon/">
@@ -358,7 +381,7 @@
               The state temple at the heart of Angkor Thom, crowded with towers carved with huge,
               calm stone faces. Its bas-reliefs show daily life and battles in the Khmer Empire.
             </p>
-            <p class="fact-meta">Buddhist · 1–1.5 hours</p>
+            <p class="fact-meta">Buddhist temple. Allow 1–1.5 hours.</p>
           </li>
           <li class="site-card" data-tradition="buddhist">
             <a href="../../sites/neak-pean/">
@@ -393,7 +416,7 @@
               A small 12th-century Buddhist shrine on an island in a square pool, built as a place
               of healing. Reached by a long walkway across a lake.
             </p>
-            <p class="fact-meta">Buddhist · 30–45 minutes</p>
+            <p class="fact-meta">Buddhist island shrine. Allow 30–45 minutes.</p>
           </li>
           <li class="site-card" data-tradition="hindu">
             <a href="../../sites/phnom-bakheng/">
@@ -428,7 +451,7 @@
               The first great temple-mountain of Angkor, on a hill between Angkor Wat and Angkor
               Thom. Best known for its sunset views.
             </p>
-            <p class="fact-meta">Hindu · 1–1.5 hours</p>
+            <p class="fact-meta">Hindu temple-mountain. Allow 1–1.5 hours.</p>
           </li>
           <li class="site-card" data-tradition="hindu">
             <a href="../../sites/pre-rup/">
@@ -463,7 +486,7 @@
               A 10th-century Hindu temple-mountain of warm brick and laterite on the Grand Circuit,
               and a quieter alternative to Phnom Bakheng at sunset.
             </p>
-            <p class="fact-meta">Hindu · 45 minutes–1 hour</p>
+            <p class="fact-meta">Hindu temple-mountain. Allow 45 minutes–1 hour.</p>
           </li>
           <li class="site-card" data-tradition="buddhist">
             <a href="../../sites/preah-khan/">
@@ -498,7 +521,7 @@
               A vast, half-ruined Buddhist monastery-temple of long vaulted corridors, carved
               doorways and trees, much quieter than Ta Prohm.
             </p>
-            <p class="fact-meta">Buddhist · 1–1.5 hours</p>
+            <p class="fact-meta">Buddhist temple monastery. Allow 1–1.5 hours.</p>
           </li>
           <li class="site-card" data-tradition="buddhist">
             <a href="../../sites/ta-prohm/">
@@ -533,7 +556,7 @@
               A great Buddhist monastery-temple left partly as the forest found it, with giant trees
               growing out of its galleries and towers.
             </p>
-            <p class="fact-meta">Buddhist · 1–1.5 hours</p>
+            <p class="fact-meta">Buddhist temple monastery. Allow 1–1.5 hours.</p>
           </li>
         </ul>
         <figure class="site-map">
@@ -585,90 +608,101 @@
           </figcaption>
         </figure>
       </section>
-      <div class="fact-grid">
-        <section class="fact" id="ticket-price">
-          <h2>Tickets</h2>
-          <p>
-            You need an Angkor Pass to enter the temple area. It is sold for 1, 3 or 7 days. The
-            prices we have on file are <strong>USD 37</strong> for 1 day,
-            <strong>USD 62</strong> for 3 days and <strong>USD 72</strong> for 7 days.
-          </p>
-          <p>
-            The 3-day pass can be used on any 3 days within 10 days, and the 7-day pass within a
-            month. Children under 12 enter free with a passport. The pass is printed with your photo
-            and checked at the major temples, so keep it with you.
-          </p>
-          <p>
-            Buy it at the official ticket office on the road from Siem Reap to the temples, or
-            online from Angkor Enterprise. Be careful of look-alike websites.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.angkorenterprise.gov.kh" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="hours">
-          <h2>Opening hours</h2>
-          <p>
-            Most temples are open from about 7:30 to 17:30. Angkor Wat and Srah Srang open earlier,
-            at about 5:00, for sunrise. Phnom Bakheng is popular at sunset and may limit numbers.
-            Some temples further out keep shorter hours.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.angkorenterprise.gov.kh" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="dress-code">
-          <h2>Dress code</h2>
-          <p>
-            Cover your shoulders and knees at every temple. This is enforced at the upper level of
-            Angkor Wat, where staff turn away visitors in short shorts, short skirts or sleeveless
-            tops. A light scarf or sarong that you can put on over a vest top is the easiest answer
-            to the heat.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://apsara.gov.kh" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="best-time">
-          <h2>Best time to visit</h2>
-          <p>
-            November to February is dry and cooler, and the busiest season. March to May is very
-            hot. The rainy season, from about May to October, brings short heavy showers, green
-            landscapes, full moats and fewer visitors. Each day, go early: the first two hours after
-            opening are the coolest and quietest.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.tourismcambodia.org" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="getting-there">
-          <h2>Getting there</h2>
-          <p>
-            Siem Reap Angkor International Airport opened in late 2023, about 40 km from town, so
-            allow around an hour for the transfer. Buses and minivans run from Phnom Penh and
-            Bangkok. In town, hire a tuk-tuk with a driver by the day, a car with air conditioning,
-            or an e-bike or bicycle for the temples closest to town.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.tourismcambodia.org" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-      </div>
+      <section id="plan" class="essentials" aria-labelledby="plan-title">
+        <h2 id="plan-title">Plan your visit</h2>
+        <div class="fact-grid">
+          <section class="fact" id="ticket-price">
+            <h3>Tickets</h3>
+            <div class="fact-body">
+              <p>
+                You need an Angkor Pass to enter the temple area. It is sold for 1, 3 or 7 days. The
+                prices we have on file are <strong>USD 37</strong> for 1 day,
+                <strong>USD 62</strong> for 3 days and <strong>USD 72</strong> for 7 days.
+              </p>
+              <p>
+                The 3-day pass can be used on any 3 days within 10 days, and the 7-day pass within a
+                month. Children under 12 enter free with a passport. The pass is printed with your
+                photo and checked at the major temples, so keep it with you.
+              </p>
+              <p>
+                Buy it at the official ticket office on the road from Siem Reap to the temples, or
+                online from Angkor Enterprise. Be careful of look-alike websites.
+              </p>
+              <p class="fact-meta fact-unverified">
+                Not yet verified: check locally before you go.
+                <a href="https://www.angkorenterprise.gov.kh" target="_blank" rel="noopener"
+                  >Official source</a
+                >
+              </p>
+            </div>
+          </section>
+          <section class="fact" id="hours">
+            <h3>Opening hours</h3>
+            <div class="fact-body">
+              <p>
+                Most temples are open from about 7:30 to 17:30. Angkor Wat and Srah Srang open
+                earlier, at about 5:00, for sunrise. Phnom Bakheng is popular at sunset and may
+                limit numbers. Some temples further out keep shorter hours.
+              </p>
+              <p class="fact-meta fact-unverified">
+                Not yet verified: check locally before you go.
+                <a href="https://www.angkorenterprise.gov.kh" target="_blank" rel="noopener"
+                  >Official source</a
+                >
+              </p>
+            </div>
+          </section>
+          <section class="fact" id="dress-code">
+            <h3>Dress code</h3>
+            <div class="fact-body">
+              <p>
+                Cover your shoulders and knees at every temple. This is enforced at the upper level
+                of Angkor Wat, where staff turn away visitors in short shorts, short skirts or
+                sleeveless tops. A light scarf or sarong that you can put on over a vest top is the
+                easiest answer to the heat.
+              </p>
+              <p class="fact-meta fact-unverified">
+                Not yet verified: check locally before you go.
+                <a href="https://apsara.gov.kh" target="_blank" rel="noopener">Official source</a>
+              </p>
+            </div>
+          </section>
+          <section class="fact" id="best-time">
+            <h3>Best time to visit</h3>
+            <div class="fact-body">
+              <p>
+                November to February is dry and cooler, and the busiest season. March to May is very
+                hot. The rainy season, from about May to October, brings short heavy showers, green
+                landscapes, full moats and fewer visitors. Each day, go early: the first two hours
+                after opening are the coolest and quietest.
+              </p>
+              <p class="fact-meta fact-unverified">
+                Not yet verified: check locally before you go.
+                <a href="https://www.tourismcambodia.org" target="_blank" rel="noopener"
+                  >Official source</a
+                >
+              </p>
+            </div>
+          </section>
+          <section class="fact" id="getting-there">
+            <h3>Getting there</h3>
+            <div class="fact-body">
+              <p>
+                Siem Reap Angkor International Airport opened in late 2023, about 40 km from town,
+                so allow around an hour for the transfer. Buses and minivans run from Phnom Penh and
+                Bangkok. In town, hire a tuk-tuk with a driver by the day, a car with air
+                conditioning, or an e-bike or bicycle for the temples closest to town.
+              </p>
+              <p class="fact-meta fact-unverified">
+                Not yet verified: check locally before you go.
+                <a href="https://www.tourismcambodia.org" target="_blank" rel="noopener"
+                  >Official source</a
+                >
+              </p>
+            </div>
+          </section>
+        </div>
+      </section>
       <section id="how-many-days">
         <h2>How many days do you need?</h2>
         <p>
@@ -818,9 +852,23 @@
     <script src="../../signup.js"></script>
 
     <footer class="site-footer">
-      <a href="../../privacy.html">Privacy</a>
-      <a href="../../terms.html">Terms</a>
-      <a href="../../disclosure.html">Affiliate disclosure</a>
+      <p class="footer-brand">
+        <svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <path
+            d="M2 6.5h28M6 12.5h20M9.5 8v21M22.5 8v21"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3"
+          /></svg
+        ><span>Threshold: practical, respectful guides to sacred sites.</span>
+      </p>
+      <ul class="footer-links">
+        <li><a href="../../about_us.html">About</a></li>
+        <li><a href="../../contact_us.html">Contact</a></li>
+        <li><a href="../../privacy.html">Privacy</a></li>
+        <li><a href="../../terms.html">Terms</a></li>
+        <li><a href="../../disclosure.html">Affiliate disclosure</a></li>
+      </ul>
     </footer>
   </body>
 </html>

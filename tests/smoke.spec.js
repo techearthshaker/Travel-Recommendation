@@ -1,9 +1,9 @@
 import { test, expect } from "@playwright/test";
 
 const pages = [
-  { path: "/index.html", heading: /EXPLORE/ },
-  { path: "/about_us.html", heading: /ABOUT US/ },
-  { path: "/contact_us.html", heading: /CONTACT US/i },
+  { path: "/index.html", heading: /Plan respectful visits/ },
+  { path: "/about_us.html", heading: /About Threshold/ },
+  { path: "/contact_us.html", heading: /Contact us/ },
 ];
 
 for (const { path, heading } of pages) {
