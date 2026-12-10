@@ -46,6 +46,7 @@ CI runs `npm run build:check` and fails if they are out of date.
 
 - Text fields accept `**bold**` and links written as `[label](https://…)` or to other guides
   as `[label](../../sites/<slug>/)`. Everything else is shown as plain text.
-- Every site needs an `image` that is in `images/` and listed in `docs/image-credits.md`.
+- Every site needs an `image` that is in `images/` and listed in `docs/image-credits.md`. After
+  adding a photo, run `npm run images` to make its AVIF and WebP copies, then `npm run build`.
 - `nearby` lists other site slugs. `tours` lists `/go` offers; a tour only appears once its offer
   exists in `go/config.json`.

@@ -116,12 +116,31 @@
         </p>
       </header>
       <figure class="guide-photo">
-        <img
-          src="../../images/pre-rup.jpg"
-          alt="A laterite terrace wall and stone walkway at Pre Rup, lined with trees"
-          width="1280"
-          height="854"
-        />
+        <picture
+          ><source
+            type="image/avif"
+            srcset="
+              ../../images/opt/pre-rup-480.avif   480w,
+              ../../images/opt/pre-rup-960.avif   960w,
+              ../../images/opt/pre-rup-1280.avif 1280w
+            "
+            sizes="(max-width: 52rem) 100vw, 52rem" />
+          <source
+            type="image/webp"
+            srcset="
+              ../../images/opt/pre-rup-480.webp   480w,
+              ../../images/opt/pre-rup-960.webp   960w,
+              ../../images/opt/pre-rup-1280.webp 1280w
+            "
+            sizes="(max-width: 52rem) 100vw, 52rem" />
+          <img
+            src="../../images/pre-rup.jpg"
+            alt="A laterite terrace wall and stone walkway at Pre Rup, lined with trees"
+            width="1280"
+            height="854"
+            fetchpriority="high"
+            decoding="async"
+        /></picture>
         <figcaption class="photo-credit">
           Photo:
           <a

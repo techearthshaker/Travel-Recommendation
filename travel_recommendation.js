@@ -23,6 +23,20 @@ function photoCredit(image) {
   </p>`;
 }
 
+// AVIF and WebP copies come from the search index (scripts/build-images.js); the JPEG is the
+// fallback for older browsers.
+function pictureHtml(image) {
+  const img = `<img src="${escapeHtml(image.src)}" alt="${escapeHtml(image.alt)}" width="500" height="300" loading="lazy" decoding="async" />`;
+  const sizes = "(max-width: 720px) 100vw, 500px";
+  const sources = ["avif", "webp"]
+    .filter((ext) => image[ext])
+    .map(
+      (ext) => `<source type="image/${ext}" srcset="${escapeHtml(image[ext])}" sizes="${sizes}" />`,
+    )
+    .join("");
+  return sources ? `<picture>${sources}${img}</picture>` : img;
+}
+
 function cardHtml(entry) {
   const { image } = entry;
   const badge = entry.draft ? '<span class="badge">Draft</span>' : "";
@@ -30,7 +44,7 @@ function cardHtml(entry) {
     ? `<a class="visit" href="${escapeHtml(entry.url)}">${entry.type === "destination" ? "Plan your visit" : "Read the guide"}</a>`
     : "";
   return `<div class="card">
-    ${image ? `<img src="${escapeHtml(image.src)}" alt="${escapeHtml(image.alt)}" width="500" height="300" loading="lazy" />${photoCredit(image)}` : ""}
+    ${image ? `${pictureHtml(image)}${photoCredit(image)}` : ""}
     <div class="inner">
       <h3>${escapeHtml(entry.name)}${badge}</h3>
       <p>${escapeHtml(entry.summary)}</p>

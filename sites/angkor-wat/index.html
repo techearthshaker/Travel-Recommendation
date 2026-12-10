@@ -133,12 +133,29 @@
         </p>
       </header>
       <figure class="guide-photo">
-        <img
-          src="../../images/angkor-wat.jpg"
-          alt="Angkor Wat temple reflected in a pond under a blue sky"
-          width="1000"
-          height="504"
-        />
+        <picture
+          ><source
+            type="image/avif"
+            srcset="
+              ../../images/opt/angkor-wat-480.avif 480w,
+              ../../images/opt/angkor-wat-960.avif 960w
+            "
+            sizes="(max-width: 52rem) 100vw, 52rem" />
+          <source
+            type="image/webp"
+            srcset="
+              ../../images/opt/angkor-wat-480.webp 480w,
+              ../../images/opt/angkor-wat-960.webp 960w
+            "
+            sizes="(max-width: 52rem) 100vw, 52rem" />
+          <img
+            src="../../images/angkor-wat.jpg"
+            alt="Angkor Wat temple reflected in a pond under a blue sky"
+            width="1000"
+            height="504"
+            fetchpriority="high"
+            decoding="async"
+        /></picture>
         <figcaption class="photo-credit">
           Photo:
           <a
