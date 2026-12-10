@@ -1,0 +1,120 @@
+{
+  "slug": "nara",
+  "name": "Nara",
+  "title": "Nara's temples and shrines: a day trip from Kyoto",
+  "country": "Japan",
+  "countryCode": "JP",
+  "kicker": "Japan · Planning guide",
+  "status": "draft",
+  "requiredFacts": ["ticket_price", "hours", "dress_code", "best_time", "getting_there"],
+  "keywords": [
+    "Nara",
+    "Japan",
+    "day trip",
+    "Kyoto",
+    "Nara Park",
+    "deer",
+    "temples",
+    "shrines",
+    "Great Buddha",
+    "UNESCO"
+  ],
+  "summary": "How to see Nara's Great Buddha, lantern shrine and five-storey pagoda in a day from Kyoto: the route through Nara Park, what tickets cost, and how to behave around the deer.",
+  "image": {
+    "src": "images/nara.jpg",
+    "alt": "A sika deer grazing on a grassy slope beside a small vermilion shrine and a white temple hall below Nigatsu-dō at Tōdai-ji, with cherry blossom behind",
+    "credit": "DimiTalen",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Temple_building,_shrine,_R%C5%8Dben_Sugi_and_deer_below_Nigatsu-d%C5%8D,_T%C5%8Ddai-ji,_Nara,_2016.jpg",
+    "width": 1280,
+    "height": 851
+  },
+  "overview": [
+    "Nara was Japan's first permanent capital, from 710 to 784, before the court moved to Kyoto. The great temples and shrines built then, with the forest behind them, are protected as the Historic Monuments of Ancient Nara, a UNESCO World Heritage Site.",
+    "The main sites lie within walking distance of each other in and around Nara Park, a large green space where about 1,300 wild sika deer roam. It is an easy day trip from Kyoto or Osaka, and a calmer one than Kyoto's busiest temples."
+  ],
+  "facts": {
+    "ticket_price": {
+      "text": [
+        "Nara Park and the grounds of most temples and shrines are **free**. The main paid entries are Tōdai-ji's Great Buddha Hall at **800 yen**, Kōfuku-ji's National Treasure Museum at **700 yen**, and Kasuga Taisha's inner area at **700 yen**.",
+        "Deer crackers (shika senbei) cost about 200 yen a bundle from licensed sellers in the park."
+      ],
+      "source": "https://www.visitnara.jp/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "hours": {
+      "text": "Nara Park is open at all times. Most halls and museums open between 7:30 and 9:00 and close at about 17:00, earlier in winter.",
+      "source": "https://www.visitnara.jp/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "dress_code": {
+      "text": "No strict dress code. Take your hat off in halls, and wear comfortable shoes: a day in Nara means several kilometres of walking on gravel paths.",
+      "source": "https://www.visitnara.jp/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "best_time": {
+      "text": "Spring and autumn are the most beautiful. Arrive by 9:00 to see Tōdai-ji before tour groups and school trips. In late May to July, mothers with fawns can be protective: keep your distance.",
+      "source": "https://www.visitnara.jp/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "getting_there": {
+      "text": "From Kyoto, Kintetsu trains run to Kintetsu Nara Station in about 35 minutes by limited express (reserved seat, extra fare) or about 45 minutes by express. JR Nara line rapid trains take about 45 minutes to JR Nara Station, a 15-minute walk further from the park. From Osaka, Kintetsu trains take about 40 minutes.",
+      "source": "https://www.visitnara.jp/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    }
+  },
+  "sections": [
+    {
+      "id": "day-plan",
+      "title": "Nara in a day",
+      "paragraphs": [
+        "This route crosses Nara Park from west to east and back, starting at Kintetsu Nara Station. Allow about six hours, including lunch."
+      ],
+      "list": [
+        "**8:30:** Walk 5 minutes from the station to [Kōfuku-ji](../../sites/kofuku-ji/) for the pagoda. Come back to its museum later, when it opens.",
+        "**9:00:** Walk through the park to the Nandaimon gate and the Great Buddha at [Tōdai-ji](../../sites/todai-ji/), then climb to Nigatsu-dō for the view.",
+        "**12:00:** Lunch near Tōdai-ji or in Naramachi, the old merchant quarter south of the park.",
+        "**13:30:** Walk the lantern-lined approach to [Kasuga Taisha](../../sites/kasuga-taisha/).",
+        "**15:30:** Back towards the station, visit Kōfuku-ji's National Treasure Museum, or the Nara National Museum next to the park."
+      ]
+    },
+    {
+      "id": "deer",
+      "title": "Nara's deer",
+      "paragraphs": [
+        "Nara's deer are wild animals, protected as a natural monument and traditionally seen as messengers of the kami of Kasuga Taisha. Many have learned to bow to people holding deer crackers.",
+        "Feed them only shika senbei, the deer crackers sold in the park: human food, including snacks and bread, makes them ill. Show your empty hands once the crackers are gone. Don't tease them by holding food out of reach: deer do bite, butt and kick, especially stags in autumn and mothers with fawns in early summer. Keep plastic bags and paper maps out of sight, as deer will eat them."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Nara worth a day trip from Kyoto?",
+      "a": "Yes. Nara's temples are older and larger than most in Kyoto, the main sites are close together and walkable, and it is usually less crowded. A day is enough for Tōdai-ji, Kasuga Taisha and Kōfuku-ji."
+    },
+    {
+      "q": "How long do you need in Nara?",
+      "a": "One full day covers the three main sites in Nara Park. Add a second day, or a half-day, for Hōryū-ji, one of the oldest wooden temples in the world, about 30 minutes south-west by train."
+    },
+    {
+      "q": "Is it safe to feed the deer in Nara?",
+      "a": "Yes, if you feed them only the deer crackers sold in the park and stay calm. Hold the crackers out of sight until you are ready, and show your empty hands when you are done. Small children should be supervised."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Visit Nara (Nara Prefecture official travel guide)",
+      "url": "https://www.visitnara.jp/"
+    },
+    {
+      "name": "UNESCO World Heritage Centre: Historic Monuments of Ancient Nara",
+      "url": "https://whc.unesco.org/en/list/870"
+    }
+  ]
+}

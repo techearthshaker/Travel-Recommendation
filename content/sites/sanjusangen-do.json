@@ -1,0 +1,139 @@
+{
+  "slug": "sanjusangen-do",
+  "name": "Sanjūsangen-dō",
+  "altNames": [
+    "Sanjusangendo",
+    "Sanjusangen-do",
+    "Rengeō-in",
+    "Rengeoin",
+    "三十三間堂",
+    "蓮華王院"
+  ],
+  "destination": "kyoto",
+  "tradition": "buddhist",
+  "checklist": "japan-shrine-temple-etiquette",
+  "siteType": "temple",
+  "siteTypeLabel": "Tendai temple",
+  "unesco": false,
+  "geo": {
+    "lat": 34.9879,
+    "lng": 135.7718
+  },
+  "status": "draft",
+  "keywords": [
+    "1001 Kannon",
+    "thousand-armed Kannon",
+    "Rengeo-in",
+    "Toshiya",
+    "archery",
+    "Fujin",
+    "Raijin",
+    "Higashiyama"
+  ],
+  "summary": "A 120-metre wooden hall holding 1,001 golden statues of Kannon, the bodhisattva of compassion, standing in ranks. One of the most striking sights in Kyoto, and a 15-minute walk from Kyoto Station.",
+  "image": {
+    "src": "images/sanjusangen-do.jpg",
+    "alt": "The long, low wooden hall of Sanjūsangen-dō with its tiled roof, seen across a gravel courtyard",
+    "credit": "663highland",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sanjusangendo_temple01s1408.jpg",
+    "width": 1280,
+    "height": 853
+  },
+  "overview": [
+    "Sanjūsangen-dō, officially Rengeō-in, was founded in 1164 for the retired emperor Go-Shirakawa. The first hall burned down, and the present one was completed in 1266. Its name means 'hall of thirty-three bays', for the spaces between the columns along its front.",
+    "Inside stand 1,000 life-size statues of the thousand-armed Kannon in ten rows, either side of a large seated Kannon carved by the sculptor Tankei. In front of them stand 28 guardian deities and the wind and thunder gods, Fūjin and Raijin. All are National Treasures.",
+    "The temple belongs to Myōhō-in, a temple of the Tendai school. It is in the south of the Higashiyama area, opposite the Kyoto National Museum."
+  ],
+  "facts": {
+    "hours": {
+      "text": "**8:30 to 17:00 from April to mid-November**, and 9:00 to 16:00 from mid-November to March. Last entry is 30 minutes before closing.",
+      "source": "https://www.sanjusangendo.jp/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "ticket_price": {
+      "text": "**600 yen** for adults, 400 yen for high school students and 300 yen for children. [Compare Kyoto tickets](../../destinations/kyoto/#ticket-price).",
+      "source": "https://www.sanjusangendo.jp/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "dress_code": {
+      "text": "No strict dress code. You take your shoes off at the entrance to the hall, and its wooden floor is cold in winter: wear warm socks.",
+      "source": "https://www.sanjusangendo.jp/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "best_time": {
+      "text": "Early morning or late afternoon on a weekday. On the Sunday nearest 15 January, young archers in kimono compete in the Tōshiya archery event along the hall's veranda, and entry is free.",
+      "source": "https://www.sanjusangendo.jp/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "time_needed": {
+      "short": "45 minutes",
+      "text": "About 45 minutes to walk the length of the hall and back along the veranda outside.",
+      "source": "https://kyoto.travel/en/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "getting_there": {
+      "text": "Walk about 15 minutes from Kyoto Station, or take city bus 100, 206 or 208 to Hakubutsukan Sanjūsangendō-mae. It is a 7-minute walk from Shichijō Station on the Keihan line.",
+      "source": "https://kyoto.travel/en/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "accessibility": {
+      "text": "Inside, the hall is a single long, flat corridor. There are a few steps at the entrance, where you take off your shoes.",
+      "source": "https://www.sanjusangendo.jp/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    }
+  },
+  "etiquette": [
+    "**Photography, video and sketching are not allowed inside the hall.** Staff enforce this strictly.",
+    "Walk slowly and quietly: people come here to pray, and incense and offerings are placed before the main Kannon.",
+    "Pray with palms together and a bow if you wish. Don't clap.",
+    "Take your shoes off at the entrance and carry them in the bag provided, or leave them on the racks."
+  ],
+  "whatToSee": [
+    {
+      "title": "The 1,001 statues of Kannon",
+      "text": "Ten rows of gilded wooden statues, each with eleven heads and many arms, no two exactly alike. Many visitors look for one that resembles someone they love."
+    },
+    {
+      "title": "Fūjin and Raijin",
+      "text": "The wind god with his bag of winds and the thunder god with his ring of drums, at either end of the front row. They are among the most copied statues in Japanese art."
+    },
+    {
+      "title": "The veranda and garden",
+      "text": "Walk outside along the 120-metre veranda, where archers once competed to shoot arrows the whole length of the hall, and through the small pond garden."
+    }
+  ],
+  "nearby": ["kiyomizu-dera", "fushimi-inari-taisha"],
+  "faq": [
+    {
+      "q": "Can you take photos inside Sanjūsangen-dō?",
+      "a": "No. Photography, filming and sketching are banned inside the hall. You can take photos of the outside and the garden."
+    },
+    {
+      "q": "How many statues are there in Sanjūsangen-dō?",
+      "a": "1,001 statues of Kannon: 1,000 standing figures and one large seated figure in the centre. There are also 28 guardian deities and the wind and thunder gods."
+    },
+    {
+      "q": "Is Sanjūsangen-dō near Kyoto Station?",
+      "a": "Yes. It is about a 15-minute walk east of Kyoto Station, which makes it a good first or last visit of the day."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Sanjūsangen-dō (official site)",
+      "url": "https://www.sanjusangendo.jp/"
+    },
+    {
+      "name": "Kyoto City Official Travel Guide",
+      "url": "https://kyoto.travel/en/"
+    }
+  ]
+}

@@ -70,5 +70,11 @@ Facts that change often (hours, prices) should be checked again every 6 months.
 | Kinkaku-ji                                  | [kinkaku-ji.md](kinkaku-ji.md)                                       |
 | Tenryū-ji                                   | [tenryu-ji.md](tenryu-ji.md)                                         |
 | Ginkaku-ji                                  | [ginkaku-ji.md](ginkaku-ji.md)                                       |
+| Ryōan-ji                                    | [ryoan-ji.md](ryoan-ji.md)                                           |
+| Sanjūsangen-dō                              | [sanjusangen-do.md](sanjusangen-do.md)                               |
+| Nara hub                                    | [nara.md](nara.md)                                                   |
+| Tōdai-ji                                    | [todai-ji.md](todai-ji.md)                                           |
+| Kasuga Taisha                               | [kasuga-taisha.md](kasuga-taisha.md)                                 |
+| Kōfuku-ji                                   | [kofuku-ji.md](kofuku-ji.md)                                         |
 | Buddhist etiquette                          | [buddhist-etiquette.md](buddhist-etiquette.md)                       |
 | Shinto shrine and Japanese temple etiquette | [japan-shrine-temple-etiquette.md](japan-shrine-temple-etiquette.md) |
