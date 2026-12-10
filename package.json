@@ -23,7 +23,8 @@
     "factcheck": "node scripts/fact-check-worksheet.js",
     "factcheck:check": "node scripts/fact-check-worksheet.js --check",
     "images": "node scripts/build-images.js",
-    "images:check": "node scripts/build-images.js --check"
+    "images:check": "node scripts/build-images.js --check",
+    "revenue": "node --env-file-if-exists=.env scripts/revenue-report.js"
   },
   "lint-staged": {
     "*.js": [
@@ -46,5 +47,8 @@
     "lint-staged": "^17.7.0",
     "prettier": "^3.10.2",
     "sharp": "^0.35.6"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.2"
   }
 }
