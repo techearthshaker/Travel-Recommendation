@@ -15,7 +15,7 @@ disagree, note both. See [how to fill this in](README.md).
 
 Key: `ticket_price` · Not yet verified
 
-> Most famous temples charge an entry fee of **400 to 600 yen**: Kinkaku-ji and Ginkaku-ji 500 yen, Kiyomizu-dera about 500 yen, and Tenryū-ji 500 yen for the garden plus 300 yen for the halls. Many shrines, including **Fushimi Inari, are free**.
+> Most famous temples charge an entry fee of **400 to 600 yen**: Kinkaku-ji and Ginkaku-ji 500 yen, Kiyomizu-dera about 500 yen, Ryōan-ji and Sanjūsangen-dō 600 yen, and Tenryū-ji 500 yen for the garden plus 300 yen for the halls. Many shrines, including **Fushimi Inari, are free**.
 >
 > Special openings of halls and gardens in spring and autumn cost extra. Small temples often take cash only.
 

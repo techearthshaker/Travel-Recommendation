@@ -26,7 +26,7 @@
   "facts": {
     "ticket_price": {
       "text": [
-        "Most famous temples charge an entry fee of **400 to 600 yen**: Kinkaku-ji and Ginkaku-ji 500 yen, Kiyomizu-dera about 500 yen, and Tenryū-ji 500 yen for the garden plus 300 yen for the halls. Many shrines, including **Fushimi Inari, are free**.",
+        "Most famous temples charge an entry fee of **400 to 600 yen**: Kinkaku-ji and Ginkaku-ji 500 yen, Kiyomizu-dera about 500 yen, Ryōan-ji and Sanjūsangen-dō 600 yen, and Tenryū-ji 500 yen for the garden plus 300 yen for the halls. Many shrines, including **Fushimi Inari, are free**.",
         "Special openings of halls and gardens in spring and autumn cost extra. Small temples often take cash only."
       ],
       "source": "https://kyoto.travel/en/",
@@ -69,7 +69,8 @@
         "**Day 1, 6:00:** [Kiyomizu-dera](../../sites/kiyomizu-dera/) at opening time, then walk down through Sannenzaka and Ninenzaka to Yasaka Shrine and Gion.",
         "**Day 1, afternoon:** Bus to [Ginkaku-ji](../../sites/ginkaku-ji/), then walk south along the Philosopher's Path towards Nanzen-ji.",
         "**Day 2, 7:00:** Train to Arashiyama: the bamboo grove before the crowds, then [Tenryū-ji](../../sites/tenryu-ji/) when it opens at 8:30.",
-        "**Day 2, late morning:** Bus to [Kinkaku-ji](../../sites/kinkaku-ji/), and Ryōan-ji's rock garden nearby.",
+        "**Day 2, late morning:** Bus to [Kinkaku-ji](../../sites/kinkaku-ji/), then walk 20 minutes to the rock garden at [Ryōan-ji](../../sites/ryoan-ji/).",
+        "**Day 2, late afternoon:** [Sanjūsangen-dō](../../sites/sanjusangen-do/) and its 1,001 statues of Kannon, a short walk from Kyoto Station (last entry 16:30, or 15:30 in winter).",
         "**Day 2, evening:** [Fushimi Inari Taisha](../../sites/fushimi-inari-taisha/), open all night, when the torii paths are quiet."
       ]
     },
@@ -93,7 +94,7 @@
   "faq": [
     {
       "q": "How many days do I need for Kyoto's temples?",
-      "a": "Two full days cover the most famous sites. Three or four let you add Nara as a day trip, quieter temples and a temple stay or Zen meditation session."
+      "a": "Two full days cover the most famous sites. Three or four let you add [Nara as a day trip](../../destinations/nara/), quieter temples and a temple stay or Zen meditation session."
     },
     {
       "q": "Is there a combined ticket for Kyoto's temples?",
