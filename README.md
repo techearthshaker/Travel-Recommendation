@@ -67,6 +67,7 @@ The same checks run in CI on every pull request. A pre-commit hook formats and l
 | `docs/`                                                                                    | Research, PRD, roadmap and image credits                         |
 | `docs/content/`                                                                            | Editorial guidelines, guide template, fact-check list            |
 | `docs/content/briefs/`                                                                     | Research briefs for upcoming guides                              |
+| `docs/content/keywords/`                                                                   | Keyword research by region cluster                               |
 | `docs/email/`                                                                              | Email copy and conversion tracking                               |
 | `docs/performance.md`                                                                      | Core Web Vitals results and how to measure them                  |
 | `docs/decisions.md`                                                                        | Product decisions and their follow-ups                           |
