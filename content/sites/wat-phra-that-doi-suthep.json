@@ -1,0 +1,130 @@
+{
+  "slug": "wat-phra-that-doi-suthep",
+  "name": "Wat Phra That Doi Suthep",
+  "altNames": ["Doi Suthep", "Wat Doi Suthep", "วัดพระธาตุดอยสุเทพ"],
+  "destination": "chiang-mai",
+  "tradition": "buddhist",
+  "siteType": "temple",
+  "siteTypeLabel": "Mountain temple",
+  "unesco": false,
+  "geo": {
+    "lat": 18.8048,
+    "lng": 98.9217
+  },
+  "status": "draft",
+  "keywords": [
+    "Doi Suthep",
+    "relic",
+    "naga staircase",
+    "white elephant",
+    "golden chedi",
+    "Lanna",
+    "view"
+  ],
+  "summary": "Northern Thailand's most sacred temple, on a forested mountain above Chiang Mai. Climb the naga staircase to a golden chedi that holds a relic of the Buddha.",
+  "image": {
+    "src": "images/wat-phra-that-doi-suthep.jpg",
+    "alt": "The golden chedi of Wat Phra That Doi Suthep surrounded by golden umbrellas and shrines",
+    "credit": "Starfizzure",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wat_Phra_That_Doi_Suthep,_January_2025_(2).jpg",
+    "width": 1280,
+    "height": 853
+  },
+  "overview": [
+    "Wat Phra That Doi Suthep stands at about 1,000 metres on Doi Suthep, the mountain that overlooks Chiang Mai. It was founded in the late 14th century, in the time of the Lanna kingdom, to hold a relic of the Buddha.",
+    "According to legend, the relic was placed on the back of a white elephant, which climbed the mountain, trumpeted three times and died on this spot. A statue of the elephant stands in the temple.",
+    "It is a place of pilgrimage for Thais from all over the country. Every year, on the night before Visakha Bucha, thousands of people walk up the mountain road from the city to the temple."
+  ],
+  "facts": {
+    "hours": {
+      "text": "About 6:00 to 20:00 every day. Sources give slightly different times, from 5:00 to 21:00.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "ticket_price": {
+      "text": "**30 baht** for foreign visitors, according to most sources; some recent listings give 50 baht. The lift up from the car park costs extra, about 20 baht. Thai citizens enter free. Since October 2025 the national park charges its own fee on some trails, but not to drive to the temple by the main road. [Compare Chiang Mai tickets](../../destinations/chiang-mai/#ticket-price).",
+      "source": "https://www.chiangmaicitylife.com/citynews/general/entrance-fees-required-at-doi-suthep-pui-starting-october-2025/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "dress_code": {
+      "text": "Cover shoulders and knees. Sarongs are lent at the entrance. Take your shoes off before stepping onto the terrace around the chedi.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "best_time": {
+      "text": "Early morning, when the air is clearest and the terrace is quiet, or late afternoon for the view over the city. Haze from crop burning can hide the view from about February to April.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "time_needed": {
+      "short": "1.5 hours",
+      "text": "About an hour and a half at the temple, plus 30 to 40 minutes each way by road.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "getting_there": {
+      "text": "About 15 km north-west of the old city, up a winding mountain road. Red shared trucks (songthaew) leave from near Chiang Mai University and the zoo, and leave when full; agree the price first. A taxi or ride-hailing car is simpler. Fit walkers can take the forest Monk's Trail past Wat Pha Lat.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "accessibility": {
+      "text": "From the car park, a staircase of about 300 steps lined with naga serpents leads up to the temple. A lift (funicular) runs alongside for those who'd rather not climb.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    }
+  },
+  "etiquette": [
+    "Take off your shoes before the inner terrace, and walk around the chedi clockwise.",
+    "Women must not touch monks or hand things to them directly. If you want to give something, place it on a cloth for the monk to pick up.",
+    "Sit with your feet tucked away from the Buddha images inside the halls.",
+    "Keep quiet during chanting, and don't use flash in the shrine halls."
+  ],
+  "whatToSee": [
+    {
+      "title": "The naga staircase",
+      "text": "Two long serpents with glittering scales form the handrails of the main stair. Climbing it is part of the pilgrimage."
+    },
+    {
+      "title": "The golden chedi",
+      "text": "In the inner court, the gilded chedi holds the relic. Pilgrims walk around it with flowers, candles and incense."
+    },
+    {
+      "title": "The viewpoint",
+      "text": "From the terrace on the east side you can see Chiang Mai spread out below, and on clear days the mountains beyond."
+    }
+  ],
+  "nearby": ["wat-chedi-luang"],
+  "faq": [
+    {
+      "q": "How many steps are there at Doi Suthep?",
+      "a": "About 300. Sources give 306 or 309. There is a lift alongside if you'd rather not climb."
+    },
+    {
+      "q": "Is the Monk's Trail to Doi Suthep hard?",
+      "a": "It's a steep forest path of a few kilometres, with Wat Pha Lat about halfway. Wear good shoes, carry water and start early. The national park may charge a fee on some trails since October 2025."
+    },
+    {
+      "q": "Can I visit Doi Suthep and Wat Chedi Luang on the same day?",
+      "a": "Yes. Go up the mountain early, return to the city for lunch, and visit Wat Chedi Luang in the afternoon."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Tourism Authority of Thailand",
+      "url": "https://www.tourismthailand.org"
+    },
+    {
+      "name": "Chiang Mai City Life: Doi Suthep–Pui park fees from October 2025",
+      "url": "https://www.chiangmaicitylife.com/citynews/general/entrance-fees-required-at-doi-suthep-pui-starting-october-2025/"
+    }
+  ]
+}
