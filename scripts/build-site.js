@@ -149,6 +149,7 @@ function layout({ title, description, canonical, prefix, draft, jsonLd, body, si
     ${draft ? '<meta name="robots" content="noindex, nofollow" />' : ""}
     <link rel="canonical" href="${canonical}" />
     <link rel="stylesheet" href="${prefix}travel_recommendation.css" />
+    <link rel="icon" href="${prefix}favicon.svg" type="image/svg+xml" />
     ${ld}
   </head>
   <body class="guide-page">

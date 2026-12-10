@@ -3,12 +3,13 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Contact Us - Travel Recommendation</title>
-    <link rel="stylesheet" href="travel_recommendation.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    <title>Contact Threshold</title>
+    <meta
+      name="description"
+      content="Send a correction, a question or a suggestion to the Threshold team."
     />
+    <link rel="stylesheet" href="travel_recommendation.css" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   </head>
   <body>
     <nav class="navbar">
@@ -23,54 +24,49 @@
       </ul>
     </nav>
 
-    <section class="contact-us">
-      <div class="left">
-        <h1>CONTACT US</h1>
-        <p>Get in touch.</p>
-      </div>
-      <div class="right">
-        <!--
+    <main>
+      <section class="contact-us">
+        <div class="left">
+          <h1>CONTACT US</h1>
+          <p>Get in touch.</p>
+        </div>
+        <div class="right">
+          <!--
           Set data-endpoint to a form service URL that accepts a JSON POST and returns 2xx
           (for example a Formspree form URL). While it is empty, the form is hidden and a notice is shown.
         -->
-        <form id="contact_form" data-endpoint="" novalidate hidden>
-          <label for="name">Name</label>
-          <input type="text" id="name" name="name" placeholder="Enter your name" required />
-          <label for="email">Email</label>
-          <input
-            type="email"
-            id="email"
-            name="email"
-            placeholder="Enter your email address"
-            required
-          />
-          <label for="message">Message</label>
-          <textarea
-            id="message"
-            name="message"
-            placeholder="Enter your message"
-            rows="5"
-            required
-          ></textarea>
-          <div class="hp-field" aria-hidden="true">
-            <label for="website">Leave this field empty</label>
-            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
-          </div>
-          <button type="submit" id="submitBtn">Submit</button>
-          <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
-        </form>
-        <p id="formUnavailable" class="form-unavailable" hidden>
-          Our contact form opens soon. Thank you for your patience.
-        </p>
-      </div>
-    </section>
-
-    <div class="social-media">
-      <a href="#" class="fa fa-twitter" aria-label="Twitter"></a>
-      <a href="#" class="fa fa-facebook" aria-label="Facebook"></a>
-      <a href="#" class="fa fa-instagram" aria-label="Instagram"></a>
-      <a href="#" class="fa fa-youtube" aria-label="YouTube"></a>
-    </div>
+          <form id="contact_form" data-endpoint="" novalidate hidden>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required />
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter your email address"
+              required
+            />
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              placeholder="Enter your message"
+              rows="5"
+              required
+            ></textarea>
+            <div class="hp-field" aria-hidden="true">
+              <label for="website">Leave this field empty</label>
+              <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
+            </div>
+            <button type="submit" id="submitBtn">Submit</button>
+            <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+          <p id="formUnavailable" class="form-unavailable" hidden>
+            Our contact form opens soon. Thank you for your patience.
+          </p>
+        </div>
+      </section>
+    </main>
 
     <footer class="site-footer">
       <a href="./privacy.html">Privacy</a>
