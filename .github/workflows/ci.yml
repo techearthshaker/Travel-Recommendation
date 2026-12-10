@@ -38,7 +38,10 @@ jobs:
 
   e2e:
     name: Smoke tests (Playwright)
-    runs-on: ubuntu-latest
+    # Pinned, not ubuntu-latest: Playwright installs the browser's system packages with apt, and
+    # an ubuntu-latest image update (26.04, build 20261207) shipped without Ubuntu's package
+    # sources, so the install failed. Move this up deliberately, after a green run on the new image.
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
