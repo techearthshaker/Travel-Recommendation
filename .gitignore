@@ -9,3 +9,4 @@ playwright-report/
 .vercel/
 .next/
 public/
+reports/
