@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /Travel-Recommendation/go/
+
+Sitemap: https://techearthshaker.github.io/Travel-Recommendation/sitemap.xml
