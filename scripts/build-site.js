@@ -460,7 +460,7 @@ export function siteMap(sites) {
     })
     .join("");
   return `<figure class="site-map">
-  <svg viewBox="0 0 ${w} ${h}" role="img" aria-label="Map showing where each site is, relative to the others">${pins}</svg>
+  <svg viewBox="0 0 ${w} ${h}" role="group" aria-label="Map showing where each site is, relative to the others. Each name links to its guide.">${pins}</svg>
   <figcaption>Schematic map: shows which direction each site is from the others, not true distances. North is up.</figcaption>
 </figure>`;
 }
