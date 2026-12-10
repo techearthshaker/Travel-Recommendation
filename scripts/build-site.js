@@ -135,7 +135,18 @@ function photo(image, prefix, { eager = false, images = {} } = {}) {
 </figure>`;
 }
 
-function layout({ title, description, canonical, prefix, draft, jsonLd, body, signup = "" }) {
+function layout({
+  title,
+  description,
+  canonical,
+  prefix,
+  draft,
+  jsonLd,
+  body,
+  signup = "",
+  head = "",
+  scripts = "",
+}) {
   const ld = jsonLd
     .map((data) => `<script type="application/ld+json">${JSON.stringify(data)}</script>`)
     .join("\n");
@@ -149,6 +160,7 @@ function layout({ title, description, canonical, prefix, draft, jsonLd, body, si
     ${draft ? '<meta name="robots" content="noindex, nofollow" />' : ""}
     <link rel="canonical" href="${canonical}" />
     <link rel="stylesheet" href="${prefix}travel_recommendation.css" />
+    ${head}
     ${ld}
   </head>
   <body class="guide-page">
@@ -172,6 +184,7 @@ function layout({ title, description, canonical, prefix, draft, jsonLd, body, si
 ${body}
     </main>
     ${signup}
+    ${scripts}
     <footer class="site-footer">
       <a href="${prefix}privacy.html">Privacy</a>
       <a href="${prefix}terms.html">Terms</a>
@@ -236,7 +249,15 @@ export function signupBox(email, prefix, source) {
 }
 
 // "Book this visit" (PRD section 6): the top three tours for a site, all through /go.
-export function bookModule(site, offers) {
+// Booking position A/B test (docs/experiments.md). This runs in <head>, before the page is drawn,
+// so the module never moves: each page view is assigned at random, and nothing is stored.
+export const BOOKING_AB_SCRIPT =
+  'document.documentElement.dataset.bookingPosition = Math.random() < 0.5 ? "above" : "below";';
+
+// With a slot ("above" or "below"), the module is one arm of the A/B test: its IDs are unique,
+// CSS shows only the assigned slot, and the variant is added to each link's position code, which
+// flows into the partner's sub-ID so bookings can be counted per variant.
+export function bookModule(site, offers, { slot } = {}) {
   const tours = (site.tours ?? []).filter((t) => offers[t.partner]?.[t.offer]).slice(0, 3);
   if (tours.length === 0) return "";
   const items = tours
@@ -247,13 +268,14 @@ export function bookModule(site, offers) {
           : "";
       const meta = [t.duration, t.partnerName].filter(Boolean).map(escapeHtml).join(" · ");
       return `<li class="book-item">
-  <a href="../../go/?partner=${escapeHtml(t.partner)}&amp;offer=${escapeHtml(t.offer)}&amp;p=${site.slug}&amp;pos=book-${i + 1}" rel="sponsored noopener">${escapeHtml(t.label)}</a>
+  <a href="../../go/?partner=${escapeHtml(t.partner)}&amp;offer=${escapeHtml(t.offer)}&amp;p=${site.slug}&amp;pos=book-${i + 1}${slot ? `-${slot}` : ""}" rel="sponsored noopener">${escapeHtml(t.label)}</a>
   ${meta ? `<span class="fact-meta">${meta}</span>` : ""}${price}
 </li>`;
     })
     .join("");
-  return `<section id="book" class="book-module" aria-labelledby="book-title">
-  <h2 id="book-title">Book this visit</h2>
+  const id = slot ? `book-${slot}` : "book";
+  return `<section id="${id}" class="book-module"${slot ? ` data-ab-slot="${slot}"` : ""} aria-labelledby="${id}-title">
+  <h2 id="${id}-title">Book this visit</h2>
   <ul>${items}</ul>
   <p class="fact-meta">Affiliate links: we may earn a commission at no extra cost to you. <a href="../../disclosure.html">How we make money</a>.</p>
 </section>`;
@@ -297,6 +319,10 @@ export function renderSite(site, ctx) {
   const nearby = (site.nearby ?? [])
     .map((slug) => ctx.sites.find((s) => s.slug === slug))
     .filter(Boolean);
+
+  // A/B test v1: only on guides that show the booking module at all.
+  const bookingTest =
+    ctx.experiments?.bookingPosition?.enabled && bookModule(site, ctx.offers) !== "";
 
   const factOrder = [
     "hours",
@@ -352,10 +378,11 @@ ${photo(site.image, prefix, { eager: true, images: ctx.images })}
   </ul>
 </nav>
 <section id="overview"><h2>Overview</h2>${paragraphs(site.overview)}</section>
+${bookingTest ? bookModule(site, ctx.offers, { slot: "above" }) : ""}
 <div class="fact-grid">
 ${factOrder.map((t) => factBlock(t, facts[t])).join("\n")}
 </div>
-${bookModule(site, ctx.offers)}
+${bookingTest ? bookModule(site, ctx.offers, { slot: "below" }) : bookModule(site, ctx.offers)}
 <section id="etiquette"><h2>Etiquette</h2><ul>${(site.etiquette ?? []).map((e) => `<li>${inline(e)}</li>`).join("")}</ul>${
     checklist
       ? `<p class="checklist-link"><a href="../../checklists/${checklist.slug}/">${escapeHtml(checklist.linkText)}</a></p>`
@@ -391,6 +418,8 @@ ${toursSection(site, ctx.offers)}
     jsonLd: [attraction, breadcrumbsLd(ctx.siteUrl, crumbs), faqLd(site.faq ?? [])],
     body,
     signup: signupBox(ctx.email, prefix, `site:${site.slug}`),
+    head: bookingTest ? `<script>${BOOKING_AB_SCRIPT}</script>` : "",
+    scripts: bookingTest ? `<script src="${prefix}ab.js"></script>` : "",
   });
 }
 
@@ -721,17 +750,23 @@ export function buildRobots(ctx) {
   return `User-agent: *\nDisallow: ${base}go/\n\nSitemap: ${ctx.siteUrl}/sitemap.xml\n`;
 }
 
-export async function buildAll() {
+// Everything the renderers need, read from content/ and the config files.
+export function loadContext() {
   const config = JSON.parse(readFileSync("content/site.json", "utf8"));
-  const ctx = {
+  return {
     siteUrl: config.siteUrl.replace(/\/$/, ""),
     sites: readJsonDir("content/sites"),
     destinations: readJsonDir("content/destinations"),
     checklists: readJsonDir("content/checklists"),
     offers: JSON.parse(readFileSync("go/config.json", "utf8")).offers,
     email: config.email,
+    experiments: config.experiments ?? {},
     images: loadManifest(),
   };
+}
+
+export async function buildAll() {
+  const ctx = loadContext();
   for (const item of [...ctx.sites, ...ctx.destinations]) {
     if (item.status === "published") {
       const problems = publishProblems(item, item.requiredFacts ?? REQUIRED_FACTS);

@@ -856,6 +856,17 @@ picture {
 }
 
 /* Book this visit */
+/* Booking position A/B test (docs/experiments.md): show only the assigned slot. Without
+   JavaScript, readers get the control ("below"). */
+[data-ab-slot="above"],
+html[data-booking-position="above"] [data-ab-slot="below"] {
+  display: none;
+}
+
+html[data-booking-position="above"] [data-ab-slot="above"] {
+  display: block;
+}
+
 .book-module {
   margin-top: 1.5rem;
   padding: 1rem 1.25rem;

@@ -19,6 +19,8 @@ The exact domain as entered in Plausible.
 ## Then, in the repository
 
 - Add the Plausible script to every page, and connect the existing `threshold:track` events
-  (see [docs/email/README.md](../email/README.md)) to Plausible goals.
+  (see [docs/email/README.md](../email/README.md) and [docs/experiments.md](../experiments.md))
+  to Plausible goals, with `variant` as a custom property. Load the Plausible script before
+  `ab.js`, or the first event of each page view is missed.
 - Update `privacy.html` (analytics section) and `docs/legal-review.md`.
 - Tests confirm the script loads only from Plausible and no other tracker is added.
