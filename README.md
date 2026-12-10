@@ -69,6 +69,7 @@ The same checks run in CI on every pull request. A pre-commit hook formats and l
 | `docs/content/briefs/`                                                                     | Research briefs for upcoming guides                              |
 | `docs/content/keywords/`                                                                   | Keyword research by region cluster                               |
 | `docs/email/`                                                                              | Email copy and conversion tracking                               |
+| `docs/experiments.md`, `ab.js`                                                             | A/B tests: the booking position test and how to read it          |
 | `docs/performance.md`                                                                      | Core Web Vitals results and how to measure them                  |
 | `docs/decisions.md`                                                                        | Product decisions and their follow-ups                           |
 | `docs/setup/`                                                                              | One setup guide per third-party service (start with README)      |
