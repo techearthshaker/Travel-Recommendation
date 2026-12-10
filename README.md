@@ -70,12 +70,14 @@ The same checks run in CI on every pull request. A pre-commit hook formats and l
 | `docs/content/keywords/`                                                                   | Keyword research by region cluster                               |
 | `docs/email/`                                                                              | Email copy and conversion tracking                               |
 | `docs/experiments.md`, `ab.js`                                                             | A/B tests: the booking position test and how to read it          |
+| `docs/revenue-dashboard.md`, `scripts/revenue-report.js`                                   | Revenue dashboard: commission import and EPC report              |
 | `docs/performance.md`                                                                      | Core Web Vitals results and how to measure them                  |
 | `docs/decisions.md`                                                                        | Product decisions and their follow-ups                           |
 | `docs/setup/`                                                                              | One setup guide per third-party service (start with README)      |
 | `docs/brand-names.md`                                                                      | Name proposals for the rebrand                                   |
 | `docs/content/fact-check/`                                                                 | Generated fact-check worksheets; `npm run factcheck`             |
 | `api/contact.js`, `vercel.json`                                                            | Contact form function (Brevo) and Vercel config                  |
+| `api/click.js`                                                                             | Logs partner clicks from `/go` to Postgres                       |
 | `docs/affiliate-applications.md`                                                           | What to send affiliate programmes, and how to switch on tracking |
 
 ## Contributing
