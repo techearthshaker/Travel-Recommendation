@@ -2,6 +2,7 @@
 //   content/sites/<slug>.json         -> sites/<slug>/index.html         (site guide, PRD A1)
 //   content/destinations/<slug>.json  -> destinations/<slug>/index.html  (destination hub, PRD A2)
 //   + search-index.json for the home page search (PRD B1)
+//   + sitemap.xml and robots.txt (published pages only)
 //
 // Usage: node scripts/build-site.js          write the files
 //        node scripts/build-site.js --check  fail if the committed files are out of date
@@ -623,6 +624,58 @@ export function buildSearchIndex(ctx, legacy) {
   }));
 }
 
+// Pages that are not generated from content/ but belong in the sitemap.
+export const STATIC_PAGES = [
+  "",
+  "about_us.html",
+  "contact_us.html",
+  "privacy.html",
+  "terms.html",
+  "disclosure.html",
+];
+
+const xmlEscape = (text) =>
+  String(text).replace(
+    /[&<>"']/g,
+    (c) => `&${{ "&": "amp", "<": "lt", ">": "gt", '"': "quot", "'": "apos" }[c]};`,
+  );
+
+// The most recent date any fact on the page was verified, for <lastmod>.
+export const lastVerified = (item) =>
+  Object.values(item.facts ?? {})
+    .map((f) => f.verifiedAt)
+    .filter(Boolean)
+    .sort()
+    .at(-1) ?? null;
+
+// sitemap.xml lists only pages search engines may index: drafts carry noindex and stay out.
+export function buildSitemap(ctx) {
+  const urls = STATIC_PAGES.map((path) => ({ loc: `${ctx.siteUrl}/${path}` }));
+  const groups = [
+    ["sites", ctx.sites],
+    ["destinations", ctx.destinations],
+    ["checklists", ctx.checklists],
+  ];
+  for (const [dir, items] of groups) {
+    for (const item of items) {
+      if (item.status !== "published") continue;
+      urls.push({ loc: `${ctx.siteUrl}/${dir}/${item.slug}/`, lastmod: lastVerified(item) });
+    }
+  }
+  const entries = urls.map(
+    ({ loc, lastmod }) =>
+      `  <url>\n    <loc>${xmlEscape(loc)}</loc>\n${lastmod ? `    <lastmod>${lastmod}</lastmod>\n` : ""}  </url>`,
+  );
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${entries.join("\n")}\n</urlset>\n`;
+}
+
+// robots.txt only takes effect at the root of a domain, so it starts working once the site
+// moves from GitHub Pages to its own domain.
+export function buildRobots(ctx) {
+  const base = new URL(`${ctx.siteUrl}/`).pathname;
+  return `User-agent: *\nDisallow: ${base}go/\n\nSitemap: ${ctx.siteUrl}/sitemap.xml\n`;
+}
+
 export async function buildAll() {
   const config = JSON.parse(readFileSync("content/site.json", "utf8"));
   const ctx = {
@@ -655,6 +708,8 @@ export async function buildAll() {
   for (const [path, html] of files) {
     files.set(path, await format(html, { parser: "html", printWidth: 100 }));
   }
+  files.set("sitemap.xml", buildSitemap(ctx));
+  files.set("robots.txt", buildRobots(ctx));
   files.set(
     "search-index.json",
     await format(JSON.stringify(buildSearchIndex(ctx, legacy)), {
