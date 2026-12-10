@@ -8,65 +8,366 @@
       name="description"
       content="Plan respectful, well-timed visits to temples, pilgrimage routes and sacred heritage sites: opening hours, tickets, dress codes and etiquette, checked against official sources."
     />
+    <link
+      rel="preload"
+      href="fonts/alegreya-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="fonts/alegreya-sans-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <link rel="stylesheet" href="travel_recommendation.css" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   </head>
-  <body>
-    <nav class="navbar">
-      <div class="logo">
-        <img src="logo.png" alt="" />
-        <span>Threshold</span>
-      </div>
-      <ul class="nav-links">
-        <li><a href="#">Home</a></li>
-        <li><a href="./about_us.html">About Us</a></li>
-        <li><a href="./contact_us.html#">Contact Us</a></li>
-      </ul>
-      <div class="search-bar">
-        <input type="text" placeholder="Enter a destination or keyword" id="searchInput" />
-        <button type="button" id="searchBtn">Search</button>
-        <button type="button" id="clearBtn">Clear</button>
-      </div>
-    </nav>
-
+  <body class="home-page">
+    <header class="site-header">
+      <nav class="navbar" aria-label="Main">
+        <a class="brand" href="index.html"
+          ><svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+            <path
+              d="M2 6.5h28M6 12.5h20M9.5 8v21M22.5 8v21"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="3"
+            /></svg
+          ><span>Threshold</span></a
+        >
+        <ul class="nav-links">
+          <li><a href="index.html#destinations">Destinations</a></li>
+          <li><a href="index.html#etiquette">Etiquette</a></li>
+          <li><a href="about_us.html">About</a></li>
+          <li><a href="contact_us.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
     <main>
-      <div class="container">
-        <div class="introduction">
-          <div class="hero-text">
-            <h1>EXPLORE<br />DREAM<br />DESTINATION</h1>
+      <section class="home-hero" aria-labelledby="home-title">
+        <div class="home-intro">
+          <span class="lintel" aria-hidden="true"></span>
+          <h1 id="home-title">Plan respectful visits to temples, shrines and sacred sites.</h1>
+          <p class="home-lede">
+            Opening hours, tickets, dress codes and etiquette for 29 sites in Cambodia, Japan and
+            Thailand, with the official source for every fact.
+          </p>
+          <div class="search" role="search">
+            <label for="searchInput">Search a site, city or tradition</label>
+            <div class="search-row">
+              <input
+                type="search"
+                id="searchInput"
+                placeholder="Angkor Wat, Kyoto, Shinto…"
+                autocomplete="off"
+              />
+              <button type="button" id="searchBtn">Search</button>
+              <button type="button" id="clearBtn" class="quiet-btn">Clear</button>
+            </div>
           </div>
-          <div class="hero-subtext">
-            <p>
-              It encourages exploration of unfamiliar territories, embracing diverse cultures and
-              landscapes, while pursuing the desired destination that captivates the heart and
-              ignites a sense of wonder.
-            </p>
-          </div>
-          <button type="button" class="cta-btn">BOOK NOW</button>
+          <p class="popular">
+            Popular: <a href="sites/angkor-wat/">Angkor Wat</a>,
+            <a href="sites/fushimi-inari-taisha/">Fushimi Inari Taisha</a>,
+            <a href="sites/todai-ji/">Tōdai-ji</a>,
+            <a href="sites/wat-phra-kaew/">Wat Phra Kaew and the Grand Palace</a>
+          </p>
         </div>
-        <div id="result"></div>
-      </div>
+        <figure class="home-photo">
+          <picture
+            ><source
+              type="image/avif"
+              srcset="
+                images/opt/hero-angkor-wat-480.avif   480w,
+                images/opt/hero-angkor-wat-960.avif   960w,
+                images/opt/hero-angkor-wat-1200.avif 1200w
+              "
+              sizes="(max-width: 56rem) 100vw, 50vw" />
+            <source
+              type="image/webp"
+              srcset="
+                images/opt/hero-angkor-wat-480.webp   480w,
+                images/opt/hero-angkor-wat-960.webp   960w,
+                images/opt/hero-angkor-wat-1200.webp 1200w
+              "
+              sizes="(max-width: 56rem) 100vw, 50vw" />
+            <img
+              src="images/hero-angkor-wat.jpg"
+              alt="Angkor Wat&#39;s five towers reflected in the still water of a pond at dawn"
+              width="1200"
+              height="605"
+              fetchpriority="high"
+              decoding="async"
+          /></picture>
+          <figcaption class="photo-credit">
+            Angkor Wat, Cambodia. Photo:
+            <a
+              href="https://commons.wikimedia.org/wiki/File:Angkor_Wat_with_its_reflection_(cropped).jpg"
+              target="_blank"
+              rel="noopener"
+              >Satdeep Gill</a
+            >,
+            <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener"
+              >CC BY-SA 4.0</a
+            >
+          </figcaption>
+        </figure>
+      </section>
+      <section id="result" class="results" aria-live="polite" aria-label="Search results"></section>
+      <section id="destinations" class="home-section" aria-labelledby="destinations-title">
+        <h2 id="destinations-title">Destinations</h2>
+        <p class="section-lede">
+          Each destination has a planning guide with a route, ticket prices and how to get there,
+          and a guide to every site.
+        </p>
+        <ul class="destination-list">
+          <li class="destination">
+            <a href="destinations/siem-reap/">
+              <picture
+                ><source
+                  type="image/avif"
+                  srcset="
+                    images/opt/angkor-thom-south-gate-480.avif   480w,
+                    images/opt/angkor-thom-south-gate-960.avif   960w,
+                    images/opt/angkor-thom-south-gate-1280.avif 1280w
+                  "
+                  sizes="(max-width: 30rem) 100vw, 20rem" />
+                <source
+                  type="image/webp"
+                  srcset="
+                    images/opt/angkor-thom-south-gate-480.webp   480w,
+                    images/opt/angkor-thom-south-gate-960.webp   960w,
+                    images/opt/angkor-thom-south-gate-1280.webp 1280w
+                  "
+                  sizes="(max-width: 30rem) 100vw, 20rem" />
+                <img
+                  src="images/angkor-thom-south-gate.jpg"
+                  alt="Weathered carved deities on the South Gate tower of Angkor Thom"
+                  width="1280"
+                  height="960"
+                  loading="lazy"
+                  decoding="async"
+              /></picture>
+              <h3>Siem Reap</h3>
+            </a>
+            <p class="fact-meta">Cambodia. 9 site guides.</p>
+          </li>
+          <li class="destination">
+            <a href="destinations/kyoto/">
+              <picture
+                ><source
+                  type="image/avif"
+                  srcset="images/opt/kyoto-480.avif 480w, images/opt/kyoto-960.avif 960w"
+                  sizes="(max-width: 30rem) 100vw, 20rem" />
+                <source
+                  type="image/webp"
+                  srcset="images/opt/kyoto-480.webp 480w, images/opt/kyoto-960.webp 960w"
+                  sizes="(max-width: 30rem) 100vw, 20rem" />
+                <img
+                  src="images/kyoto.jpg"
+                  alt="The great wooden gate of Higashi-Honganji in Kyoto, reflected in a pool of water"
+                  width="1000"
+                  height="666"
+                  loading="lazy"
+                  decoding="async"
+              /></picture>
+              <h3>Kyoto</h3>
+            </a>
+            <p class="fact-meta">Japan. 7 site guides.</p>
+          </li>
+          <li class="destination">
+            <a href="destinations/nara/">
+              <picture
+                ><source
+                  type="image/avif"
+                  srcset="
+                    images/opt/nara-480.avif   480w,
+                    images/opt/nara-960.avif   960w,
+                    images/opt/nara-1280.avif 1280w
+                  "
+                  sizes="(max-width: 30rem) 100vw, 20rem" />
+                <source
+                  type="image/webp"
+                  srcset="
+                    images/opt/nara-480.webp   480w,
+                    images/opt/nara-960.webp   960w,
+                    images/opt/nara-1280.webp 1280w
+                  "
+                  sizes="(max-width: 30rem) 100vw, 20rem" />
+                <img
+                  src="images/nara.jpg"
+                  alt="A sika deer grazing on a grassy slope beside a small vermilion shrine and a white temple hall below Nigatsu-dō at Tōdai-ji, with cherry blossom behind"
+                  width="1280"
+                  height="851"
+                  loading="lazy"
+                  decoding="async"
+              /></picture>
+              <h3>Nara</h3>
+            </a>
+            <p class="fact-meta">Japan. 3 site guides.</p>
+          </li>
+          <li class="destination">
+            <a href="destinations/ayutthaya/">
+              <picture
+                ><source
+                  type="image/avif"
+                  srcset="
+                    images/opt/wat-phra-si-sanphet-480.avif   480w,
+                    images/opt/wat-phra-si-sanphet-960.avif   960w,
+                    images/opt/wat-phra-si-sanphet-1280.avif 1280w
+                  "
+                  sizes="(max-width: 30rem) 100vw, 20rem" />
+                <source
+                  type="image/webp"
+                  srcset="
+                    images/opt/wat-phra-si-sanphet-480.webp   480w,
+                    images/opt/wat-phra-si-sanphet-960.webp   960w,
+                    images/opt/wat-phra-si-sanphet-1280.webp 1280w
+                  "
+                  sizes="(max-width: 30rem) 100vw, 20rem" />
+                <img
+                  src="images/wat-phra-si-sanphet.jpg"
+                  alt="The three great chedis of Wat Phra Si Sanphet in Ayutthaya, standing in a row"
+                  width="1280"
+                  height="853"
+                  loading="lazy"
+                  decoding="async"
+              /></picture>
+              <h3>Ayutthaya</h3>
+            </a>
+            <p class="fact-meta">Thailand. 3 site guides.</p>
+          </li>
+          <li class="destination">
+            <a href="destinations/bangkok/">
+              <picture
+                ><source
+                  type="image/avif"
+                  srcset="
+                    images/opt/bangkok-grand-palace-480.avif   480w,
+                    images/opt/bangkok-grand-palace-960.avif   960w,
+                    images/opt/bangkok-grand-palace-1280.avif 1280w
+                  "
+                  sizes="(max-width: 30rem) 100vw, 20rem" />
+                <source
+                  type="image/webp"
+                  srcset="
+                    images/opt/bangkok-grand-palace-480.webp   480w,
+                    images/opt/bangkok-grand-palace-960.webp   960w,
+                    images/opt/bangkok-grand-palace-1280.webp 1280w
+                  "
+                  sizes="(max-width: 30rem) 100vw, 20rem" />
+                <img
+                  src="images/bangkok-grand-palace.jpg"
+                  alt="The white walls of the Grand Palace, with the golden chedi and spires of Wat Phra Kaew rising behind them"
+                  width="1280"
+                  height="704"
+                  loading="lazy"
+                  decoding="async"
+              /></picture>
+              <h3>Bangkok</h3>
+            </a>
+            <p class="fact-meta">Thailand. 5 site guides.</p>
+          </li>
+          <li class="destination">
+            <a href="destinations/chiang-mai/">
+              <picture
+                ><source
+                  type="image/avif"
+                  srcset="
+                    images/opt/wat-phra-that-doi-suthep-480.avif   480w,
+                    images/opt/wat-phra-that-doi-suthep-960.avif   960w,
+                    images/opt/wat-phra-that-doi-suthep-1280.avif 1280w
+                  "
+                  sizes="(max-width: 30rem) 100vw, 20rem" />
+                <source
+                  type="image/webp"
+                  srcset="
+                    images/opt/wat-phra-that-doi-suthep-480.webp   480w,
+                    images/opt/wat-phra-that-doi-suthep-960.webp   960w,
+                    images/opt/wat-phra-that-doi-suthep-1280.webp 1280w
+                  "
+                  sizes="(max-width: 30rem) 100vw, 20rem" />
+                <img
+                  src="images/wat-phra-that-doi-suthep.jpg"
+                  alt="The golden chedi of Wat Phra That Doi Suthep, with a golden ceremonial umbrella and Lanna-style halls around the terrace"
+                  width="1280"
+                  height="914"
+                  loading="lazy"
+                  decoding="async"
+              /></picture>
+              <h3>Chiang Mai</h3>
+            </a>
+            <p class="fact-meta">Thailand. 2 site guides.</p>
+          </li>
+        </ul>
+      </section>
+      <section id="etiquette" class="home-section home-etiquette" aria-labelledby="etiquette-title">
+        <h2 id="etiquette-title">Before you visit</h2>
+        <p class="section-lede">
+          Short, printable checklists on how to dress, where to walk and how to pray.
+        </p>
+        <ul class="checklist-list">
+          <li>
+            <h3>
+              <a href="checklists/buddhist-etiquette/">Buddhist temple etiquette checklist</a>
+            </h3>
+            <p>
+              Twelve things to know before you visit a Buddhist temple in Southeast Asia, on one
+              printable page.
+            </p>
+          </li>
+          <li>
+            <h3>
+              <a href="checklists/japan-shrine-temple-etiquette/"
+                >Shinto shrine and Japanese temple etiquette checklist</a
+              >
+            </h3>
+            <p>
+              Twelve things to know before you visit a Shinto shrine or a Buddhist temple in Japan,
+              from the torii gate to the goshuin stamp, on one printable page.
+            </p>
+          </li>
+        </ul>
+      </section>
+      <section class="home-section home-method" aria-labelledby="method-title">
+        <h2 id="method-title">How we check our facts</h2>
+        <div class="method">
+          <p>
+            <strong>Every fact has a source.</strong> Hours, prices and rules link to the temple's
+            own website or the official tourism office.
+          </p>
+          <p>
+            <strong>Every fact has a date.</strong> Each one shows when we last checked it, and we
+            recheck them on a schedule.
+          </p>
+          <p>
+            <strong>Drafts say so.</strong> Until a guide has been checked, a banner at the top
+            tells you to confirm details locally.
+          </p>
+        </div>
+      </section>
     </main>
-
     <footer class="site-footer">
-      <a href="./privacy.html">Privacy</a>
-      <a href="./terms.html">Terms</a>
-      <a href="./disclosure.html">Affiliate disclosure</a>
+      <p class="footer-brand">
+        <svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <path
+            d="M2 6.5h28M6 12.5h20M9.5 8v21M22.5 8v21"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3"
+          /></svg
+        ><span>Threshold: practical, respectful guides to sacred sites.</span>
+      </p>
+      <ul class="footer-links">
+        <li><a href="about_us.html">About</a></li>
+        <li><a href="contact_us.html">Contact</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="terms.html">Terms</a></li>
+        <li><a href="disclosure.html">Affiliate disclosure</a></li>
+      </ul>
     </footer>
-
-    <p class="bg-credit">
-      Background photo:
-      <a
-        href="https://commons.wikimedia.org/wiki/File:Angkor_Wat_with_its_reflection_(cropped).jpg"
-        target="_blank"
-        rel="noopener"
-        >Satdeep Gill</a
-      >,
-      <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener"
-        >CC BY-SA 4.0</a
-      >
-    </p>
-
     <script type="module" src="travel_recommendation.js"></script>
   </body>
 </html>

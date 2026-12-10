@@ -13,6 +13,20 @@
       rel="canonical"
       href="https://techearthshaker.github.io/Travel-Recommendation/sites/preah-khan/"
     />
+    <link
+      rel="preload"
+      href="../../fonts/alegreya-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="../../fonts/alegreya-sans-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <link rel="stylesheet" href="../../travel_recommendation.css" />
 
     <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
@@ -86,17 +100,26 @@
     </script>
   </head>
   <body class="guide-page">
-    <nav class="navbar" aria-label="Main">
-      <div class="logo">
-        <img src="../../logo.png" alt="" />
-        <span>Threshold</span>
-      </div>
-      <ul class="nav-links">
-        <li><a href="../../index.html">Home</a></li>
-        <li><a href="../../about_us.html">About Us</a></li>
-        <li><a href="../../contact_us.html">Contact Us</a></li>
-      </ul>
-    </nav>
+    <header class="site-header">
+      <nav class="navbar" aria-label="Main">
+        <a class="brand" href="../../index.html"
+          ><svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+            <path
+              d="M2 6.5h28M6 12.5h20M9.5 8v21M22.5 8v21"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="3"
+            /></svg
+          ><span>Threshold</span></a
+        >
+        <ul class="nav-links">
+          <li><a href="../../index.html#destinations">Destinations</a></li>
+          <li><a href="../../index.html#etiquette">Etiquette</a></li>
+          <li><a href="../../about_us.html">About</a></li>
+          <li><a href="../../contact_us.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
     <p class="draft-banner" role="note">
       <strong>Draft.</strong> This page has not been fact-checked yet. Confirm hours, prices and
       rules with the official sources before you travel.
@@ -110,7 +133,10 @@
         </ol>
       </nav>
       <header class="guide-header">
-        <p class="guide-kicker">Buddhist · Temple monastery · UNESCO World Heritage</p>
+        <p class="guide-kicker">
+          Buddhist temple monastery in Siem Reap, Cambodia
+          <span class="unesco">UNESCO World Heritage Site</span>
+        </p>
         <h1>Preah Khan</h1>
         <p class="guide-summary">
           A vast, half-ruined Buddhist monastery-temple of long vaulted corridors, carved doorways
@@ -156,224 +182,243 @@
           >
         </figcaption>
       </figure>
-      <nav class="toc" aria-label="On this page">
-        <ul>
-          <li><a href="#overview">Overview</a></li>
-          <li><a href="#hours">Opening hours</a></li>
-          <li><a href="#ticket-price">Tickets</a></li>
-          <li><a href="#dress-code">Dress code</a></li>
-          <li><a href="#best-time">Best time to visit</a></li>
-          <li><a href="#time-needed">How long to spend</a></li>
-          <li><a href="#getting-there">Getting there</a></li>
-          <li><a href="#accessibility">Accessibility</a></li>
-          <li><a href="#etiquette">Etiquette</a></li>
-          <li><a href="#what-to-see">What to see</a></li>
-          <li><a href="#nearby">Nearby</a></li>
-          <li><a href="#tours">Tours</a></li>
-          <li><a href="#faq">FAQ</a></li>
-        </ul>
-      </nav>
-      <section id="overview">
-        <h2>Overview</h2>
-        <p>
-          Preah Khan was built in the late 12th century by King Jayavarman VII, on the site of a
-          victory over the Cham, and dedicated to his father. Its name means &quot;sacred
-          sword&quot;. Like Ta Prohm, it was a Buddhist monastery and a centre of learning, with a
-          large community living and working within its walls.
-        </p>
-        <p>
-          The temple is a maze of corridors on one long east–west axis, with Buddhist, Shiva and
-          Vishnu shrines off to the sides. Parts are collapsed and overgrown, which gives it much of
-          the atmosphere of Ta Prohm with far fewer people.
-        </p>
-        <p>
-          A conservation project has stabilised the main buildings while leaving many trees in
-          place, so some areas are roped off.
-        </p>
-      </section>
+      <div class="guide-body">
+        <nav class="toc" aria-labelledby="toc-title">
+          <h2 id="toc-title">On this page</h2>
+          <ul>
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#plan">Plan your visit</a></li>
+            <li><a href="#etiquette">Etiquette</a></li>
+            <li><a href="#what-to-see">What to see</a></li>
+            <li><a href="#nearby">Nearby</a></li>
+            <li><a href="#tours">Tours</a></li>
+            <li><a href="#faq">Questions</a></li>
+          </ul>
+        </nav>
+        <div class="guide-main">
+          <section id="overview">
+            <h2>Overview</h2>
+            <p>
+              Preah Khan was built in the late 12th century by King Jayavarman VII, on the site of a
+              victory over the Cham, and dedicated to his father. Its name means &quot;sacred
+              sword&quot;. Like Ta Prohm, it was a Buddhist monastery and a centre of learning, with
+              a large community living and working within its walls.
+            </p>
+            <p>
+              The temple is a maze of corridors on one long east–west axis, with Buddhist, Shiva and
+              Vishnu shrines off to the sides. Parts are collapsed and overgrown, which gives it
+              much of the atmosphere of Ta Prohm with far fewer people.
+            </p>
+            <p>
+              A conservation project has stabilised the main buildings while leaving many trees in
+              place, so some areas are roped off.
+            </p>
+          </section>
 
-      <div class="fact-grid">
-        <section class="fact" id="hours">
-          <h2>Opening hours</h2>
-          <p>About 7:30 to 17:30.</p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.angkorenterprise.gov.kh" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
+          <section id="plan" class="essentials" aria-labelledby="plan-title">
+            <h2 id="plan-title">Plan your visit</h2>
+            <div class="fact-grid">
+              <section class="fact" id="hours">
+                <h3>Opening hours</h3>
+                <div class="fact-body">
+                  <p>About 7:30 to 17:30.</p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.angkorenterprise.gov.kh" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
 
-        <section class="fact" id="ticket-price">
-          <h2>Tickets</h2>
-          <p>
-            Entry is included in the Angkor Pass.
-            <a href="../../destinations/siem-reap/#ticket-price">See pass prices</a>.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.angkorenterprise.gov.kh" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="dress-code">
-          <h2>Dress code</h2>
-          <p>Cover shoulders and knees, as at all Angkor temples.</p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://apsara.gov.kh" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
+              <section class="fact" id="ticket-price">
+                <h3>Tickets</h3>
+                <div class="fact-body">
+                  <p>
+                    Entry is included in the Angkor Pass.
+                    <a href="../../destinations/siem-reap/#ticket-price">See pass prices</a>.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.angkorenterprise.gov.kh" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="dress-code">
+                <h3>Dress code</h3>
+                <div class="fact-body">
+                  <p>Cover shoulders and knees, as at all Angkor temples.</p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://apsara.gov.kh" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
 
-        <section class="fact" id="best-time">
-          <h2>Best time to visit</h2>
-          <p>
-            Early morning or late afternoon, when the light comes low through the corridors. It is
-            rarely crowded at any time.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.tourismcambodia.org" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="time-needed">
-          <h2>How long to spend</h2>
-          <p>One to one and a half hours to walk the main axis and some side corridors.</p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.tourismcambodia.org" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="getting-there">
-          <h2>Getting there</h2>
-          <p>
-            About 2 km north of Angkor Thom, on the Grand Circuit. Many drivers drop visitors at the
-            west entrance and wait at the east, so you walk straight through.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.tourismcambodia.org" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="accessibility">
-          <h2>Accessibility</h2>
-          <p>
-            Uneven stone floors, high thresholds in every doorway and fallen blocks. Not suitable
-            for wheelchairs.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://apsara.gov.kh" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
+              <section class="fact" id="best-time">
+                <h3>Best time to visit</h3>
+                <div class="fact-body">
+                  <p>
+                    Early morning or late afternoon, when the light comes low through the corridors.
+                    It is rarely crowded at any time.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.tourismcambodia.org" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="time-needed">
+                <h3>How long to spend</h3>
+                <div class="fact-body">
+                  <p>One to one and a half hours to walk the main axis and some side corridors.</p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.tourismcambodia.org" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="getting-there">
+                <h3>Getting there</h3>
+                <div class="fact-body">
+                  <p>
+                    About 2 km north of Angkor Thom, on the Grand Circuit. Many drivers drop
+                    visitors at the west entrance and wait at the east, so you walk straight
+                    through.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.tourismcambodia.org" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="accessibility">
+                <h3>Accessibility</h3>
+                <div class="fact-body">
+                  <p>
+                    Uneven stone floors, high thresholds in every doorway and fallen blocks. Not
+                    suitable for wheelchairs.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://apsara.gov.kh" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+            </div>
+          </section>
+
+          <section id="etiquette">
+            <h2>Etiquette</h2>
+            <ul>
+              <li>Cover shoulders and knees.</li>
+              <li>Don&#39;t climb on fallen stones or tree roots.</li>
+              <li>Stay behind ropes around unstable areas.</li>
+              <li>There may be small active shrines: leave offerings undisturbed.</li>
+            </ul>
+            <p class="checklist-link">
+              <a href="../../checklists/buddhist-etiquette/"
+                >Print our Buddhist temple etiquette checklist</a
+              >
+            </p>
+          </section>
+          <section id="what-to-see">
+            <h2>What to see</h2>
+            <h3>The central axis</h3>
+            <p>
+              Walk from the west gate to the east, through doorway after doorway that shrinks toward
+              the central stupa. The light at each end is beautiful in the early morning.
+            </p>
+            <h3>The two-storey building</h3>
+            <p>
+              North-east of the centre stands a building with round columns on two levels, unique at
+              Angkor. Its purpose is unknown; one idea is that it held a sacred relic.
+            </p>
+            <h3>The Hall of Dancers</h3>
+            <p>
+              A hall near the east entrance is carved with rows of dancing apsaras above its
+              doorways.
+            </p>
+            <h3>Garudas on the outer wall</h3>
+            <p>
+              The outer wall is decorated with huge carved garudas, the bird-mount of Vishnu,
+              holding nagas.
+            </p>
+          </section>
+          <section id="nearby">
+            <h2>Nearby sites</h2>
+            <ul>
+              <li>
+                <a href="../neak-pean/">Neak Pean</a>: A small 12th-century Buddhist shrine on an
+                island in a square pool, built as a place of healing. Reached by a long walkway
+                across a lake.
+              </li>
+              <li>
+                <a href="../ta-prohm/">Ta Prohm</a>: A great Buddhist monastery-temple left partly
+                as the forest found it, with giant trees growing out of its galleries and towers.
+              </li>
+              <li>
+                <a href="../bayon/">Bayon</a>: The state temple at the heart of Angkor Thom, crowded
+                with towers carved with huge, calm stone faces. Its bas-reliefs show daily life and
+                battles in the Khmer Empire.
+              </li>
+              <li><a href="../../destinations/siem-reap/">All sites around Siem Reap</a></li>
+            </ul>
+          </section>
+          <section id="tours">
+            <h2>Tours and guides</h2>
+            <p>
+              We're still choosing which tours and guides to recommend here. Until then, you can
+              hire a licensed local guide: ask to see their guide licence before you agree a price.
+            </p>
+          </section>
+          <section id="faq">
+            <h2>Frequently asked questions</h2>
+            <h3>Is Preah Khan worth visiting if I&#39;ve seen Ta Prohm?</h3>
+            <p>
+              Yes. It has a similar mix of ruins and trees, but it&#39;s larger and much quieter,
+              and its long corridors give it a different feel.
+            </p>
+            <h3>How long does Preah Khan take?</h3>
+            <p>
+              About an hour to an hour and a half to walk the main axis and look into the side
+              corridors.
+            </p>
+          </section>
+          <section id="sources" class="sources">
+            <h2>Sources</h2>
+            <ul>
+              <li>
+                <a href="https://www.angkorenterprise.gov.kh" target="_blank" rel="noopener"
+                  >Angkor Enterprise (official ticket office)</a
+                >
+              </li>
+              <li>
+                <a href="https://apsara.gov.kh" target="_blank" rel="noopener"
+                  >APSARA National Authority</a
+                >
+              </li>
+              <li>
+                <a href="https://whc.unesco.org/en/list/668" target="_blank" rel="noopener"
+                  >UNESCO World Heritage: Angkor</a
+                >
+              </li>
+            </ul>
+          </section>
+        </div>
       </div>
-
-      <section id="etiquette">
-        <h2>Etiquette</h2>
-        <ul>
-          <li>Cover shoulders and knees.</li>
-          <li>Don&#39;t climb on fallen stones or tree roots.</li>
-          <li>Stay behind ropes around unstable areas.</li>
-          <li>There may be small active shrines: leave offerings undisturbed.</li>
-        </ul>
-        <p class="checklist-link">
-          <a href="../../checklists/buddhist-etiquette/"
-            >Print our Buddhist temple etiquette checklist</a
-          >
-        </p>
-      </section>
-      <section id="what-to-see">
-        <h2>What to see</h2>
-        <h3>The central axis</h3>
-        <p>
-          Walk from the west gate to the east, through doorway after doorway that shrinks toward the
-          central stupa. The light at each end is beautiful in the early morning.
-        </p>
-        <h3>The two-storey building</h3>
-        <p>
-          North-east of the centre stands a building with round columns on two levels, unique at
-          Angkor. Its purpose is unknown; one idea is that it held a sacred relic.
-        </p>
-        <h3>The Hall of Dancers</h3>
-        <p>
-          A hall near the east entrance is carved with rows of dancing apsaras above its doorways.
-        </p>
-        <h3>Garudas on the outer wall</h3>
-        <p>
-          The outer wall is decorated with huge carved garudas, the bird-mount of Vishnu, holding
-          nagas.
-        </p>
-      </section>
-      <section id="nearby">
-        <h2>Nearby sites</h2>
-        <ul>
-          <li>
-            <a href="../neak-pean/">Neak Pean</a>: A small 12th-century Buddhist shrine on an island
-            in a square pool, built as a place of healing. Reached by a long walkway across a lake.
-          </li>
-          <li>
-            <a href="../ta-prohm/">Ta Prohm</a>: A great Buddhist monastery-temple left partly as
-            the forest found it, with giant trees growing out of its galleries and towers.
-          </li>
-          <li>
-            <a href="../bayon/">Bayon</a>: The state temple at the heart of Angkor Thom, crowded
-            with towers carved with huge, calm stone faces. Its bas-reliefs show daily life and
-            battles in the Khmer Empire.
-          </li>
-          <li><a href="../../destinations/siem-reap/">All sites around Siem Reap</a></li>
-        </ul>
-      </section>
-      <section id="tours">
-        <h2>Tours and guides</h2>
-        <p>
-          We're still choosing which tours and guides to recommend here. Until then, you can hire a
-          licensed local guide: ask to see their guide licence before you agree a price.
-        </p>
-      </section>
-      <section id="faq">
-        <h2>Frequently asked questions</h2>
-        <h3>Is Preah Khan worth visiting if I&#39;ve seen Ta Prohm?</h3>
-        <p>
-          Yes. It has a similar mix of ruins and trees, but it&#39;s larger and much quieter, and
-          its long corridors give it a different feel.
-        </p>
-        <h3>How long does Preah Khan take?</h3>
-        <p>
-          About an hour to an hour and a half to walk the main axis and look into the side
-          corridors.
-        </p>
-      </section>
-      <section id="sources" class="sources">
-        <h2>Sources</h2>
-        <ul>
-          <li>
-            <a href="https://www.angkorenterprise.gov.kh" target="_blank" rel="noopener"
-              >Angkor Enterprise (official ticket office)</a
-            >
-          </li>
-          <li>
-            <a href="https://apsara.gov.kh" target="_blank" rel="noopener"
-              >APSARA National Authority</a
-            >
-          </li>
-          <li>
-            <a href="https://whc.unesco.org/en/list/668" target="_blank" rel="noopener"
-              >UNESCO World Heritage: Angkor</a
-            >
-          </li>
-        </ul>
-      </section>
     </main>
     <aside class="signup" aria-labelledby="signup-title" hidden>
       <h2 id="signup-title">Get the temple etiquette checklist and new guides</h2>
@@ -406,9 +451,23 @@
     <script src="../../signup.js"></script>
 
     <footer class="site-footer">
-      <a href="../../privacy.html">Privacy</a>
-      <a href="../../terms.html">Terms</a>
-      <a href="../../disclosure.html">Affiliate disclosure</a>
+      <p class="footer-brand">
+        <svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <path
+            d="M2 6.5h28M6 12.5h20M9.5 8v21M22.5 8v21"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3"
+          /></svg
+        ><span>Threshold: practical, respectful guides to sacred sites.</span>
+      </p>
+      <ul class="footer-links">
+        <li><a href="../../about_us.html">About</a></li>
+        <li><a href="../../contact_us.html">Contact</a></li>
+        <li><a href="../../privacy.html">Privacy</a></li>
+        <li><a href="../../terms.html">Terms</a></li>
+        <li><a href="../../disclosure.html">Affiliate disclosure</a></li>
+      </ul>
     </footer>
   </body>
 </html>

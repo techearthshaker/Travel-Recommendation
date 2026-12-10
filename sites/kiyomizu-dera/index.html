@@ -13,6 +13,20 @@
       rel="canonical"
       href="https://techearthshaker.github.io/Travel-Recommendation/sites/kiyomizu-dera/"
     />
+    <link
+      rel="preload"
+      href="../../fonts/alegreya-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="../../fonts/alegreya-sans-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <link rel="stylesheet" href="../../travel_recommendation.css" />
 
     <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
@@ -90,17 +104,26 @@
     </script>
   </head>
   <body class="guide-page">
-    <nav class="navbar" aria-label="Main">
-      <div class="logo">
-        <img src="../../logo.png" alt="" />
-        <span>Threshold</span>
-      </div>
-      <ul class="nav-links">
-        <li><a href="../../index.html">Home</a></li>
-        <li><a href="../../about_us.html">About Us</a></li>
-        <li><a href="../../contact_us.html">Contact Us</a></li>
-      </ul>
-    </nav>
+    <header class="site-header">
+      <nav class="navbar" aria-label="Main">
+        <a class="brand" href="../../index.html"
+          ><svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+            <path
+              d="M2 6.5h28M6 12.5h20M9.5 8v21M22.5 8v21"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="3"
+            /></svg
+          ><span>Threshold</span></a
+        >
+        <ul class="nav-links">
+          <li><a href="../../index.html#destinations">Destinations</a></li>
+          <li><a href="../../index.html#etiquette">Etiquette</a></li>
+          <li><a href="../../about_us.html">About</a></li>
+          <li><a href="../../contact_us.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
     <p class="draft-banner" role="note">
       <strong>Draft.</strong> This page has not been fact-checked yet. Confirm hours, prices and
       rules with the official sources before you travel.
@@ -114,7 +137,9 @@
         </ol>
       </nav>
       <header class="guide-header">
-        <p class="guide-kicker">Buddhist · Temple · UNESCO World Heritage</p>
+        <p class="guide-kicker">
+          Buddhist temple in Kyoto, Japan <span class="unesco">UNESCO World Heritage Site</span>
+        </p>
         <h1>Kiyomizu-dera</h1>
         <p class="guide-summary">
           A hillside temple to Kannon, the bodhisattva of compassion, with a great wooden stage
@@ -160,242 +185,261 @@
           >
         </figcaption>
       </figure>
-      <nav class="toc" aria-label="On this page">
-        <ul>
-          <li><a href="#overview">Overview</a></li>
-          <li><a href="#hours">Opening hours</a></li>
-          <li><a href="#ticket-price">Tickets</a></li>
-          <li><a href="#dress-code">Dress code</a></li>
-          <li><a href="#best-time">Best time to visit</a></li>
-          <li><a href="#time-needed">How long to spend</a></li>
-          <li><a href="#getting-there">Getting there</a></li>
-          <li><a href="#accessibility">Accessibility</a></li>
-          <li><a href="#etiquette">Etiquette</a></li>
-          <li><a href="#what-to-see">What to see</a></li>
-          <li><a href="#nearby">Nearby</a></li>
-          <li><a href="#tours">Tours</a></li>
-          <li><a href="#faq">FAQ</a></li>
-        </ul>
-      </nav>
-      <section id="overview">
-        <h2>Overview</h2>
-        <p>
-          Kiyomizu-dera was founded in 778, before Kyoto became the capital, on the site of a spring
-          on the slopes of Mount Otowa. Its name means &#39;pure water&#39;. The temple is dedicated
-          to an eleven-headed, thousand-armed Kannon, the bodhisattva of compassion.
-        </p>
-        <p>
-          The present buildings date mostly from 1633. The main hall stands on a wooden stage held
-          up by tall pillars, built without nails, about 13 metres above the slope. The Japanese
-          saying &#39;to jump off the stage at Kiyomizu&#39; means to take a bold decision.
-        </p>
-        <p>
-          Kiyomizu-dera is part of the Historic Monuments of Ancient Kyoto, a UNESCO World Heritage
-          Site. It is a place of pilgrimage as well as sightseeing, and many visitors come to pray
-          to Kannon or for luck in love at the Jishu Shrine in its grounds.
-        </p>
-      </section>
+      <div class="guide-body">
+        <nav class="toc" aria-labelledby="toc-title">
+          <h2 id="toc-title">On this page</h2>
+          <ul>
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#plan">Plan your visit</a></li>
+            <li><a href="#etiquette">Etiquette</a></li>
+            <li><a href="#what-to-see">What to see</a></li>
+            <li><a href="#nearby">Nearby</a></li>
+            <li><a href="#tours">Tours</a></li>
+            <li><a href="#faq">Questions</a></li>
+          </ul>
+        </nav>
+        <div class="guide-main">
+          <section id="overview">
+            <h2>Overview</h2>
+            <p>
+              Kiyomizu-dera was founded in 778, before Kyoto became the capital, on the site of a
+              spring on the slopes of Mount Otowa. Its name means &#39;pure water&#39;. The temple
+              is dedicated to an eleven-headed, thousand-armed Kannon, the bodhisattva of
+              compassion.
+            </p>
+            <p>
+              The present buildings date mostly from 1633. The main hall stands on a wooden stage
+              held up by tall pillars, built without nails, about 13 metres above the slope. The
+              Japanese saying &#39;to jump off the stage at Kiyomizu&#39; means to take a bold
+              decision.
+            </p>
+            <p>
+              Kiyomizu-dera is part of the Historic Monuments of Ancient Kyoto, a UNESCO World
+              Heritage Site. It is a place of pilgrimage as well as sightseeing, and many visitors
+              come to pray to Kannon or for luck in love at the Jishu Shrine in its grounds.
+            </p>
+          </section>
 
-      <div class="fact-grid">
-        <section class="fact" id="hours">
-          <h2>Opening hours</h2>
-          <p>
-            Opens at 6:00. Closing time changes with the season, from about 18:00 to 18:30; check
-            the temple&#39;s timetable. Special night openings are held in spring, summer and
-            autumn.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.kiyomizudera.or.jp/en/" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
+          <section id="plan" class="essentials" aria-labelledby="plan-title">
+            <h2 id="plan-title">Plan your visit</h2>
+            <div class="fact-grid">
+              <section class="fact" id="hours">
+                <h3>Opening hours</h3>
+                <div class="fact-body">
+                  <p>
+                    Opens at 6:00. Closing time changes with the season, from about 18:00 to 18:30;
+                    check the temple&#39;s timetable. Special night openings are held in spring,
+                    summer and autumn.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.kiyomizudera.or.jp/en/" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
 
-        <section class="fact" id="ticket-price">
-          <h2>Tickets</h2>
-          <p>
-            <strong>500 yen</strong> for adults, according to most sources; some recent listings
-            give 600 yen. Children pay less.
-            <a href="../../destinations/kyoto/#ticket-price">Compare Kyoto tickets</a>.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.kiyomizudera.or.jp/en/" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="dress-code">
-          <h2>Dress code</h2>
-          <p>
-            No dress code. Wear comfortable shoes: the approach is steep and the grounds have many
-            steps.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.kiyomizudera.or.jp/en/" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
+              <section class="fact" id="ticket-price">
+                <h3>Tickets</h3>
+                <div class="fact-body">
+                  <p>
+                    <strong>500 yen</strong> for adults, according to most sources; some recent
+                    listings give 600 yen. Children pay less.
+                    <a href="../../destinations/kyoto/#ticket-price">Compare Kyoto tickets</a>.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.kiyomizudera.or.jp/en/" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="dress-code">
+                <h3>Dress code</h3>
+                <div class="fact-body">
+                  <p>
+                    No dress code. Wear comfortable shoes: the approach is steep and the grounds
+                    have many steps.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.kiyomizudera.or.jp/en/" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
 
-        <section class="fact" id="best-time">
-          <h2>Best time to visit</h2>
-          <p>
-            At 6:00, before the school groups and tour buses arrive at about 9:00. Cherry blossom
-            (early April) and autumn leaves (late November) are the most beautiful and the busiest
-            times.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://kyoto.travel/en/" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="time-needed">
-          <h2>How long to spend</h2>
-          <p>
-            About an hour for the temple, plus time for the old streets of Sannenzaka and Ninenzaka
-            below it.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://kyoto.travel/en/" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="getting-there">
-          <h2>Getting there</h2>
-          <p>
-            From Kyoto Station, take city bus 206 or 100 to Gojo-zaka or Kiyomizu-michi, then walk
-            uphill for 10 to 15 minutes. Kiyomizu-Gojo Station on the Keihan Line is about 25
-            minutes&#39; walk.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.kiyomizudera.or.jp/en/" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="accessibility">
-          <h2>Accessibility</h2>
-          <p>
-            The approach roads are steep. There is a sloped route to the main hall, but much of the
-            rest of the temple involves steps.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.kiyomizudera.or.jp/en/" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
+              <section class="fact" id="best-time">
+                <h3>Best time to visit</h3>
+                <div class="fact-body">
+                  <p>
+                    At 6:00, before the school groups and tour buses arrive at about 9:00. Cherry
+                    blossom (early April) and autumn leaves (late November) are the most beautiful
+                    and the busiest times.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://kyoto.travel/en/" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="time-needed">
+                <h3>How long to spend</h3>
+                <div class="fact-body">
+                  <p>
+                    About an hour for the temple, plus time for the old streets of Sannenzaka and
+                    Ninenzaka below it.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://kyoto.travel/en/" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="getting-there">
+                <h3>Getting there</h3>
+                <div class="fact-body">
+                  <p>
+                    From Kyoto Station, take city bus 206 or 100 to Gojo-zaka or Kiyomizu-michi,
+                    then walk uphill for 10 to 15 minutes. Kiyomizu-Gojo Station on the Keihan Line
+                    is about 25 minutes&#39; walk.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.kiyomizudera.or.jp/en/" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="accessibility">
+                <h3>Accessibility</h3>
+                <div class="fact-body">
+                  <p>
+                    The approach roads are steep. There is a sloped route to the main hall, but much
+                    of the rest of the temple involves steps.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.kiyomizudera.or.jp/en/" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+            </div>
+          </section>
+
+          <section id="etiquette">
+            <h2>Etiquette</h2>
+            <ul>
+              <li>
+                At the main hall, offer a coin and pray quietly with palms together: no clapping at
+                a Buddhist temple.
+              </li>
+              <li>
+                At the Otowa waterfall, drink from one stream only, using the cups provided, then
+                put the cup in the steriliser.
+              </li>
+              <li>Keep moving on the stage: it is narrow and very busy.</li>
+              <li>
+                The Jishu Shrine is a Shinto shrine inside the temple, so pray there with bows and
+                claps.
+              </li>
+            </ul>
+            <p class="checklist-link">
+              <a href="../../checklists/japan-shrine-temple-etiquette/"
+                >Print our Japanese shrine and temple etiquette checklist</a
+              >
+            </p>
+          </section>
+          <section id="what-to-see">
+            <h2>What to see</h2>
+            <h3>The stage</h3>
+            <p>
+              Walk out onto the wooden stage of the main hall for the view over the trees and the
+              city. The best view of the stage itself is from the path to the Okunoin hall, across
+              the valley.
+            </p>
+            <h3>The Otowa waterfall</h3>
+            <p>
+              Below the main hall, three streams fall into a pool. Each is said to bring a different
+              blessing. Queue, then drink from one: taking from all three is considered greedy.
+            </p>
+            <h3>Tainai-meguri</h3>
+            <p>
+              In the Zuigu-do hall, walk down into a pitch-dark passage representing the womb of a
+              bodhisattva, guided only by a rope, to a glowing stone where you make a wish. A small
+              extra fee applies.
+            </p>
+          </section>
+          <section id="nearby">
+            <h2>Nearby sites</h2>
+            <ul>
+              <li>
+                <a href="../fushimi-inari-taisha/">Fushimi Inari Taisha</a>: The head shrine of
+                Inari, the kami of rice and prosperity, famous for thousands of vermilion torii
+                gates winding up Mount Inari. Free and open day and night.
+              </li>
+              <li>
+                <a href="../ginkaku-ji/">Ginkaku-ji</a>: The Silver Pavilion: a quiet Zen temple
+                with raked sand gardens and moss, at the foot of the eastern hills. Never covered in
+                silver, and all the better for it.
+              </li>
+              <li><a href="../../destinations/kyoto/">All sites around Kyoto</a></li>
+            </ul>
+          </section>
+          <section id="tours">
+            <h2>Tours and guides</h2>
+            <p>
+              We're still choosing which tours and guides to recommend here. Until then, you can
+              hire a licensed local guide: ask to see their guide licence before you agree a price.
+            </p>
+          </section>
+          <section id="faq">
+            <h2>Frequently asked questions</h2>
+            <h3>Is Kiyomizu-dera worth it with the crowds?</h3>
+            <p>Yes, if you go early. At 6:00 the stage is almost empty; by 10:00 it is packed.</p>
+            <h3>Which stream should I drink from at the Otowa waterfall?</h3>
+            <p>
+              The streams are popularly said to bring long life, success in study and luck in love.
+              Choose one only.
+            </p>
+            <h3>When are Kiyomizu-dera&#39;s night openings?</h3>
+            <p>
+              Usually in spring, in mid-August and in autumn, with the stage and trees lit up. Dates
+              change every year, so check the temple&#39;s website.
+            </p>
+          </section>
+          <section id="sources" class="sources">
+            <h2>Sources</h2>
+            <ul>
+              <li>
+                <a href="https://www.kiyomizudera.or.jp/en/" target="_blank" rel="noopener"
+                  >Kiyomizu-dera (official site)</a
+                >
+              </li>
+              <li>
+                <a href="https://whc.unesco.org/en/list/688" target="_blank" rel="noopener"
+                  >UNESCO World Heritage Centre: Historic Monuments of Ancient Kyoto</a
+                >
+              </li>
+              <li>
+                <a href="https://kyoto.travel/en/" target="_blank" rel="noopener"
+                  >Kyoto City Official Travel Guide</a
+                >
+              </li>
+            </ul>
+          </section>
+        </div>
       </div>
-
-      <section id="etiquette">
-        <h2>Etiquette</h2>
-        <ul>
-          <li>
-            At the main hall, offer a coin and pray quietly with palms together: no clapping at a
-            Buddhist temple.
-          </li>
-          <li>
-            At the Otowa waterfall, drink from one stream only, using the cups provided, then put
-            the cup in the steriliser.
-          </li>
-          <li>Keep moving on the stage: it is narrow and very busy.</li>
-          <li>
-            The Jishu Shrine is a Shinto shrine inside the temple, so pray there with bows and
-            claps.
-          </li>
-        </ul>
-        <p class="checklist-link">
-          <a href="../../checklists/japan-shrine-temple-etiquette/"
-            >Print our Japanese shrine and temple etiquette checklist</a
-          >
-        </p>
-      </section>
-      <section id="what-to-see">
-        <h2>What to see</h2>
-        <h3>The stage</h3>
-        <p>
-          Walk out onto the wooden stage of the main hall for the view over the trees and the city.
-          The best view of the stage itself is from the path to the Okunoin hall, across the valley.
-        </p>
-        <h3>The Otowa waterfall</h3>
-        <p>
-          Below the main hall, three streams fall into a pool. Each is said to bring a different
-          blessing. Queue, then drink from one: taking from all three is considered greedy.
-        </p>
-        <h3>Tainai-meguri</h3>
-        <p>
-          In the Zuigu-do hall, walk down into a pitch-dark passage representing the womb of a
-          bodhisattva, guided only by a rope, to a glowing stone where you make a wish. A small
-          extra fee applies.
-        </p>
-      </section>
-      <section id="nearby">
-        <h2>Nearby sites</h2>
-        <ul>
-          <li>
-            <a href="../fushimi-inari-taisha/">Fushimi Inari Taisha</a>: The head shrine of Inari,
-            the kami of rice and prosperity, famous for thousands of vermilion torii gates winding
-            up Mount Inari. Free and open day and night.
-          </li>
-          <li>
-            <a href="../ginkaku-ji/">Ginkaku-ji</a>: The Silver Pavilion: a quiet Zen temple with
-            raked sand gardens and moss, at the foot of the eastern hills. Never covered in silver,
-            and all the better for it.
-          </li>
-          <li><a href="../../destinations/kyoto/">All sites around Kyoto</a></li>
-        </ul>
-      </section>
-      <section id="tours">
-        <h2>Tours and guides</h2>
-        <p>
-          We're still choosing which tours and guides to recommend here. Until then, you can hire a
-          licensed local guide: ask to see their guide licence before you agree a price.
-        </p>
-      </section>
-      <section id="faq">
-        <h2>Frequently asked questions</h2>
-        <h3>Is Kiyomizu-dera worth it with the crowds?</h3>
-        <p>Yes, if you go early. At 6:00 the stage is almost empty; by 10:00 it is packed.</p>
-        <h3>Which stream should I drink from at the Otowa waterfall?</h3>
-        <p>
-          The streams are popularly said to bring long life, success in study and luck in love.
-          Choose one only.
-        </p>
-        <h3>When are Kiyomizu-dera&#39;s night openings?</h3>
-        <p>
-          Usually in spring, in mid-August and in autumn, with the stage and trees lit up. Dates
-          change every year, so check the temple&#39;s website.
-        </p>
-      </section>
-      <section id="sources" class="sources">
-        <h2>Sources</h2>
-        <ul>
-          <li>
-            <a href="https://www.kiyomizudera.or.jp/en/" target="_blank" rel="noopener"
-              >Kiyomizu-dera (official site)</a
-            >
-          </li>
-          <li>
-            <a href="https://whc.unesco.org/en/list/688" target="_blank" rel="noopener"
-              >UNESCO World Heritage Centre: Historic Monuments of Ancient Kyoto</a
-            >
-          </li>
-          <li>
-            <a href="https://kyoto.travel/en/" target="_blank" rel="noopener"
-              >Kyoto City Official Travel Guide</a
-            >
-          </li>
-        </ul>
-      </section>
     </main>
     <aside class="signup" aria-labelledby="signup-title" hidden>
       <h2 id="signup-title">Get the temple etiquette checklist and new guides</h2>
@@ -428,9 +472,23 @@
     <script src="../../signup.js"></script>
 
     <footer class="site-footer">
-      <a href="../../privacy.html">Privacy</a>
-      <a href="../../terms.html">Terms</a>
-      <a href="../../disclosure.html">Affiliate disclosure</a>
+      <p class="footer-brand">
+        <svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <path
+            d="M2 6.5h28M6 12.5h20M9.5 8v21M22.5 8v21"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3"
+          /></svg
+        ><span>Threshold: practical, respectful guides to sacred sites.</span>
+      </p>
+      <ul class="footer-links">
+        <li><a href="../../about_us.html">About</a></li>
+        <li><a href="../../contact_us.html">Contact</a></li>
+        <li><a href="../../privacy.html">Privacy</a></li>
+        <li><a href="../../terms.html">Terms</a></li>
+        <li><a href="../../disclosure.html">Affiliate disclosure</a></li>
+      </ul>
     </footer>
   </body>
 </html>

@@ -13,6 +13,20 @@
       rel="canonical"
       href="https://techearthshaker.github.io/Travel-Recommendation/sites/wat-pho/"
     />
+    <link
+      rel="preload"
+      href="../../fonts/alegreya-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="../../fonts/alegreya-sans-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <link rel="stylesheet" href="../../travel_recommendation.css" />
 
     <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
@@ -94,17 +108,26 @@
     </script>
   </head>
   <body class="guide-page">
-    <nav class="navbar" aria-label="Main">
-      <div class="logo">
-        <img src="../../logo.png" alt="" />
-        <span>Threshold</span>
-      </div>
-      <ul class="nav-links">
-        <li><a href="../../index.html">Home</a></li>
-        <li><a href="../../about_us.html">About Us</a></li>
-        <li><a href="../../contact_us.html">Contact Us</a></li>
-      </ul>
-    </nav>
+    <header class="site-header">
+      <nav class="navbar" aria-label="Main">
+        <a class="brand" href="../../index.html"
+          ><svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+            <path
+              d="M2 6.5h28M6 12.5h20M9.5 8v21M22.5 8v21"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="3"
+            /></svg
+          ><span>Threshold</span></a
+        >
+        <ul class="nav-links">
+          <li><a href="../../index.html#destinations">Destinations</a></li>
+          <li><a href="../../index.html#etiquette">Etiquette</a></li>
+          <li><a href="../../about_us.html">About</a></li>
+          <li><a href="../../contact_us.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
     <p class="draft-banner" role="note">
       <strong>Draft.</strong> This page has not been fact-checked yet. Confirm hours, prices and
       rules with the official sources before you travel.
@@ -118,7 +141,7 @@
         </ol>
       </nav>
       <header class="guide-header">
-        <p class="guide-kicker">Buddhist · Temple</p>
+        <p class="guide-kicker">Buddhist temple in Bangkok, Thailand</p>
         <h1>Wat Pho</h1>
         <p class="guide-summary">
           Home of the 46-metre Reclining Buddha and the birthplace of traditional Thai massage. A
@@ -165,248 +188,267 @@
           >
         </figcaption>
       </figure>
-      <nav class="toc" aria-label="On this page">
-        <ul>
-          <li><a href="#overview">Overview</a></li>
-          <li><a href="#hours">Opening hours</a></li>
-          <li><a href="#ticket-price">Tickets</a></li>
-          <li><a href="#dress-code">Dress code</a></li>
-          <li><a href="#best-time">Best time to visit</a></li>
-          <li><a href="#time-needed">How long to spend</a></li>
-          <li><a href="#getting-there">Getting there</a></li>
-          <li><a href="#accessibility">Accessibility</a></li>
-          <li><a href="#etiquette">Etiquette</a></li>
-          <li><a href="#what-to-see">What to see</a></li>
-          <li><a href="#nearby">Nearby</a></li>
-          <li><a href="#tours">Tours</a></li>
-          <li><a href="#faq">FAQ</a></li>
-        </ul>
-      </nav>
-      <section id="overview">
-        <h2>Overview</h2>
-        <p>
-          Wat Pho is older than Bangkok itself. King Rama I rebuilt it in the 1780s as a royal
-          temple next to his new palace, and King Rama III enlarged it in the 1830s. It is one of
-          the most important temples in the country, and monks still live and study here.
-        </p>
-        <p>
-          Its most famous image is the Reclining Buddha: 46 metres long and covered in gold leaf,
-          showing the Buddha at the moment he passed into nirvana. The soles of his feet are inlaid
-          with mother-of-pearl in 108 panels of auspicious symbols.
-        </p>
-        <p>
-          Rama III wanted the temple to be a place of learning, and had medicine, history and poetry
-          carved into stone panels on its walls. Its school of traditional Thai massage still
-          teaches today, and you can have a massage in the grounds.
-        </p>
-      </section>
+      <div class="guide-body">
+        <nav class="toc" aria-labelledby="toc-title">
+          <h2 id="toc-title">On this page</h2>
+          <ul>
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#plan">Plan your visit</a></li>
+            <li><a href="#etiquette">Etiquette</a></li>
+            <li><a href="#what-to-see">What to see</a></li>
+            <li><a href="#nearby">Nearby</a></li>
+            <li><a href="#tours">Tours</a></li>
+            <li><a href="#faq">Questions</a></li>
+          </ul>
+        </nav>
+        <div class="guide-main">
+          <section id="overview">
+            <h2>Overview</h2>
+            <p>
+              Wat Pho is older than Bangkok itself. King Rama I rebuilt it in the 1780s as a royal
+              temple next to his new palace, and King Rama III enlarged it in the 1830s. It is one
+              of the most important temples in the country, and monks still live and study here.
+            </p>
+            <p>
+              Its most famous image is the Reclining Buddha: 46 metres long and covered in gold
+              leaf, showing the Buddha at the moment he passed into nirvana. The soles of his feet
+              are inlaid with mother-of-pearl in 108 panels of auspicious symbols.
+            </p>
+            <p>
+              Rama III wanted the temple to be a place of learning, and had medicine, history and
+              poetry carved into stone panels on its walls. Its school of traditional Thai massage
+              still teaches today, and you can have a massage in the grounds.
+            </p>
+          </section>
 
-      <div class="fact-grid">
-        <section class="fact" id="hours">
-          <h2>Opening hours</h2>
-          <p>
-            About 8:00 to 18:30, every day. Some sources give a later closing time, and the massage
-            pavilions close earlier, at about 18:00.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.watpho.com" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
+          <section id="plan" class="essentials" aria-labelledby="plan-title">
+            <h2 id="plan-title">Plan your visit</h2>
+            <div class="fact-grid">
+              <section class="fact" id="hours">
+                <h3>Opening hours</h3>
+                <div class="fact-body">
+                  <p>
+                    About 8:00 to 18:30, every day. Some sources give a later closing time, and the
+                    massage pavilions close earlier, at about 18:00.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.watpho.com" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
 
-        <section class="fact" id="ticket-price">
-          <h2>Tickets</h2>
-          <p>
-            <strong>300 baht</strong> for foreign visitors, since January 2024. Thai citizens and
-            children under 120 cm enter free. Tickets are sold at the gate; bring cash.
-            <a href="../../destinations/bangkok/#ticket-price">Compare temple tickets</a>.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.watpho.com" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="dress-code">
-          <h2>Dress code</h2>
-          <p>
-            Cover shoulders and knees. Wat Pho is less strict at the gate than the Grand Palace, but
-            this is a working temple: dress as you would for Wat Phra Kaew. Take your shoes off to
-            enter the Reclining Buddha hall and the other halls.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.watpho.com" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
+              <section class="fact" id="ticket-price">
+                <h3>Tickets</h3>
+                <div class="fact-body">
+                  <p>
+                    <strong>300 baht</strong> for foreign visitors, since January 2024. Thai
+                    citizens and children under 120 cm enter free. Tickets are sold at the gate;
+                    bring cash.
+                    <a href="../../destinations/bangkok/#ticket-price">Compare temple tickets</a>.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.watpho.com" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="dress-code">
+                <h3>Dress code</h3>
+                <div class="fact-body">
+                  <p>
+                    Cover shoulders and knees. Wat Pho is less strict at the gate than the Grand
+                    Palace, but this is a working temple: dress as you would for Wat Phra Kaew. Take
+                    your shoes off to enter the Reclining Buddha hall and the other halls.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.watpho.com" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
 
-        <section class="fact" id="best-time">
-          <h2>Best time to visit</h2>
-          <p>
-            At opening time, before the tour groups, or after about 15:30, when the Grand Palace
-            closes and the light softens. Avoid the middle of the day: the courtyards are hot.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.tourismthailand.org" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="time-needed">
-          <h2>How long to spend</h2>
-          <p>One to one and a half hours. Add an hour if you have a massage.</p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.tourismthailand.org" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="getting-there">
-          <h2>Getting there</h2>
-          <p>
-            The MRT Blue Line stops at Sanam Chai, a few minutes&#39; walk from the gate. Or take
-            the Chao Phraya Express Boat to Tha Tien pier, which is also where the ferry to Wat Arun
-            leaves.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.tourismthailand.org" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="accessibility">
-          <h2>Accessibility</h2>
-          <p>
-            The grounds are mostly flat. The Reclining Buddha hall has a few steps at the entrance
-            and a narrow walkway that can be crowded.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.watpho.com" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
+              <section class="fact" id="best-time">
+                <h3>Best time to visit</h3>
+                <div class="fact-body">
+                  <p>
+                    At opening time, before the tour groups, or after about 15:30, when the Grand
+                    Palace closes and the light softens. Avoid the middle of the day: the courtyards
+                    are hot.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.tourismthailand.org" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="time-needed">
+                <h3>How long to spend</h3>
+                <div class="fact-body">
+                  <p>One to one and a half hours. Add an hour if you have a massage.</p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.tourismthailand.org" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="getting-there">
+                <h3>Getting there</h3>
+                <div class="fact-body">
+                  <p>
+                    The MRT Blue Line stops at Sanam Chai, a few minutes&#39; walk from the gate. Or
+                    take the Chao Phraya Express Boat to Tha Tien pier, which is also where the
+                    ferry to Wat Arun leaves.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.tourismthailand.org" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="accessibility">
+                <h3>Accessibility</h3>
+                <div class="fact-body">
+                  <p>
+                    The grounds are mostly flat. The Reclining Buddha hall has a few steps at the
+                    entrance and a narrow walkway that can be crowded.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.watpho.com" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+            </div>
+          </section>
+
+          <section id="etiquette">
+            <h2>Etiquette</h2>
+            <ul>
+              <li>Cover shoulders and knees, and take your shoes off before entering any hall.</li>
+              <li>
+                In the Reclining Buddha hall, keep moving along the walkway so others can see, and
+                don&#39;t pose with your back or feet towards the image.
+              </li>
+              <li>
+                Dropping coins into the 108 bronze bowls is a merit-making custom. Change coins are
+                sold at the start of the row.
+              </li>
+              <li>Some courtyards are used by monks: keep out of areas marked for monks only.</li>
+            </ul>
+            <p class="checklist-link">
+              <a href="../../checklists/buddhist-etiquette/"
+                >Print our Buddhist temple etiquette checklist</a
+              >
+            </p>
+          </section>
+          <section id="what-to-see">
+            <h2>What to see</h2>
+            <h3>The Reclining Buddha</h3>
+            <p>
+              Walk the length of the image and finish at the feet, with their mother-of-pearl
+              panels. Along the back wall are 108 bronze bowls: listen to the sound of coins
+              dropping as you walk.
+            </p>
+            <h3>The four great chedis</h3>
+            <p>
+              Four tall chedis covered in coloured tiles honour the first four kings of the Chakri
+              dynasty. They stand together in a walled courtyard just west of the main hall.
+            </p>
+            <h3>The ordination hall</h3>
+            <p>
+              The ubosot, at the centre of the temple, is surrounded by a double gallery of gilded
+              Buddha images. Its doors are inlaid with mother-of-pearl scenes from the Ramakien.
+            </p>
+            <h3>The massage school</h3>
+            <p>
+              Traditional Thai massage was recognised by UNESCO as intangible cultural heritage in
+              2019. Wat Pho&#39;s pavilions offer massages of 30 minutes or an hour, and its school
+              runs courses.
+            </p>
+          </section>
+          <section id="nearby">
+            <h2>Nearby sites</h2>
+            <ul>
+              <li>
+                <a href="../wat-phra-kaew/">Wat Phra Kaew and the Grand Palace</a>: Thailand&#39;s
+                most sacred temple, home of the Emerald Buddha, inside the walls of the Grand
+                Palace. Gilded spires, guardian giants and a gallery of murals telling the Ramakien.
+              </li>
+              <li>
+                <a href="../wat-arun/">Wat Arun</a>: The Temple of Dawn rises from the west bank of
+                the Chao Phraya, its towers covered in broken porcelain that glitters in the sun.
+                Bangkok&#39;s most famous view at sunset.
+              </li>
+              <li>
+                <a href="../wat-saket/">Wat Saket and the Golden Mount</a>: A golden chedi on top of
+                a man-made hill, reached by a winding stair past bells and small shrines. The best
+                view over old Bangkok, and quieter than the riverside temples.
+              </li>
+              <li><a href="../../destinations/bangkok/">All sites around Bangkok</a></li>
+            </ul>
+          </section>
+          <section id="tours">
+            <h2>Tours and guides</h2>
+            <p>
+              We're still choosing which tours and guides to recommend here. Until then, you can
+              hire a licensed local guide: ask to see their guide licence before you agree a price.
+            </p>
+          </section>
+          <section id="faq">
+            <h2>Frequently asked questions</h2>
+            <h3>How big is the Reclining Buddha?</h3>
+            <p>
+              It is 46 metres long and 15 metres high, made of brick and plaster covered in gold
+              leaf.
+            </p>
+            <h3>Can I get a massage at Wat Pho?</h3>
+            <p>
+              Yes. Massage pavilions in the temple grounds are run by the temple&#39;s own school.
+              Expect a short wait in the afternoon.
+            </p>
+            <h3>Is Wat Pho included in the Grand Palace ticket?</h3>
+            <p>No. Wat Pho has its own ticket, bought at its gate.</p>
+          </section>
+          <section id="sources" class="sources">
+            <h2>Sources</h2>
+            <ul>
+              <li>
+                <a href="https://www.watpho.com" target="_blank" rel="noopener"
+                  >Wat Pho (official site)</a
+                >
+              </li>
+              <li>
+                <a href="https://www.tourismthailand.org" target="_blank" rel="noopener"
+                  >Tourism Authority of Thailand</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://ich.unesco.org/en/RL/nuad-thai-traditional-thai-massage-01384"
+                  target="_blank"
+                  rel="noopener"
+                  >UNESCO: Nuad Thai, traditional Thai massage</a
+                >
+              </li>
+            </ul>
+          </section>
+        </div>
       </div>
-
-      <section id="etiquette">
-        <h2>Etiquette</h2>
-        <ul>
-          <li>Cover shoulders and knees, and take your shoes off before entering any hall.</li>
-          <li>
-            In the Reclining Buddha hall, keep moving along the walkway so others can see, and
-            don&#39;t pose with your back or feet towards the image.
-          </li>
-          <li>
-            Dropping coins into the 108 bronze bowls is a merit-making custom. Change coins are sold
-            at the start of the row.
-          </li>
-          <li>Some courtyards are used by monks: keep out of areas marked for monks only.</li>
-        </ul>
-        <p class="checklist-link">
-          <a href="../../checklists/buddhist-etiquette/"
-            >Print our Buddhist temple etiquette checklist</a
-          >
-        </p>
-      </section>
-      <section id="what-to-see">
-        <h2>What to see</h2>
-        <h3>The Reclining Buddha</h3>
-        <p>
-          Walk the length of the image and finish at the feet, with their mother-of-pearl panels.
-          Along the back wall are 108 bronze bowls: listen to the sound of coins dropping as you
-          walk.
-        </p>
-        <h3>The four great chedis</h3>
-        <p>
-          Four tall chedis covered in coloured tiles honour the first four kings of the Chakri
-          dynasty. They stand together in a walled courtyard just west of the main hall.
-        </p>
-        <h3>The ordination hall</h3>
-        <p>
-          The ubosot, at the centre of the temple, is surrounded by a double gallery of gilded
-          Buddha images. Its doors are inlaid with mother-of-pearl scenes from the Ramakien.
-        </p>
-        <h3>The massage school</h3>
-        <p>
-          Traditional Thai massage was recognised by UNESCO as intangible cultural heritage in 2019.
-          Wat Pho&#39;s pavilions offer massages of 30 minutes or an hour, and its school runs
-          courses.
-        </p>
-      </section>
-      <section id="nearby">
-        <h2>Nearby sites</h2>
-        <ul>
-          <li>
-            <a href="../wat-phra-kaew/">Wat Phra Kaew and the Grand Palace</a>: Thailand&#39;s most
-            sacred temple, home of the Emerald Buddha, inside the walls of the Grand Palace. Gilded
-            spires, guardian giants and a gallery of murals telling the Ramakien.
-          </li>
-          <li>
-            <a href="../wat-arun/">Wat Arun</a>: The Temple of Dawn rises from the west bank of the
-            Chao Phraya, its towers covered in broken porcelain that glitters in the sun.
-            Bangkok&#39;s most famous view at sunset.
-          </li>
-          <li>
-            <a href="../wat-saket/">Wat Saket and the Golden Mount</a>: A golden chedi on top of a
-            man-made hill, reached by a winding stair past bells and small shrines. The best view
-            over old Bangkok, and quieter than the riverside temples.
-          </li>
-          <li><a href="../../destinations/bangkok/">All sites around Bangkok</a></li>
-        </ul>
-      </section>
-      <section id="tours">
-        <h2>Tours and guides</h2>
-        <p>
-          We're still choosing which tours and guides to recommend here. Until then, you can hire a
-          licensed local guide: ask to see their guide licence before you agree a price.
-        </p>
-      </section>
-      <section id="faq">
-        <h2>Frequently asked questions</h2>
-        <h3>How big is the Reclining Buddha?</h3>
-        <p>
-          It is 46 metres long and 15 metres high, made of brick and plaster covered in gold leaf.
-        </p>
-        <h3>Can I get a massage at Wat Pho?</h3>
-        <p>
-          Yes. Massage pavilions in the temple grounds are run by the temple&#39;s own school.
-          Expect a short wait in the afternoon.
-        </p>
-        <h3>Is Wat Pho included in the Grand Palace ticket?</h3>
-        <p>No. Wat Pho has its own ticket, bought at its gate.</p>
-      </section>
-      <section id="sources" class="sources">
-        <h2>Sources</h2>
-        <ul>
-          <li>
-            <a href="https://www.watpho.com" target="_blank" rel="noopener"
-              >Wat Pho (official site)</a
-            >
-          </li>
-          <li>
-            <a href="https://www.tourismthailand.org" target="_blank" rel="noopener"
-              >Tourism Authority of Thailand</a
-            >
-          </li>
-          <li>
-            <a
-              href="https://ich.unesco.org/en/RL/nuad-thai-traditional-thai-massage-01384"
-              target="_blank"
-              rel="noopener"
-              >UNESCO: Nuad Thai, traditional Thai massage</a
-            >
-          </li>
-        </ul>
-      </section>
     </main>
     <aside class="signup" aria-labelledby="signup-title" hidden>
       <h2 id="signup-title">Get the temple etiquette checklist and new guides</h2>
@@ -434,9 +476,23 @@
     <script src="../../signup.js"></script>
 
     <footer class="site-footer">
-      <a href="../../privacy.html">Privacy</a>
-      <a href="../../terms.html">Terms</a>
-      <a href="../../disclosure.html">Affiliate disclosure</a>
+      <p class="footer-brand">
+        <svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <path
+            d="M2 6.5h28M6 12.5h20M9.5 8v21M22.5 8v21"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3"
+          /></svg
+        ><span>Threshold: practical, respectful guides to sacred sites.</span>
+      </p>
+      <ul class="footer-links">
+        <li><a href="../../about_us.html">About</a></li>
+        <li><a href="../../contact_us.html">Contact</a></li>
+        <li><a href="../../privacy.html">Privacy</a></li>
+        <li><a href="../../terms.html">Terms</a></li>
+        <li><a href="../../disclosure.html">Affiliate disclosure</a></li>
+      </ul>
     </footer>
   </body>
 </html>

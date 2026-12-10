@@ -19,7 +19,8 @@ for (const path of pages) {
     await page.goto(path);
     const footer = page.locator("footer.site-footer");
     for (const [label, href] of policies) {
-      await expect(footer.getByRole("link", { name: label })).toHaveAttribute("href", `.${href}`);
+      const link = footer.getByRole("link", { name: label });
+      expect(await link.evaluate((a) => new URL(a.href).pathname)).toBe(href);
     }
   });
 }

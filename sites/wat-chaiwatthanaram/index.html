@@ -13,6 +13,20 @@
       rel="canonical"
       href="https://techearthshaker.github.io/Travel-Recommendation/sites/wat-chaiwatthanaram/"
     />
+    <link
+      rel="preload"
+      href="../../fonts/alegreya-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="../../fonts/alegreya-sans-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <link rel="stylesheet" href="../../travel_recommendation.css" />
 
     <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
@@ -94,17 +108,26 @@
     </script>
   </head>
   <body class="guide-page">
-    <nav class="navbar" aria-label="Main">
-      <div class="logo">
-        <img src="../../logo.png" alt="" />
-        <span>Threshold</span>
-      </div>
-      <ul class="nav-links">
-        <li><a href="../../index.html">Home</a></li>
-        <li><a href="../../about_us.html">About Us</a></li>
-        <li><a href="../../contact_us.html">Contact Us</a></li>
-      </ul>
-    </nav>
+    <header class="site-header">
+      <nav class="navbar" aria-label="Main">
+        <a class="brand" href="../../index.html"
+          ><svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+            <path
+              d="M2 6.5h28M6 12.5h20M9.5 8v21M22.5 8v21"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="3"
+            /></svg
+          ><span>Threshold</span></a
+        >
+        <ul class="nav-links">
+          <li><a href="../../index.html#destinations">Destinations</a></li>
+          <li><a href="../../index.html#etiquette">Etiquette</a></li>
+          <li><a href="../../about_us.html">About</a></li>
+          <li><a href="../../contact_us.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
     <p class="draft-banner" role="note">
       <strong>Draft.</strong> This page has not been fact-checked yet. Confirm hours, prices and
       rules with the official sources before you travel.
@@ -118,7 +141,10 @@
         </ol>
       </nav>
       <header class="guide-header">
-        <p class="guide-kicker">Buddhist · Temple ruins · UNESCO World Heritage</p>
+        <p class="guide-kicker">
+          Buddhist temple ruins in Ayutthaya, Thailand
+          <span class="unesco">UNESCO World Heritage Site</span>
+        </p>
         <h1>Wat Chaiwatthanaram</h1>
         <p class="guide-summary">
           A great Khmer-style prang and its ring of towers on the west bank of the Chao Phraya,
@@ -164,235 +190,257 @@
           >
         </figcaption>
       </figure>
-      <nav class="toc" aria-label="On this page">
-        <ul>
-          <li><a href="#overview">Overview</a></li>
-          <li><a href="#hours">Opening hours</a></li>
-          <li><a href="#ticket-price">Tickets</a></li>
-          <li><a href="#dress-code">Dress code</a></li>
-          <li><a href="#best-time">Best time to visit</a></li>
-          <li><a href="#time-needed">How long to spend</a></li>
-          <li><a href="#getting-there">Getting there</a></li>
-          <li><a href="#accessibility">Accessibility</a></li>
-          <li><a href="#etiquette">Etiquette</a></li>
-          <li><a href="#what-to-see">What to see</a></li>
-          <li><a href="#nearby">Nearby</a></li>
-          <li><a href="#tours">Tours</a></li>
-          <li><a href="#faq">FAQ</a></li>
-        </ul>
-      </nav>
-      <section id="overview">
-        <h2>Overview</h2>
-        <p>
-          King Prasat Thong began Wat Chaiwatthanaram in 1630, on the site of his mother&#39;s
-          house. Its plan copies the Khmer temple-mountain: a tall central prang stands for Mount
-          Meru, the centre of the Buddhist universe, surrounded by four smaller prangs and a ring of
-          eight chapel-towers.
-        </p>
-        <p>
-          The temple was used for royal ceremonies and cremations. It was damaged in 1767 and
-          abandoned, then restored by the Fine Arts Department in the late 20th century.
-        </p>
-        <p>
-          Rows of Buddha images, most of them headless, line the gallery around the central terrace.
-          Some visitors come in hired Ayutthaya-period costume for photos; keep it respectful.
-        </p>
-      </section>
+      <div class="guide-body">
+        <nav class="toc" aria-labelledby="toc-title">
+          <h2 id="toc-title">On this page</h2>
+          <ul>
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#plan">Plan your visit</a></li>
+            <li><a href="#etiquette">Etiquette</a></li>
+            <li><a href="#what-to-see">What to see</a></li>
+            <li><a href="#nearby">Nearby</a></li>
+            <li><a href="#tours">Tours</a></li>
+            <li><a href="#faq">Questions</a></li>
+          </ul>
+        </nav>
+        <div class="guide-main">
+          <section id="overview">
+            <h2>Overview</h2>
+            <p>
+              King Prasat Thong began Wat Chaiwatthanaram in 1630, on the site of his mother&#39;s
+              house. Its plan copies the Khmer temple-mountain: a tall central prang stands for
+              Mount Meru, the centre of the Buddhist universe, surrounded by four smaller prangs and
+              a ring of eight chapel-towers.
+            </p>
+            <p>
+              The temple was used for royal ceremonies and cremations. It was damaged in 1767 and
+              abandoned, then restored by the Fine Arts Department in the late 20th century.
+            </p>
+            <p>
+              Rows of Buddha images, most of them headless, line the gallery around the central
+              terrace. Some visitors come in hired Ayutthaya-period costume for photos; keep it
+              respectful.
+            </p>
+          </section>
 
-      <div class="fact-grid">
-        <section class="fact" id="hours">
-          <h2>Opening hours</h2>
-          <p>
-            About 8:00 to 18:00 every day. Sources disagree on the closing time, which matters for
-            sunset; some give 17:00 or 18:30. Check locally.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.finearts.go.th" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
+          <section id="plan" class="essentials" aria-labelledby="plan-title">
+            <h2 id="plan-title">Plan your visit</h2>
+            <div class="fact-grid">
+              <section class="fact" id="hours">
+                <h3>Opening hours</h3>
+                <div class="fact-body">
+                  <p>
+                    About 8:00 to 18:00 every day. Sources disagree on the closing time, which
+                    matters for sunset; some give 17:00 or 18:30. Check locally.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.finearts.go.th" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
 
-        <section class="fact" id="ticket-price">
-          <h2>Tickets</h2>
-          <p>
-            Paid at the gate. Recent listings give <strong>80 baht</strong> for foreign visitors
-            after the Fine Arts Department&#39;s May 2025 fee change; older ones give 50 baht. Check
-            whether the combined ticket covers this temple.
-            <a href="../../destinations/ayutthaya/#ticket-price">Compare Ayutthaya tickets</a>.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.finearts.go.th" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="dress-code">
-          <h2>Dress code</h2>
-          <p>
-            Cover shoulders and knees. If you hire a traditional costume nearby, it should also
-            cover shoulders and knees.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.tourismthailand.org" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
+              <section class="fact" id="ticket-price">
+                <h3>Tickets</h3>
+                <div class="fact-body">
+                  <p>
+                    Paid at the gate. Recent listings give <strong>80 baht</strong> for foreign
+                    visitors after the Fine Arts Department&#39;s May 2025 fee change; older ones
+                    give 50 baht. Check whether the combined ticket covers this temple.
+                    <a href="../../destinations/ayutthaya/#ticket-price"
+                      >Compare Ayutthaya tickets</a
+                    >.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.finearts.go.th" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="dress-code">
+                <h3>Dress code</h3>
+                <div class="fact-body">
+                  <p>
+                    Cover shoulders and knees. If you hire a traditional costume nearby, it should
+                    also cover shoulders and knees.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.tourismthailand.org" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
 
-        <section class="fact" id="best-time">
-          <h2>Best time to visit</h2>
-          <p>
-            Late afternoon, for the sunset behind the prangs. The temple is lit up after dark and
-            can be seen from the river; evening boat tours pass it.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.tourismthailand.org" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="time-needed">
-          <h2>How long to spend</h2>
-          <p>About an hour.</p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.tourismthailand.org" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="getting-there">
-          <h2>Getting there</h2>
-          <p>
-            On the west bank of the Chao Phraya, off the old city island, about 2 km south-west of
-            Wat Phra Si Sanphet. Cycle over the bridge or take a tuk-tuk. Agree the fare first, and
-            the waiting time if you want a ride back after sunset.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.tourismthailand.org" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="accessibility">
-          <h2>Accessibility</h2>
-          <p>
-            The approach and gallery are flat. The central terrace and prangs are closed to
-            climbing.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.tourismthailand.org" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
+              <section class="fact" id="best-time">
+                <h3>Best time to visit</h3>
+                <div class="fact-body">
+                  <p>
+                    Late afternoon, for the sunset behind the prangs. The temple is lit up after
+                    dark and can be seen from the river; evening boat tours pass it.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.tourismthailand.org" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="time-needed">
+                <h3>How long to spend</h3>
+                <div class="fact-body">
+                  <p>About an hour.</p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.tourismthailand.org" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="getting-there">
+                <h3>Getting there</h3>
+                <div class="fact-body">
+                  <p>
+                    On the west bank of the Chao Phraya, off the old city island, about 2 km
+                    south-west of Wat Phra Si Sanphet. Cycle over the bridge or take a tuk-tuk.
+                    Agree the fare first, and the waiting time if you want a ride back after sunset.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.tourismthailand.org" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="accessibility">
+                <h3>Accessibility</h3>
+                <div class="fact-body">
+                  <p>
+                    The approach and gallery are flat. The central terrace and prangs are closed to
+                    climbing.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.tourismthailand.org" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+            </div>
+          </section>
+
+          <section id="etiquette">
+            <h2>Etiquette</h2>
+            <ul>
+              <li>
+                Don&#39;t climb the prangs or sit on the Buddha images, including the headless ones.
+              </li>
+              <li>
+                If you hire a costume for photos, be quiet and don&#39;t block other visitors.
+              </li>
+              <li>Cover shoulders and knees.</li>
+              <li>
+                At sunset, keep drones out of the sky unless you have permission: they are
+                restricted at historical sites.
+              </li>
+            </ul>
+            <p class="checklist-link">
+              <a href="../../checklists/buddhist-etiquette/"
+                >Print our Buddhist temple etiquette checklist</a
+              >
+            </p>
+          </section>
+          <section id="what-to-see">
+            <h2>What to see</h2>
+            <h3>The central prang</h3>
+            <p>
+              The 35-metre central tower, the symbolic Mount Meru, is the focus of the temple. Walk
+              all the way round it.
+            </p>
+            <h3>The gallery of Buddha images</h3>
+            <p>
+              Seated Buddha images, most of them damaged, line the cloister around the terrace.
+              Traces of lacquer and gold survive on a few.
+            </p>
+            <h3>The river view</h3>
+            <p>
+              From the riverbank by the entrance you can see the whole temple. At night it is lit
+              up.
+            </p>
+          </section>
+          <section id="nearby">
+            <h2>Nearby sites</h2>
+            <ul>
+              <li>
+                <a href="../wat-phra-si-sanphet/">Wat Phra Si Sanphet</a>: The royal temple of the
+                old Ayutthaya palace, famous for its row of three great bell-shaped chedis. The most
+                photographed ruin in Ayutthaya and the best place to start.
+              </li>
+              <li>
+                <a href="../wat-mahathat-ayutthaya/">Wat Mahathat, Ayutthaya</a>: The great relic
+                temple of old Ayutthaya, where a stone Buddha head lies cradled in the roots of a
+                tree. Kneel for the photo: the head must never be below yours.
+              </li>
+              <li><a href="../../destinations/ayutthaya/">All sites around Ayutthaya</a></li>
+            </ul>
+          </section>
+          <section id="tours">
+            <h2>Tours and guides</h2>
+            <p>
+              We're still choosing which tours and guides to recommend here. Until then, you can
+              hire a licensed local guide: ask to see their guide licence before you agree a price.
+            </p>
+          </section>
+          <section id="faq">
+            <h2>Frequently asked questions</h2>
+            <h3>Is Wat Chaiwatthanaram open for sunset?</h3>
+            <p>
+              Usually until about 18:00, which covers sunset for much of the year. Sources disagree,
+              so check locally. You can also see it lit up from the river after dark.
+            </p>
+            <h3>Why does Wat Chaiwatthanaram look like Angkor?</h3>
+            <p>
+              King Prasat Thong built it in a Khmer style, with a central prang for Mount Meru
+              surrounded by smaller towers. It is often linked to Ayutthaya&#39;s campaigns against
+              Cambodia.
+            </p>
+            <h3>Can I wear a traditional Thai costume to visit?</h3>
+            <p>
+              Yes. Costume hire shops near the temple are popular with Thai and foreign visitors.
+              Choose a modest outfit and be considerate when taking photos.
+            </p>
+          </section>
+          <section id="sources" class="sources">
+            <h2>Sources</h2>
+            <ul>
+              <li>
+                <a href="https://whc.unesco.org/en/list/576" target="_blank" rel="noopener"
+                  >UNESCO World Heritage Centre: Historic City of Ayutthaya</a
+                >
+              </li>
+              <li>
+                <a href="https://www.finearts.go.th" target="_blank" rel="noopener"
+                  >Fine Arts Department of Thailand</a
+                >
+              </li>
+              <li>
+                <a href="https://www.tourismthailand.org" target="_blank" rel="noopener"
+                  >Tourism Authority of Thailand</a
+                >
+              </li>
+            </ul>
+          </section>
+        </div>
       </div>
-
-      <section id="etiquette">
-        <h2>Etiquette</h2>
-        <ul>
-          <li>
-            Don&#39;t climb the prangs or sit on the Buddha images, including the headless ones.
-          </li>
-          <li>If you hire a costume for photos, be quiet and don&#39;t block other visitors.</li>
-          <li>Cover shoulders and knees.</li>
-          <li>
-            At sunset, keep drones out of the sky unless you have permission: they are restricted at
-            historical sites.
-          </li>
-        </ul>
-        <p class="checklist-link">
-          <a href="../../checklists/buddhist-etiquette/"
-            >Print our Buddhist temple etiquette checklist</a
-          >
-        </p>
-      </section>
-      <section id="what-to-see">
-        <h2>What to see</h2>
-        <h3>The central prang</h3>
-        <p>
-          The 35-metre central tower, the symbolic Mount Meru, is the focus of the temple. Walk all
-          the way round it.
-        </p>
-        <h3>The gallery of Buddha images</h3>
-        <p>
-          Seated Buddha images, most of them damaged, line the cloister around the terrace. Traces
-          of lacquer and gold survive on a few.
-        </p>
-        <h3>The river view</h3>
-        <p>
-          From the riverbank by the entrance you can see the whole temple. At night it is lit up.
-        </p>
-      </section>
-      <section id="nearby">
-        <h2>Nearby sites</h2>
-        <ul>
-          <li>
-            <a href="../wat-phra-si-sanphet/">Wat Phra Si Sanphet</a>: The royal temple of the old
-            Ayutthaya palace, famous for its row of three great bell-shaped chedis. The most
-            photographed ruin in Ayutthaya and the best place to start.
-          </li>
-          <li>
-            <a href="../wat-mahathat-ayutthaya/">Wat Mahathat, Ayutthaya</a>: The great relic temple
-            of old Ayutthaya, where a stone Buddha head lies cradled in the roots of a tree. Kneel
-            for the photo: the head must never be below yours.
-          </li>
-          <li><a href="../../destinations/ayutthaya/">All sites around Ayutthaya</a></li>
-        </ul>
-      </section>
-      <section id="tours">
-        <h2>Tours and guides</h2>
-        <p>
-          We're still choosing which tours and guides to recommend here. Until then, you can hire a
-          licensed local guide: ask to see their guide licence before you agree a price.
-        </p>
-      </section>
-      <section id="faq">
-        <h2>Frequently asked questions</h2>
-        <h3>Is Wat Chaiwatthanaram open for sunset?</h3>
-        <p>
-          Usually until about 18:00, which covers sunset for much of the year. Sources disagree, so
-          check locally. You can also see it lit up from the river after dark.
-        </p>
-        <h3>Why does Wat Chaiwatthanaram look like Angkor?</h3>
-        <p>
-          King Prasat Thong built it in a Khmer style, with a central prang for Mount Meru
-          surrounded by smaller towers. It is often linked to Ayutthaya&#39;s campaigns against
-          Cambodia.
-        </p>
-        <h3>Can I wear a traditional Thai costume to visit?</h3>
-        <p>
-          Yes. Costume hire shops near the temple are popular with Thai and foreign visitors. Choose
-          a modest outfit and be considerate when taking photos.
-        </p>
-      </section>
-      <section id="sources" class="sources">
-        <h2>Sources</h2>
-        <ul>
-          <li>
-            <a href="https://whc.unesco.org/en/list/576" target="_blank" rel="noopener"
-              >UNESCO World Heritage Centre: Historic City of Ayutthaya</a
-            >
-          </li>
-          <li>
-            <a href="https://www.finearts.go.th" target="_blank" rel="noopener"
-              >Fine Arts Department of Thailand</a
-            >
-          </li>
-          <li>
-            <a href="https://www.tourismthailand.org" target="_blank" rel="noopener"
-              >Tourism Authority of Thailand</a
-            >
-          </li>
-        </ul>
-      </section>
     </main>
     <aside class="signup" aria-labelledby="signup-title" hidden>
       <h2 id="signup-title">Get the temple etiquette checklist and new guides</h2>
@@ -425,9 +473,23 @@
     <script src="../../signup.js"></script>
 
     <footer class="site-footer">
-      <a href="../../privacy.html">Privacy</a>
-      <a href="../../terms.html">Terms</a>
-      <a href="../../disclosure.html">Affiliate disclosure</a>
+      <p class="footer-brand">
+        <svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <path
+            d="M2 6.5h28M6 12.5h20M9.5 8v21M22.5 8v21"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3"
+          /></svg
+        ><span>Threshold: practical, respectful guides to sacred sites.</span>
+      </p>
+      <ul class="footer-links">
+        <li><a href="../../about_us.html">About</a></li>
+        <li><a href="../../contact_us.html">Contact</a></li>
+        <li><a href="../../privacy.html">Privacy</a></li>
+        <li><a href="../../terms.html">Terms</a></li>
+        <li><a href="../../disclosure.html">Affiliate disclosure</a></li>
+      </ul>
     </footer>
   </body>
 </html>

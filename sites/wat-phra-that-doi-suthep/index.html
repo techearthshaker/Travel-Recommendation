@@ -13,6 +13,20 @@
       rel="canonical"
       href="https://techearthshaker.github.io/Travel-Recommendation/sites/wat-phra-that-doi-suthep/"
     />
+    <link
+      rel="preload"
+      href="../../fonts/alegreya-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="../../fonts/alegreya-sans-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <link rel="stylesheet" href="../../travel_recommendation.css" />
 
     <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
@@ -94,17 +108,26 @@
     </script>
   </head>
   <body class="guide-page">
-    <nav class="navbar" aria-label="Main">
-      <div class="logo">
-        <img src="../../logo.png" alt="" />
-        <span>Threshold</span>
-      </div>
-      <ul class="nav-links">
-        <li><a href="../../index.html">Home</a></li>
-        <li><a href="../../about_us.html">About Us</a></li>
-        <li><a href="../../contact_us.html">Contact Us</a></li>
-      </ul>
-    </nav>
+    <header class="site-header">
+      <nav class="navbar" aria-label="Main">
+        <a class="brand" href="../../index.html"
+          ><svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+            <path
+              d="M2 6.5h28M6 12.5h20M9.5 8v21M22.5 8v21"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="3"
+            /></svg
+          ><span>Threshold</span></a
+        >
+        <ul class="nav-links">
+          <li><a href="../../index.html#destinations">Destinations</a></li>
+          <li><a href="../../index.html#etiquette">Etiquette</a></li>
+          <li><a href="../../about_us.html">About</a></li>
+          <li><a href="../../contact_us.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
     <p class="draft-banner" role="note">
       <strong>Draft.</strong> This page has not been fact-checked yet. Confirm hours, prices and
       rules with the official sources before you travel.
@@ -118,7 +141,7 @@
         </ol>
       </nav>
       <header class="guide-header">
-        <p class="guide-kicker">Buddhist · Mountain temple</p>
+        <p class="guide-kicker">Buddhist mountain temple in Chiang Mai, Thailand</p>
         <h1>Wat Phra That Doi Suthep</h1>
         <p class="guide-summary">
           Northern Thailand&#39;s most sacred temple, on a forested mountain above Chiang Mai. Climb
@@ -164,236 +187,257 @@
           >
         </figcaption>
       </figure>
-      <nav class="toc" aria-label="On this page">
-        <ul>
-          <li><a href="#overview">Overview</a></li>
-          <li><a href="#hours">Opening hours</a></li>
-          <li><a href="#ticket-price">Tickets</a></li>
-          <li><a href="#dress-code">Dress code</a></li>
-          <li><a href="#best-time">Best time to visit</a></li>
-          <li><a href="#time-needed">How long to spend</a></li>
-          <li><a href="#getting-there">Getting there</a></li>
-          <li><a href="#accessibility">Accessibility</a></li>
-          <li><a href="#etiquette">Etiquette</a></li>
-          <li><a href="#what-to-see">What to see</a></li>
-          <li><a href="#nearby">Nearby</a></li>
-          <li><a href="#tours">Tours</a></li>
-          <li><a href="#faq">FAQ</a></li>
-        </ul>
-      </nav>
-      <section id="overview">
-        <h2>Overview</h2>
-        <p>
-          Wat Phra That Doi Suthep stands at about 1,000 metres on Doi Suthep, the mountain that
-          overlooks Chiang Mai. It was founded in the late 14th century, in the time of the Lanna
-          kingdom, to hold a relic of the Buddha.
-        </p>
-        <p>
-          According to legend, the relic was placed on the back of a white elephant, which climbed
-          the mountain, trumpeted three times and died on this spot. A statue of the elephant stands
-          in the temple.
-        </p>
-        <p>
-          It is a place of pilgrimage for Thais from all over the country. Every year, on the night
-          before Visakha Bucha, thousands of people walk up the mountain road from the city to the
-          temple.
-        </p>
-      </section>
+      <div class="guide-body">
+        <nav class="toc" aria-labelledby="toc-title">
+          <h2 id="toc-title">On this page</h2>
+          <ul>
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#plan">Plan your visit</a></li>
+            <li><a href="#etiquette">Etiquette</a></li>
+            <li><a href="#what-to-see">What to see</a></li>
+            <li><a href="#nearby">Nearby</a></li>
+            <li><a href="#tours">Tours</a></li>
+            <li><a href="#faq">Questions</a></li>
+          </ul>
+        </nav>
+        <div class="guide-main">
+          <section id="overview">
+            <h2>Overview</h2>
+            <p>
+              Wat Phra That Doi Suthep stands at about 1,000 metres on Doi Suthep, the mountain that
+              overlooks Chiang Mai. It was founded in the late 14th century, in the time of the
+              Lanna kingdom, to hold a relic of the Buddha.
+            </p>
+            <p>
+              According to legend, the relic was placed on the back of a white elephant, which
+              climbed the mountain, trumpeted three times and died on this spot. A statue of the
+              elephant stands in the temple.
+            </p>
+            <p>
+              It is a place of pilgrimage for Thais from all over the country. Every year, on the
+              night before Visakha Bucha, thousands of people walk up the mountain road from the
+              city to the temple.
+            </p>
+          </section>
 
-      <div class="fact-grid">
-        <section class="fact" id="hours">
-          <h2>Opening hours</h2>
-          <p>
-            About 6:00 to 20:00 every day. Sources give slightly different times, from 5:00 to
-            21:00.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.tourismthailand.org" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
+          <section id="plan" class="essentials" aria-labelledby="plan-title">
+            <h2 id="plan-title">Plan your visit</h2>
+            <div class="fact-grid">
+              <section class="fact" id="hours">
+                <h3>Opening hours</h3>
+                <div class="fact-body">
+                  <p>
+                    About 6:00 to 20:00 every day. Sources give slightly different times, from 5:00
+                    to 21:00.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.tourismthailand.org" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
 
-        <section class="fact" id="ticket-price">
-          <h2>Tickets</h2>
-          <p>
-            <strong>30 baht</strong> for foreign visitors, according to most sources; some recent
-            listings give 50 baht. The lift up from the car park costs extra, about 20 baht. Thai
-            citizens enter free. Since October 2025 the national park charges its own fee on some
-            trails, but not to drive to the temple by the main road.
-            <a href="../../destinations/chiang-mai/#ticket-price">Compare Chiang Mai tickets</a>.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a
-              href="https://www.chiangmaicitylife.com/citynews/general/entrance-fees-required-at-doi-suthep-pui-starting-october-2025/"
-              target="_blank"
-              rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="dress-code">
-          <h2>Dress code</h2>
-          <p>
-            Cover shoulders and knees. Sarongs are lent at the entrance. Take your shoes off before
-            stepping onto the terrace around the chedi.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.tourismthailand.org" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
+              <section class="fact" id="ticket-price">
+                <h3>Tickets</h3>
+                <div class="fact-body">
+                  <p>
+                    <strong>30 baht</strong> for foreign visitors, according to most sources; some
+                    recent listings give 50 baht. The lift up from the car park costs extra, about
+                    20 baht. Thai citizens enter free. Since October 2025 the national park charges
+                    its own fee on some trails, but not to drive to the temple by the main road.
+                    <a href="../../destinations/chiang-mai/#ticket-price"
+                      >Compare Chiang Mai tickets</a
+                    >.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a
+                      href="https://www.chiangmaicitylife.com/citynews/general/entrance-fees-required-at-doi-suthep-pui-starting-october-2025/"
+                      target="_blank"
+                      rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="dress-code">
+                <h3>Dress code</h3>
+                <div class="fact-body">
+                  <p>
+                    Cover shoulders and knees. Sarongs are lent at the entrance. Take your shoes off
+                    before stepping onto the terrace around the chedi.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.tourismthailand.org" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
 
-        <section class="fact" id="best-time">
-          <h2>Best time to visit</h2>
-          <p>
-            Early morning, when the air is clearest and the terrace is quiet, or late afternoon for
-            the view over the city. Haze from crop burning can hide the view from about February to
-            April.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.tourismthailand.org" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="time-needed">
-          <h2>How long to spend</h2>
-          <p>About an hour and a half at the temple, plus 30 to 40 minutes each way by road.</p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.tourismthailand.org" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="getting-there">
-          <h2>Getting there</h2>
-          <p>
-            About 15 km north-west of the old city, up a winding mountain road. Red shared trucks
-            (songthaew) leave from near Chiang Mai University and the zoo, and leave when full;
-            agree the price first. A taxi or ride-hailing car is simpler. Fit walkers can take the
-            forest Monk&#39;s Trail past Wat Pha Lat.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.tourismthailand.org" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="accessibility">
-          <h2>Accessibility</h2>
-          <p>
-            From the car park, a staircase of about 300 steps lined with naga serpents leads up to
-            the temple. A lift (funicular) runs alongside for those who&#39;d rather not climb.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://www.tourismthailand.org" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
+              <section class="fact" id="best-time">
+                <h3>Best time to visit</h3>
+                <div class="fact-body">
+                  <p>
+                    Early morning, when the air is clearest and the terrace is quiet, or late
+                    afternoon for the view over the city. Haze from crop burning can hide the view
+                    from about February to April.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.tourismthailand.org" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="time-needed">
+                <h3>How long to spend</h3>
+                <div class="fact-body">
+                  <p>
+                    About an hour and a half at the temple, plus 30 to 40 minutes each way by road.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.tourismthailand.org" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="getting-there">
+                <h3>Getting there</h3>
+                <div class="fact-body">
+                  <p>
+                    About 15 km north-west of the old city, up a winding mountain road. Red shared
+                    trucks (songthaew) leave from near Chiang Mai University and the zoo, and leave
+                    when full; agree the price first. A taxi or ride-hailing car is simpler. Fit
+                    walkers can take the forest Monk&#39;s Trail past Wat Pha Lat.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.tourismthailand.org" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="accessibility">
+                <h3>Accessibility</h3>
+                <div class="fact-body">
+                  <p>
+                    From the car park, a staircase of about 300 steps lined with naga serpents leads
+                    up to the temple. A lift (funicular) runs alongside for those who&#39;d rather
+                    not climb.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://www.tourismthailand.org" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+            </div>
+          </section>
+
+          <section id="etiquette">
+            <h2>Etiquette</h2>
+            <ul>
+              <li>
+                Take off your shoes before the inner terrace, and walk around the chedi clockwise.
+              </li>
+              <li>
+                Women must not touch monks or hand things to them directly. If you want to give
+                something, place it on a cloth for the monk to pick up.
+              </li>
+              <li>Sit with your feet tucked away from the Buddha images inside the halls.</li>
+              <li>Keep quiet during chanting, and don&#39;t use flash in the shrine halls.</li>
+            </ul>
+            <p class="checklist-link">
+              <a href="../../checklists/buddhist-etiquette/"
+                >Print our Buddhist temple etiquette checklist</a
+              >
+            </p>
+          </section>
+          <section id="what-to-see">
+            <h2>What to see</h2>
+            <h3>The naga staircase</h3>
+            <p>
+              Two long serpents with glittering scales form the handrails of the main stair.
+              Climbing it is part of the pilgrimage.
+            </p>
+            <h3>The golden chedi</h3>
+            <p>
+              In the inner court, the gilded chedi holds the relic. Pilgrims walk around it with
+              flowers, candles and incense.
+            </p>
+            <h3>The viewpoint</h3>
+            <p>
+              From the terrace on the east side you can see Chiang Mai spread out below, and on
+              clear days the mountains beyond.
+            </p>
+          </section>
+          <section id="nearby">
+            <h2>Nearby sites</h2>
+            <ul>
+              <li>
+                <a href="../wat-chedi-luang/">Wat Chedi Luang</a>: The great ruined chedi in the
+                heart of Chiang Mai&#39;s old city, which once held the Emerald Buddha. Come for the
+                chedi, the city pillar shrine and a chat with the monks.
+              </li>
+              <li><a href="../../destinations/chiang-mai/">All sites around Chiang Mai</a></li>
+            </ul>
+          </section>
+          <section id="tours">
+            <h2>Tours and guides</h2>
+            <p>
+              We're still choosing which tours and guides to recommend here. Until then, you can
+              hire a licensed local guide: ask to see their guide licence before you agree a price.
+            </p>
+          </section>
+          <section id="faq">
+            <h2>Frequently asked questions</h2>
+            <h3>How many steps are there at Doi Suthep?</h3>
+            <p>
+              About 300. Sources give 306 or 309. There is a lift alongside if you&#39;d rather not
+              climb.
+            </p>
+            <h3>Is the Monk&#39;s Trail to Doi Suthep hard?</h3>
+            <p>
+              It&#39;s a steep forest path of a few kilometres, with Wat Pha Lat about halfway. Wear
+              good shoes, carry water and start early. The national park may charge a fee on some
+              trails since October 2025.
+            </p>
+            <h3>Can I visit Doi Suthep and Wat Chedi Luang on the same day?</h3>
+            <p>
+              Yes. Go up the mountain early, return to the city for lunch, and visit Wat Chedi Luang
+              in the afternoon.
+            </p>
+          </section>
+          <section id="sources" class="sources">
+            <h2>Sources</h2>
+            <ul>
+              <li>
+                <a href="https://www.tourismthailand.org" target="_blank" rel="noopener"
+                  >Tourism Authority of Thailand</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.chiangmaicitylife.com/citynews/general/entrance-fees-required-at-doi-suthep-pui-starting-october-2025/"
+                  target="_blank"
+                  rel="noopener"
+                  >Chiang Mai City Life: Doi Suthep–Pui park fees from October 2025</a
+                >
+              </li>
+            </ul>
+          </section>
+        </div>
       </div>
-
-      <section id="etiquette">
-        <h2>Etiquette</h2>
-        <ul>
-          <li>
-            Take off your shoes before the inner terrace, and walk around the chedi clockwise.
-          </li>
-          <li>
-            Women must not touch monks or hand things to them directly. If you want to give
-            something, place it on a cloth for the monk to pick up.
-          </li>
-          <li>Sit with your feet tucked away from the Buddha images inside the halls.</li>
-          <li>Keep quiet during chanting, and don&#39;t use flash in the shrine halls.</li>
-        </ul>
-        <p class="checklist-link">
-          <a href="../../checklists/buddhist-etiquette/"
-            >Print our Buddhist temple etiquette checklist</a
-          >
-        </p>
-      </section>
-      <section id="what-to-see">
-        <h2>What to see</h2>
-        <h3>The naga staircase</h3>
-        <p>
-          Two long serpents with glittering scales form the handrails of the main stair. Climbing it
-          is part of the pilgrimage.
-        </p>
-        <h3>The golden chedi</h3>
-        <p>
-          In the inner court, the gilded chedi holds the relic. Pilgrims walk around it with
-          flowers, candles and incense.
-        </p>
-        <h3>The viewpoint</h3>
-        <p>
-          From the terrace on the east side you can see Chiang Mai spread out below, and on clear
-          days the mountains beyond.
-        </p>
-      </section>
-      <section id="nearby">
-        <h2>Nearby sites</h2>
-        <ul>
-          <li>
-            <a href="../wat-chedi-luang/">Wat Chedi Luang</a>: The great ruined chedi in the heart
-            of Chiang Mai&#39;s old city, which once held the Emerald Buddha. Come for the chedi,
-            the city pillar shrine and a chat with the monks.
-          </li>
-          <li><a href="../../destinations/chiang-mai/">All sites around Chiang Mai</a></li>
-        </ul>
-      </section>
-      <section id="tours">
-        <h2>Tours and guides</h2>
-        <p>
-          We're still choosing which tours and guides to recommend here. Until then, you can hire a
-          licensed local guide: ask to see their guide licence before you agree a price.
-        </p>
-      </section>
-      <section id="faq">
-        <h2>Frequently asked questions</h2>
-        <h3>How many steps are there at Doi Suthep?</h3>
-        <p>
-          About 300. Sources give 306 or 309. There is a lift alongside if you&#39;d rather not
-          climb.
-        </p>
-        <h3>Is the Monk&#39;s Trail to Doi Suthep hard?</h3>
-        <p>
-          It&#39;s a steep forest path of a few kilometres, with Wat Pha Lat about halfway. Wear
-          good shoes, carry water and start early. The national park may charge a fee on some trails
-          since October 2025.
-        </p>
-        <h3>Can I visit Doi Suthep and Wat Chedi Luang on the same day?</h3>
-        <p>
-          Yes. Go up the mountain early, return to the city for lunch, and visit Wat Chedi Luang in
-          the afternoon.
-        </p>
-      </section>
-      <section id="sources" class="sources">
-        <h2>Sources</h2>
-        <ul>
-          <li>
-            <a href="https://www.tourismthailand.org" target="_blank" rel="noopener"
-              >Tourism Authority of Thailand</a
-            >
-          </li>
-          <li>
-            <a
-              href="https://www.chiangmaicitylife.com/citynews/general/entrance-fees-required-at-doi-suthep-pui-starting-october-2025/"
-              target="_blank"
-              rel="noopener"
-              >Chiang Mai City Life: Doi Suthep–Pui park fees from October 2025</a
-            >
-          </li>
-        </ul>
-      </section>
     </main>
     <aside class="signup" aria-labelledby="signup-title" hidden>
       <h2 id="signup-title">Get the temple etiquette checklist and new guides</h2>
@@ -426,9 +470,23 @@
     <script src="../../signup.js"></script>
 
     <footer class="site-footer">
-      <a href="../../privacy.html">Privacy</a>
-      <a href="../../terms.html">Terms</a>
-      <a href="../../disclosure.html">Affiliate disclosure</a>
+      <p class="footer-brand">
+        <svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <path
+            d="M2 6.5h28M6 12.5h20M9.5 8v21M22.5 8v21"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3"
+          /></svg
+        ><span>Threshold: practical, respectful guides to sacred sites.</span>
+      </p>
+      <ul class="footer-links">
+        <li><a href="../../about_us.html">About</a></li>
+        <li><a href="../../contact_us.html">Contact</a></li>
+        <li><a href="../../privacy.html">Privacy</a></li>
+        <li><a href="../../terms.html">Terms</a></li>
+        <li><a href="../../disclosure.html">Affiliate disclosure</a></li>
+      </ul>
     </footer>
   </body>
 </html>

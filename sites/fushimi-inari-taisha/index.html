@@ -13,6 +13,20 @@
       rel="canonical"
       href="https://techearthshaker.github.io/Travel-Recommendation/sites/fushimi-inari-taisha/"
     />
+    <link
+      rel="preload"
+      href="../../fonts/alegreya-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="../../fonts/alegreya-sans-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <link rel="stylesheet" href="../../travel_recommendation.css" />
 
     <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
@@ -95,17 +109,26 @@
     </script>
   </head>
   <body class="guide-page">
-    <nav class="navbar" aria-label="Main">
-      <div class="logo">
-        <img src="../../logo.png" alt="" />
-        <span>Threshold</span>
-      </div>
-      <ul class="nav-links">
-        <li><a href="../../index.html">Home</a></li>
-        <li><a href="../../about_us.html">About Us</a></li>
-        <li><a href="../../contact_us.html">Contact Us</a></li>
-      </ul>
-    </nav>
+    <header class="site-header">
+      <nav class="navbar" aria-label="Main">
+        <a class="brand" href="../../index.html"
+          ><svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+            <path
+              d="M2 6.5h28M6 12.5h20M9.5 8v21M22.5 8v21"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="3"
+            /></svg
+          ><span>Threshold</span></a
+        >
+        <ul class="nav-links">
+          <li><a href="../../index.html#destinations">Destinations</a></li>
+          <li><a href="../../index.html#etiquette">Etiquette</a></li>
+          <li><a href="../../about_us.html">About</a></li>
+          <li><a href="../../contact_us.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
     <p class="draft-banner" role="note">
       <strong>Draft.</strong> This page has not been fact-checked yet. Confirm hours, prices and
       rules with the official sources before you travel.
@@ -119,7 +142,7 @@
         </ol>
       </nav>
       <header class="guide-header">
-        <p class="guide-kicker">Shinto · Shinto shrine</p>
+        <p class="guide-kicker">Shinto shrine in Kyoto, Japan</p>
         <h1>Fushimi Inari Taisha</h1>
         <p class="guide-summary">
           The head shrine of Inari, the kami of rice and prosperity, famous for thousands of
@@ -165,227 +188,248 @@
           >
         </figcaption>
       </figure>
-      <nav class="toc" aria-label="On this page">
-        <ul>
-          <li><a href="#overview">Overview</a></li>
-          <li><a href="#hours">Opening hours</a></li>
-          <li><a href="#ticket-price">Tickets</a></li>
-          <li><a href="#dress-code">Dress code</a></li>
-          <li><a href="#best-time">Best time to visit</a></li>
-          <li><a href="#time-needed">How long to spend</a></li>
-          <li><a href="#getting-there">Getting there</a></li>
-          <li><a href="#accessibility">Accessibility</a></li>
-          <li><a href="#etiquette">Etiquette</a></li>
-          <li><a href="#what-to-see">What to see</a></li>
-          <li><a href="#nearby">Nearby</a></li>
-          <li><a href="#tours">Tours</a></li>
-          <li><a href="#faq">FAQ</a></li>
-        </ul>
-      </nav>
-      <section id="overview">
-        <h2>Overview</h2>
-        <p>
-          Fushimi Inari Taisha is the head shrine of Inari, the kami of rice, harvests and business
-          success. Its history goes back to 711, and tens of thousands of Inari shrines across Japan
-          trace their origins here.
-        </p>
-        <p>
-          The shrine is famous for its tunnels of vermilion torii gates, which climb the wooded
-          slopes of Mount Inari. Each gate was given by a person or company, often in thanks for
-          success in business; the donor&#39;s name is written on the back.
-        </p>
-        <p>
-          Stone foxes guard the shrine: they are Inari&#39;s messengers, often shown with a key to
-          the rice granary in their mouths. This is a working shrine with daily worship, and the
-          paths up the mountain pass many smaller shrines where people pray.
-        </p>
-      </section>
+      <div class="guide-body">
+        <nav class="toc" aria-labelledby="toc-title">
+          <h2 id="toc-title">On this page</h2>
+          <ul>
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#plan">Plan your visit</a></li>
+            <li><a href="#etiquette">Etiquette</a></li>
+            <li><a href="#what-to-see">What to see</a></li>
+            <li><a href="#nearby">Nearby</a></li>
+            <li><a href="#tours">Tours</a></li>
+            <li><a href="#faq">Questions</a></li>
+          </ul>
+        </nav>
+        <div class="guide-main">
+          <section id="overview">
+            <h2>Overview</h2>
+            <p>
+              Fushimi Inari Taisha is the head shrine of Inari, the kami of rice, harvests and
+              business success. Its history goes back to 711, and tens of thousands of Inari shrines
+              across Japan trace their origins here.
+            </p>
+            <p>
+              The shrine is famous for its tunnels of vermilion torii gates, which climb the wooded
+              slopes of Mount Inari. Each gate was given by a person or company, often in thanks for
+              success in business; the donor&#39;s name is written on the back.
+            </p>
+            <p>
+              Stone foxes guard the shrine: they are Inari&#39;s messengers, often shown with a key
+              to the rice granary in their mouths. This is a working shrine with daily worship, and
+              the paths up the mountain pass many smaller shrines where people pray.
+            </p>
+          </section>
 
-      <div class="fact-grid">
-        <section class="fact" id="hours">
-          <h2>Opening hours</h2>
-          <p>
-            The grounds and mountain paths are open 24 hours a day. The prayer hall, amulet counters
-            and goshuin office keep daytime hours, roughly 8:00 to 16:30.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://inari.jp/en/" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
+          <section id="plan" class="essentials" aria-labelledby="plan-title">
+            <h2 id="plan-title">Plan your visit</h2>
+            <div class="fact-grid">
+              <section class="fact" id="hours">
+                <h3>Opening hours</h3>
+                <div class="fact-body">
+                  <p>
+                    The grounds and mountain paths are open 24 hours a day. The prayer hall, amulet
+                    counters and goshuin office keep daytime hours, roughly 8:00 to 16:30.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://inari.jp/en/" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
 
-        <section class="fact" id="ticket-price">
-          <h2>Tickets</h2>
-          <p>
-            <strong>Free.</strong> There is no entry fee. Offerings, amulets and goshuin seals are
-            paid for separately.
-            <a href="../../destinations/kyoto/#ticket-price">Compare Kyoto tickets</a>.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://inari.jp/en/" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="dress-code">
-          <h2>Dress code</h2>
-          <p>
-            No dress code, but dress neatly and wear good walking shoes if you plan to climb: the
-            paths are long, with many stone steps.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://inari.jp/en/" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
+              <section class="fact" id="ticket-price">
+                <h3>Tickets</h3>
+                <div class="fact-body">
+                  <p>
+                    <strong>Free.</strong> There is no entry fee. Offerings, amulets and goshuin
+                    seals are paid for separately.
+                    <a href="../../destinations/kyoto/#ticket-price">Compare Kyoto tickets</a>.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://inari.jp/en/" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="dress-code">
+                <h3>Dress code</h3>
+                <div class="fact-body">
+                  <p>
+                    No dress code, but dress neatly and wear good walking shoes if you plan to
+                    climb: the paths are long, with many stone steps.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://inari.jp/en/" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
 
-        <section class="fact" id="best-time">
-          <h2>Best time to visit</h2>
-          <p>
-            Early morning, before about 8:00, or in the evening, when the lower gates are far less
-            crowded. The busiest time of year is the New Year (hatsumōde), when it is one of the
-            most visited shrines in Japan.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://kyoto.travel/en/" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="time-needed">
-          <h2>How long to spend</h2>
-          <p>
-            An hour for the main shrine and the first gates (Senbon Torii). The round walk to the
-            summit of Mount Inari takes about 2 to 3 hours.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://inari.jp/en/" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="getting-there">
-          <h2>Getting there</h2>
-          <p>
-            JR Inari Station, two stops from Kyoto Station on the JR Nara Line, is right in front of
-            the main gate. Fushimi-Inari Station on the Keihan Line is a 5-minute walk.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://inari.jp/en/" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
-        <section class="fact" id="accessibility">
-          <h2>Accessibility</h2>
-          <p>
-            The main shrine buildings are on fairly level ground. The torii paths are steep and
-            stepped, with no step-free route up the mountain.
-          </p>
-          <p class="fact-meta fact-unverified">
-            Not yet verified. Check locally before you go ·
-            <a href="https://inari.jp/en/" target="_blank" rel="noopener"
-              >Official source to check</a
-            >
-          </p>
-        </section>
+              <section class="fact" id="best-time">
+                <h3>Best time to visit</h3>
+                <div class="fact-body">
+                  <p>
+                    Early morning, before about 8:00, or in the evening, when the lower gates are
+                    far less crowded. The busiest time of year is the New Year (hatsumōde), when it
+                    is one of the most visited shrines in Japan.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://kyoto.travel/en/" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="time-needed">
+                <h3>How long to spend</h3>
+                <div class="fact-body">
+                  <p>
+                    An hour for the main shrine and the first gates (Senbon Torii). The round walk
+                    to the summit of Mount Inari takes about 2 to 3 hours.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://inari.jp/en/" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="getting-there">
+                <h3>Getting there</h3>
+                <div class="fact-body">
+                  <p>
+                    JR Inari Station, two stops from Kyoto Station on the JR Nara Line, is right in
+                    front of the main gate. Fushimi-Inari Station on the Keihan Line is a 5-minute
+                    walk.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://inari.jp/en/" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+              <section class="fact" id="accessibility">
+                <h3>Accessibility</h3>
+                <div class="fact-body">
+                  <p>
+                    The main shrine buildings are on fairly level ground. The torii paths are steep
+                    and stepped, with no step-free route up the mountain.
+                  </p>
+                  <p class="fact-meta fact-unverified">
+                    Not yet verified: check locally before you go.
+                    <a href="https://inari.jp/en/" target="_blank" rel="noopener"
+                      >Official source</a
+                    >
+                  </p>
+                </div>
+              </section>
+            </div>
+          </section>
+
+          <section id="etiquette">
+            <h2>Etiquette</h2>
+            <ul>
+              <li>
+                Bow at the great torii before you enter, and rinse your hands at the water basin.
+              </li>
+              <li>Pray at the main hall with two bows, two claps and one bow.</li>
+              <li>
+                Keep to the side of the torii paths so others can pass, and don&#39;t block them for
+                long photo sessions.
+              </li>
+              <li>
+                Don&#39;t write on, hang from or lean against the torii: each one is an offering.
+              </li>
+            </ul>
+            <p class="checklist-link">
+              <a href="../../checklists/japan-shrine-temple-etiquette/"
+                >Print our Japanese shrine and temple etiquette checklist</a
+              >
+            </p>
+          </section>
+          <section id="what-to-see">
+            <h2>What to see</h2>
+            <h3>The main shrine</h3>
+            <p>
+              The great Rōmon gate and the main hall (honden) stand at the foot of the mountain.
+              Watch people pray and buy fox-shaped ema (wooden prayer plaques).
+            </p>
+            <h3>Senbon Torii</h3>
+            <p>
+              The famous &#39;thousand torii&#39;: two parallel tunnels of gates just behind the
+              main hall. Beyond them, the Okusha shrine has a pair of &#39;omokaru&#39; stones: lift
+              one and see if it feels lighter than you expected.
+            </p>
+            <h3>The Yotsutsuji crossing</h3>
+            <p>
+              About halfway up, a crossroads with a wide view over Kyoto. Many people turn back
+              here; the loop to the summit is quieter.
+            </p>
+          </section>
+          <section id="nearby">
+            <h2>Nearby sites</h2>
+            <ul>
+              <li>
+                <a href="../kiyomizu-dera/">Kiyomizu-dera</a>: A hillside temple to Kannon, the
+                bodhisattva of compassion, with a great wooden stage built out over the trees.
+                Kyoto&#39;s most famous view, and one of its busiest temples.
+              </li>
+              <li><a href="../../destinations/kyoto/">All sites around Kyoto</a></li>
+            </ul>
+          </section>
+          <section id="tours">
+            <h2>Tours and guides</h2>
+            <p>
+              We're still choosing which tours and guides to recommend here. Until then, you can
+              hire a licensed local guide: ask to see their guide licence before you agree a price.
+            </p>
+          </section>
+          <section id="faq">
+            <h2>Frequently asked questions</h2>
+            <h3>Is Fushimi Inari open at night?</h3>
+            <p>
+              Yes. The grounds and torii paths are open 24 hours, and the lower paths are lit. Take
+              a torch for the upper mountain, and go with others.
+            </p>
+            <h3>How long does it take to hike Fushimi Inari?</h3>
+            <p>
+              About 2 to 3 hours to the summit and back. Most visitors walk to the Yotsutsuji
+              crossing, about 30 to 45 minutes up, and return.
+            </p>
+            <h3>Is Fushimi Inari a shrine or a temple?</h3>
+            <p>
+              A Shinto shrine. Pray with two bows, two claps and one bow, rather than the quiet
+              prayer used at Buddhist temples.
+            </p>
+          </section>
+          <section id="sources" class="sources">
+            <h2>Sources</h2>
+            <ul>
+              <li>
+                <a href="https://inari.jp/en/" target="_blank" rel="noopener"
+                  >Fushimi Inari Taisha (official site)</a
+                >
+              </li>
+              <li>
+                <a href="https://kyoto.travel/en/" target="_blank" rel="noopener"
+                  >Kyoto City Official Travel Guide</a
+                >
+              </li>
+            </ul>
+          </section>
+        </div>
       </div>
-
-      <section id="etiquette">
-        <h2>Etiquette</h2>
-        <ul>
-          <li>Bow at the great torii before you enter, and rinse your hands at the water basin.</li>
-          <li>Pray at the main hall with two bows, two claps and one bow.</li>
-          <li>
-            Keep to the side of the torii paths so others can pass, and don&#39;t block them for
-            long photo sessions.
-          </li>
-          <li>Don&#39;t write on, hang from or lean against the torii: each one is an offering.</li>
-        </ul>
-        <p class="checklist-link">
-          <a href="../../checklists/japan-shrine-temple-etiquette/"
-            >Print our Japanese shrine and temple etiquette checklist</a
-          >
-        </p>
-      </section>
-      <section id="what-to-see">
-        <h2>What to see</h2>
-        <h3>The main shrine</h3>
-        <p>
-          The great Rōmon gate and the main hall (honden) stand at the foot of the mountain. Watch
-          people pray and buy fox-shaped ema (wooden prayer plaques).
-        </p>
-        <h3>Senbon Torii</h3>
-        <p>
-          The famous &#39;thousand torii&#39;: two parallel tunnels of gates just behind the main
-          hall. Beyond them, the Okusha shrine has a pair of &#39;omokaru&#39; stones: lift one and
-          see if it feels lighter than you expected.
-        </p>
-        <h3>The Yotsutsuji crossing</h3>
-        <p>
-          About halfway up, a crossroads with a wide view over Kyoto. Many people turn back here;
-          the loop to the summit is quieter.
-        </p>
-      </section>
-      <section id="nearby">
-        <h2>Nearby sites</h2>
-        <ul>
-          <li>
-            <a href="../kiyomizu-dera/">Kiyomizu-dera</a>: A hillside temple to Kannon, the
-            bodhisattva of compassion, with a great wooden stage built out over the trees.
-            Kyoto&#39;s most famous view, and one of its busiest temples.
-          </li>
-          <li><a href="../../destinations/kyoto/">All sites around Kyoto</a></li>
-        </ul>
-      </section>
-      <section id="tours">
-        <h2>Tours and guides</h2>
-        <p>
-          We're still choosing which tours and guides to recommend here. Until then, you can hire a
-          licensed local guide: ask to see their guide licence before you agree a price.
-        </p>
-      </section>
-      <section id="faq">
-        <h2>Frequently asked questions</h2>
-        <h3>Is Fushimi Inari open at night?</h3>
-        <p>
-          Yes. The grounds and torii paths are open 24 hours, and the lower paths are lit. Take a
-          torch for the upper mountain, and go with others.
-        </p>
-        <h3>How long does it take to hike Fushimi Inari?</h3>
-        <p>
-          About 2 to 3 hours to the summit and back. Most visitors walk to the Yotsutsuji crossing,
-          about 30 to 45 minutes up, and return.
-        </p>
-        <h3>Is Fushimi Inari a shrine or a temple?</h3>
-        <p>
-          A Shinto shrine. Pray with two bows, two claps and one bow, rather than the quiet prayer
-          used at Buddhist temples.
-        </p>
-      </section>
-      <section id="sources" class="sources">
-        <h2>Sources</h2>
-        <ul>
-          <li>
-            <a href="https://inari.jp/en/" target="_blank" rel="noopener"
-              >Fushimi Inari Taisha (official site)</a
-            >
-          </li>
-          <li>
-            <a href="https://kyoto.travel/en/" target="_blank" rel="noopener"
-              >Kyoto City Official Travel Guide</a
-            >
-          </li>
-        </ul>
-      </section>
     </main>
     <aside class="signup" aria-labelledby="signup-title" hidden>
       <h2 id="signup-title">Get the temple etiquette checklist and new guides</h2>
@@ -418,9 +462,23 @@
     <script src="../../signup.js"></script>
 
     <footer class="site-footer">
-      <a href="../../privacy.html">Privacy</a>
-      <a href="../../terms.html">Terms</a>
-      <a href="../../disclosure.html">Affiliate disclosure</a>
+      <p class="footer-brand">
+        <svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <path
+            d="M2 6.5h28M6 12.5h20M9.5 8v21M22.5 8v21"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3"
+          /></svg
+        ><span>Threshold: practical, respectful guides to sacred sites.</span>
+      </p>
+      <ul class="footer-links">
+        <li><a href="../../about_us.html">About</a></li>
+        <li><a href="../../contact_us.html">Contact</a></li>
+        <li><a href="../../privacy.html">Privacy</a></li>
+        <li><a href="../../terms.html">Terms</a></li>
+        <li><a href="../../disclosure.html">Affiliate disclosure</a></li>
+      </ul>
     </footer>
   </body>
 </html>
