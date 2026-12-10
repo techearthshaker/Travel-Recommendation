@@ -1,0 +1,126 @@
+{
+  "slug": "wat-chaiwatthanaram",
+  "name": "Wat Chaiwatthanaram",
+  "altNames": ["Wat Chai Watthanaram", "วัดไชยวัฒนาราม"],
+  "destination": "ayutthaya",
+  "tradition": "buddhist",
+  "siteType": "ruin",
+  "siteTypeLabel": "Temple ruins",
+  "unesco": true,
+  "geo": {
+    "lat": 14.343,
+    "lng": 100.5419
+  },
+  "status": "draft",
+  "keywords": ["Ayutthaya", "prang", "Khmer style", "sunset", "Chao Phraya", "ruins", "UNESCO"],
+  "summary": "A great Khmer-style prang and its ring of towers on the west bank of the Chao Phraya, built by King Prasat Thong. Ayutthaya's most beautiful ruin at sunset.",
+  "image": {
+    "src": "images/wat-chaiwatthanaram.jpg",
+    "alt": "The central prang of Wat Chaiwatthanaram and the smaller towers around it, floodlit gold against a dark blue evening sky",
+    "credit": "JJ Harrison",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wat_Chai_Watthanaram_-_Ayutthaya.jpg",
+    "width": 1280,
+    "height": 853
+  },
+  "overview": [
+    "King Prasat Thong began Wat Chaiwatthanaram in 1630, on the site of his mother's house. Its plan copies the Khmer temple-mountain: a tall central prang stands for Mount Meru, the centre of the Buddhist universe, surrounded by four smaller prangs and a ring of eight chapel-towers.",
+    "The temple was used for royal ceremonies and cremations. It was damaged in 1767 and abandoned, then restored by the Fine Arts Department in the late 20th century.",
+    "Rows of Buddha images, most of them headless, line the gallery around the central terrace. Some visitors come in hired Ayutthaya-period costume for photos; keep it respectful."
+  ],
+  "facts": {
+    "hours": {
+      "text": "About 8:00 to 18:00 every day. Sources disagree on the closing time, which matters for sunset; some give 17:00 or 18:30. Check locally.",
+      "source": "https://www.finearts.go.th",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "ticket_price": {
+      "text": "Paid at the gate. Recent listings give **80 baht** for foreign visitors after the Fine Arts Department's May 2025 fee change; older ones give 50 baht. Check whether the combined ticket covers this temple. [Compare Ayutthaya tickets](../../destinations/ayutthaya/#ticket-price).",
+      "source": "https://www.finearts.go.th",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "dress_code": {
+      "text": "Cover shoulders and knees. If you hire a traditional costume nearby, it should also cover shoulders and knees.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "best_time": {
+      "text": "Late afternoon, for the sunset behind the prangs. The temple is lit up after dark and can be seen from the river; evening boat tours pass it.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "time_needed": {
+      "short": "1 hour",
+      "text": "About an hour.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "getting_there": {
+      "text": "On the west bank of the Chao Phraya, off the old city island, about 2 km south-west of Wat Phra Si Sanphet. Cycle over the bridge or take a tuk-tuk. Agree the fare first, and the waiting time if you want a ride back after sunset.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "accessibility": {
+      "text": "The approach and gallery are flat. The central terrace and prangs are closed to climbing.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    }
+  },
+  "etiquette": [
+    "Don't climb the prangs or sit on the Buddha images, including the headless ones.",
+    "If you hire a costume for photos, be quiet and don't block other visitors.",
+    "Cover shoulders and knees.",
+    "At sunset, keep drones out of the sky unless you have permission: they are restricted at historical sites."
+  ],
+  "whatToSee": [
+    {
+      "title": "The central prang",
+      "text": "The 35-metre central tower, the symbolic Mount Meru, is the focus of the temple. Walk all the way round it."
+    },
+    {
+      "title": "The gallery of Buddha images",
+      "text": "Seated Buddha images, most of them damaged, line the cloister around the terrace. Traces of lacquer and gold survive on a few."
+    },
+    {
+      "title": "The river view",
+      "text": "From the riverbank by the entrance you can see the whole temple. At night it is lit up."
+    }
+  ],
+  "nearby": ["wat-phra-si-sanphet", "wat-mahathat-ayutthaya"],
+  "faq": [
+    {
+      "q": "Is Wat Chaiwatthanaram open for sunset?",
+      "a": "Usually until about 18:00, which covers sunset for much of the year. Sources disagree, so check locally. You can also see it lit up from the river after dark."
+    },
+    {
+      "q": "Why does Wat Chaiwatthanaram look like Angkor?",
+      "a": "King Prasat Thong built it in a Khmer style, with a central prang for Mount Meru surrounded by smaller towers. It is often linked to Ayutthaya's campaigns against Cambodia."
+    },
+    {
+      "q": "Can I wear a traditional Thai costume to visit?",
+      "a": "Yes. Costume hire shops near the temple are popular with Thai and foreign visitors. Choose a modest outfit and be considerate when taking photos."
+    }
+  ],
+  "sources": [
+    {
+      "name": "UNESCO World Heritage Centre: Historic City of Ayutthaya",
+      "url": "https://whc.unesco.org/en/list/576"
+    },
+    {
+      "name": "Fine Arts Department of Thailand",
+      "url": "https://www.finearts.go.th"
+    },
+    {
+      "name": "Tourism Authority of Thailand",
+      "url": "https://www.tourismthailand.org"
+    }
+  ]
+}

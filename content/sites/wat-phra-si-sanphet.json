@@ -1,0 +1,126 @@
+{
+  "slug": "wat-phra-si-sanphet",
+  "name": "Wat Phra Si Sanphet",
+  "altNames": ["Wat Phra Sri Sanphet", "วัดพระศรีสรรเพชญ์"],
+  "destination": "ayutthaya",
+  "tradition": "buddhist",
+  "siteType": "ruin",
+  "siteTypeLabel": "Royal temple ruins",
+  "unesco": true,
+  "geo": {
+    "lat": 14.3559,
+    "lng": 100.5585
+  },
+  "status": "draft",
+  "keywords": ["Ayutthaya", "three chedis", "royal temple", "Grand Palace", "ruins", "UNESCO"],
+  "summary": "The royal temple of the old Ayutthaya palace, famous for its row of three great bell-shaped chedis. The most photographed ruin in Ayutthaya and the best place to start.",
+  "image": {
+    "src": "images/wat-phra-si-sanphet.jpg",
+    "alt": "Three tall grey bell-shaped chedis standing in a row on a brick terrace",
+    "credit": "Supanut Arunoprayote",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Three_Chedi(s)_of_Wat_Phra_Si_Sanphet.jpg",
+    "width": 1280,
+    "height": 853
+  },
+  "overview": [
+    "Wat Phra Si Sanphet stood inside the grounds of the royal palace of Ayutthaya, the Siamese capital for more than four hundred years. Like Wat Phra Kaew in Bangkok today, it had no resident monks: it was the king's own temple, used for royal ceremonies.",
+    "Its three chedis were built in the late 15th and early 16th centuries to hold the ashes of kings. The temple once also housed a standing Buddha about 16 metres tall, covered in gold, which was melted down when the Burmese army sacked the city in 1767.",
+    "The chedis were restored in the 20th century and are now the emblem of the Historic City of Ayutthaya, a UNESCO World Heritage Site. Although the temple is a ruin, many Thai visitors come to pay respect, so treat the Buddha images and chedis as sacred."
+  ],
+  "facts": {
+    "hours": {
+      "text": "About 8:00 to 18:00 every day. Some sources say ticket sales stop at about 17:00.",
+      "source": "https://www.finearts.go.th",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "ticket_price": {
+      "text": "Foreign visitors pay at the gate. Thailand's Fine Arts Department revised historical-site fees in May 2025, and sources disagree on the new price: recent listings give **80 baht**, older ones 50 baht. A combined ticket for the main temples is also sold. Thai citizens pay much less. [Compare Ayutthaya tickets](../../destinations/ayutthaya/#ticket-price).",
+      "source": "https://www.finearts.go.th",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "dress_code": {
+      "text": "Cover shoulders and knees, as at any Thai temple. The ruins are open-air, but the temple is still sacred and modest dress is expected.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "best_time": {
+      "text": "At opening time, before the heat and the day-trip coaches from Bangkok. November to February is cooler and dry. There is very little shade.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "time_needed": {
+      "short": "45 minutes",
+      "text": "About 45 minutes, or an hour with Wihan Phra Mongkhon Bophit next door.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "getting_there": {
+      "text": "The temple is in the middle of the old city island, a short bicycle or tuk-tuk ride from Ayutthaya railway station across the river. Wihan Phra Mongkhon Bophit is next door and Wat Mahathat is about 1 km to the east.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "accessibility": {
+      "text": "The grounds are flat, with grass and brick paths that can be uneven. The chedis' stairs are steep and closed to climbing.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    }
+  },
+  "etiquette": [
+    "Don't climb on the chedis, walls or Buddha images, even where they're broken.",
+    "Headless and damaged Buddha images are still sacred: don't pose with them or touch their heads.",
+    "Cover shoulders and knees, even though the site is open-air.",
+    "Keep your voice down near people praying or leaving offerings."
+  ],
+  "whatToSee": [
+    {
+      "title": "The three chedis",
+      "text": "The great bell-shaped chedis stand in a row on a raised terrace, each with a small shrine facing east. They are the classic view of Ayutthaya."
+    },
+    {
+      "title": "The old palace grounds",
+      "text": "North of the temple are the low brick foundations of the royal palace. Little survives above ground, but you can trace the walls and halls."
+    },
+    {
+      "title": "Wihan Phra Mongkhon Bophit",
+      "text": "Next door, a rebuilt hall houses one of the largest bronze Buddha images in Thailand. It's a working temple: entry is free, and shoes come off at the door."
+    }
+  ],
+  "nearby": ["wat-mahathat-ayutthaya", "wat-chaiwatthanaram"],
+  "faq": [
+    {
+      "q": "Who is buried in the chedis of Wat Phra Si Sanphet?",
+      "a": "The chedis hold the ashes of Ayutthayan kings. They are usually said to be King Borommatrailokanat and his two sons, though sources differ on the details."
+    },
+    {
+      "q": "Is there a combined ticket for Ayutthaya's temples?",
+      "a": "Yes. A combined ticket covers the main temples in the historical park, and is worth it if you plan to see three or more. Wat Chaiwatthanaram is sometimes not included, so check at the counter."
+    },
+    {
+      "q": "Can I see Wat Phra Si Sanphet at night?",
+      "a": "Some Ayutthaya temples are lit up after dark and can be seen from outside. Check locally which are open in the evening: hours change with the season and with events."
+    }
+  ],
+  "sources": [
+    {
+      "name": "UNESCO World Heritage Centre: Historic City of Ayutthaya",
+      "url": "https://whc.unesco.org/en/list/576"
+    },
+    {
+      "name": "Fine Arts Department of Thailand",
+      "url": "https://www.finearts.go.th"
+    },
+    {
+      "name": "Tourism Authority of Thailand",
+      "url": "https://www.tourismthailand.org"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "slug": "wat-chedi-luang",
+  "name": "Wat Chedi Luang",
+  "altNames": ["Wat Chedi Luang Worawihan", "วัดเจดีย์หลวง"],
+  "destination": "chiang-mai",
+  "tradition": "buddhist",
+  "siteType": "temple",
+  "siteTypeLabel": "Temple",
+  "unesco": false,
+  "geo": {
+    "lat": 18.787,
+    "lng": 98.9866
+  },
+  "status": "draft",
+  "keywords": [
+    "Chiang Mai",
+    "old city",
+    "great chedi",
+    "Emerald Buddha",
+    "city pillar",
+    "monk chat",
+    "Lanna"
+  ],
+  "summary": "The great ruined chedi in the heart of Chiang Mai's old city, which once held the Emerald Buddha. Come for the chedi, the city pillar shrine and a chat with the monks.",
+  "image": {
+    "src": "images/wat-chedi-luang.jpg",
+    "alt": "The massive brick chedi of Wat Chedi Luang, its top broken off, with a naga stairway leading up its side",
+    "credit": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wat_Chedi_Luang,_Stupa,_Chiang_Mai,_Thailand.jpg",
+    "width": 1280,
+    "height": 853
+  },
+  "overview": [
+    "King Saen Muang Ma began the great chedi in about 1391 to hold his father's ashes, and later Lanna kings enlarged it. When it was finished in the 15th century it was the tallest building in Chiang Mai, perhaps more than 80 metres high.",
+    "From 1468 the chedi's eastern niche held the Emerald Buddha, the image now in Bangkok's Wat Phra Kaew. In 1545 an earthquake brought down the top of the chedi, and a few years later the image was taken to Laos.",
+    "The chedi was partly restored in the 1990s. The temple is still an active monastery and a Buddhist university, and the grounds also hold the city pillar, Sao Inthakhin, the guardian of Chiang Mai."
+  ],
+  "facts": {
+    "hours": {
+      "text": "The grounds are open from early morning into the evening. Ticketed hours for visitors are usually given as about 8:00 to 17:00 or 18:00; sources disagree.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "ticket_price": {
+      "text": "**50 baht** for foreign adults, according to most recent sources; some give 40 baht. Children pay less, and Thai citizens enter free. Cash only. [Compare Chiang Mai tickets](../../destinations/chiang-mai/#ticket-price).",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "dress_code": {
+      "text": "Cover shoulders and knees; sarongs can be borrowed at the entrance. Take off your shoes before entering the halls.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "best_time": {
+      "text": "Early morning or late afternoon, when it's cooler. Monk chat sessions are usually held in the afternoon. In the evening the chedi is lit up.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "time_needed": {
+      "short": "1 hour",
+      "text": "About an hour, or longer if you join a monk chat.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "getting_there": {
+      "text": "In the middle of the old city, on Phra Pokklao Road, about ten minutes' walk from Tha Phae Gate. Wat Phra Singh is a short walk to the west.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "accessibility": {
+      "text": "The grounds are flat and paved. The chedi's stairs are closed to visitors. The main hall has a few steps at the entrance.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    }
+  },
+  "etiquette": [
+    "Women are traditionally not allowed into the city pillar shrine, and signs at the door say so. Please respect the rule.",
+    "Women must not touch monks or hand things to them directly. During monk chat, sit a little apart.",
+    "Don't climb the chedi's stairs or sit on the elephant statues.",
+    "Take off your shoes and hat before entering the halls, and point your feet away from the Buddha images."
+  ],
+  "whatToSee": [
+    {
+      "title": "The great chedi",
+      "text": "Walk around the ruined chedi to see the elephant sculptures on its base, the naga stairways and the niche where the Emerald Buddha once sat."
+    },
+    {
+      "title": "The city pillar shrine",
+      "text": "Sao Inthakhin, the guardian pillar of Chiang Mai, stands in a small shrine near the main entrance. Each year, around late May or June, the city holds a festival in its honour."
+    },
+    {
+      "title": "Monk chat",
+      "text": "Young monks studying at the temple's university practise English with visitors at tables in the grounds. Ask about daily life, meditation or Buddhism."
+    }
+  ],
+  "nearby": ["wat-phra-that-doi-suthep"],
+  "faq": [
+    {
+      "q": "Is the Emerald Buddha at Wat Chedi Luang?",
+      "a": "No. It was kept here from 1468 until the mid-16th century and is now in Wat Phra Kaew in Bangkok. A jade copy sits in the chedi's eastern niche."
+    },
+    {
+      "q": "Can women enter the city pillar shrine?",
+      "a": "No. By local tradition only men may enter the Inthakhin shrine. Women can pay their respects from outside."
+    },
+    {
+      "q": "When is monk chat at Wat Chedi Luang?",
+      "a": "Usually on weekday afternoons, at tables in the grounds. Times change, so ask at the temple."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Tourism Authority of Thailand",
+      "url": "https://www.tourismthailand.org"
+    }
+  ]
+}

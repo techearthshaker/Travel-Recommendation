@@ -1,0 +1,108 @@
+{
+  "slug": "chiang-mai",
+  "name": "Chiang Mai",
+  "title": "Visiting Chiang Mai's temples",
+  "country": "Thailand",
+  "countryCode": "TH",
+  "kicker": "Thailand · Planning guide",
+  "status": "draft",
+  "requiredFacts": ["ticket_price", "hours", "dress_code", "best_time", "getting_there"],
+  "keywords": ["Chiang Mai", "Lanna", "Thailand", "temples", "old city", "Doi Suthep", "monk chat"],
+  "summary": "How to plan a visit to the temples of Chiang Mai, the old Lanna capital: the old city and Doi Suthep, tickets, dress, monk chats and the festivals worth timing a trip around.",
+  "image": {
+    "src": "images/wat-phra-that-doi-suthep.jpg",
+    "alt": "The golden chedi of Wat Phra That Doi Suthep, with a golden ceremonial umbrella and Lanna-style halls around the terrace",
+    "credit": "Supanut Arunoprayote",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wat_Phra_That_Doi_Suthep_(I).jpg",
+    "width": 1280,
+    "height": 914
+  },
+  "overview": [
+    "Chiang Mai was founded in 1296 as the capital of Lanna, the northern Thai kingdom. More than a hundred temples stand in and around its moated old city, many in the Lanna style, with layered roofs, carved gables and teak halls.",
+    "Life here is slower than in Bangkok, and the temples are easy to visit on foot. Many run monk chats or meditation courses for visitors. Above the city, the mountain temple of Doi Suthep is the most sacred place in the north."
+  ],
+  "facts": {
+    "ticket_price": {
+      "text": [
+        "Most temples in the old city are free. The ones that charge foreign visitors include **Wat Chedi Luang, about 50 baht** and **Wat Phra That Doi Suthep, about 30 baht**, plus about 20 baht for the lift. Thai citizens enter free.",
+        "Bring cash, and leave a donation in the box at temples that don't charge."
+      ],
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "hours": {
+      "text": "Most temples are open from early morning to about 17:00 or 18:00. Doi Suthep is open from about 6:00 to 20:00.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "dress_code": {
+      "text": "Cover shoulders and knees at every temple; many lend sarongs at the gate. Take off your shoes before entering halls. Women must not touch monks, and are not allowed into some shrines, such as the city pillar shrine at Wat Chedi Luang.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "best_time": {
+      "text": "November to February is cool and dry, and includes Yi Peng, the lantern festival, at the full moon of the twelfth lunar month, usually in November. From about February to April, smoke from crop burning can bring heavy haze. Songkran, in mid-April, is celebrated with processions and water fights.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "getting_there": {
+      "text": "Chiang Mai has an international airport, about 15 minutes from the old city. From Bangkok, flights take about an hour, and the overnight train about 11 to 13 hours. In the city, walk around the old town and use red shared trucks (songthaew), tuk-tuks or ride-hailing cars for longer trips.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    }
+  },
+  "sections": [
+    {
+      "id": "one-day-plan",
+      "title": "Chiang Mai's temples in a day",
+      "paragraphs": [
+        "This route visits the mountain in the cool of the morning and the old city in the afternoon."
+      ],
+      "list": [
+        "**7:00:** Ride up to [Wat Phra That Doi Suthep](../../sites/wat-phra-that-doi-suthep/) before the crowds, and climb the naga staircase.",
+        "**10:30:** Back in the city, see Wat Phra Singh, home of the revered Phra Buddha Sihing image.",
+        "**14:00:** Walk to [Wat Chedi Luang](../../sites/wat-chedi-luang/), and join a monk chat if one is running.",
+        "**Evening:** On Sundays, the walking street market runs along Ratchadamnoen Road, past several temples that open their grounds to stalls."
+      ]
+    },
+    {
+      "id": "monk-chat",
+      "title": "Monk chats and meditation",
+      "paragraphs": [
+        "Several Chiang Mai temples invite visitors to talk with monks, who are often students practising English. Ask anything about Buddhism or monastic life, and expect questions back. Dress modestly, and women should sit a little apart and not touch the monks.",
+        "Some temples also run short meditation retreats for foreigners. They are usually free or donation-based, with rules such as silence, white clothes and no food after noon. Book ahead."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How many days do I need for Chiang Mai's temples?",
+      "a": "One day covers Doi Suthep and the main old-city temples. Two or three days let you add a monk chat, a meditation session or temples outside the city."
+    },
+    {
+      "q": "When is the Chiang Mai lantern festival?",
+      "a": "Yi Peng is at the full moon of the twelfth month of the Lanna calendar, usually in November, at the same time as Loy Krathong. Dates change every year."
+    },
+    {
+      "q": "Are Chiang Mai temples free?",
+      "a": "Most are. A few, including Wat Chedi Luang and Doi Suthep, charge foreign visitors a small fee."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Tourism Authority of Thailand",
+      "url": "https://www.tourismthailand.org"
+    },
+    {
+      "name": "Chiang Mai City Life: Doi Suthep–Pui park fees from October 2025",
+      "url": "https://www.chiangmaicitylife.com/citynews/general/entrance-fees-required-at-doi-suthep-pui-starting-october-2025/"
+    }
+  ]
+}

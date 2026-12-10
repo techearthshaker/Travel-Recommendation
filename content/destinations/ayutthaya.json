@@ -1,0 +1,120 @@
+{
+  "slug": "ayutthaya",
+  "name": "Ayutthaya",
+  "title": "Visiting the temples of Ayutthaya",
+  "country": "Thailand",
+  "countryCode": "TH",
+  "kicker": "Thailand · Planning guide",
+  "status": "draft",
+  "requiredFacts": ["ticket_price", "hours", "dress_code", "best_time", "getting_there"],
+  "keywords": [
+    "Ayutthaya",
+    "historical park",
+    "Thailand",
+    "UNESCO",
+    "ruins",
+    "day trip",
+    "Bangkok"
+  ],
+  "summary": "How to plan a day among the temple ruins of Ayutthaya, the old Siamese capital north of Bangkok: getting there, tickets, the best route and how to behave at its sacred ruins.",
+  "image": {
+    "src": "images/wat-phra-si-sanphet.jpg",
+    "alt": "The three great chedis of Wat Phra Si Sanphet in Ayutthaya, standing in a row",
+    "credit": "Supanut Arunoprayote",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Three_Chedi(s)_of_Wat_Phra_Si_Sanphet.jpg",
+    "width": 1280,
+    "height": 853
+  },
+  "overview": [
+    "Ayutthaya was the capital of Siam from 1351 until the Burmese army destroyed it in 1767. At its height it was one of the largest cities in Asia, with hundreds of temples on an island ringed by three rivers. Its ruins are now the Historic City of Ayutthaya, a UNESCO World Heritage Site since 1991.",
+    "The ruins are spread out, so most visitors hire a bicycle or a tuk-tuk for the day. Although the temples are in ruins, many are still places of worship: Thai visitors leave flowers, incense and saffron cloth on the Buddha images. Dress and behave as you would at a working temple."
+  ],
+  "facts": {
+    "ticket_price": {
+      "text": [
+        "Each major temple charges foreign visitors at its own gate. Thailand's Fine Arts Department revised fees for historical sites in May 2025, and sources disagree on the new prices: recent listings give **80 baht per temple**, older ones 50 baht. A **combined ticket** for the main temples in the park is sold at the larger temples and is worth it for three or more. Thai citizens pay much less.",
+        "Bring cash. Wihan Phra Mongkhon Bophit, next to Wat Phra Si Sanphet, is a working temple and free to enter."
+      ],
+      "source": "https://www.finearts.go.th",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "hours": {
+      "text": "The main temples are open about 8:00 to 18:00, and ticket sales may stop at about 17:00. Several temples are lit up after dark and can be seen from outside or from the river.",
+      "source": "https://www.finearts.go.th",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "dress_code": {
+      "text": "Cover shoulders and knees at every temple, ruined or not. Wear a hat and sunscreen: there's little shade. Bring shoes that slip off for working temples such as Wihan Phra Mongkhon Bophit.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "best_time": {
+      "text": "November to February is cooler and dry. March to May is extremely hot; start at 8:00 and rest at midday. The rainy season, about June to October, brings afternoon storms and sometimes floods. Each day, see the island temples in the morning and Wat Chaiwatthanaram at sunset.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "getting_there": {
+      "text": "Ayutthaya is about 80 km north of Bangkok. Trains run from Krung Thep Aphiwat Central Terminal and Hua Lamphong and take about 1.5 to 2 hours; from Ayutthaya station, cross the river by the small ferry to the old city. Minivans run from Mo Chit bus terminal. Many visitors come on a day tour, sometimes returning by boat on the Chao Phraya.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    }
+  },
+  "sections": [
+    {
+      "id": "one-day-plan",
+      "title": "Ayutthaya's temples in a day",
+      "paragraphs": [
+        "This route starts at opening time, rests in the hottest hours and ends with the sunset. By bicycle it's about 10 km in all."
+      ],
+      "list": [
+        "**8:00:** [Wat Mahathat](../../sites/wat-mahathat-ayutthaya/), for the Buddha head in the tree roots before the queues. Wat Ratchaburana is across the road.",
+        "**9:30:** Cycle west to [Wat Phra Si Sanphet](../../sites/wat-phra-si-sanphet/) and the great bronze Buddha of Wihan Phra Mongkhon Bophit next door.",
+        "**12:00:** Lunch, and the Chao Sam Phraya National Museum, which is air-conditioned and holds the gold found at Wat Mahathat.",
+        "**16:30:** Cross the river to [Wat Chaiwatthanaram](../../sites/wat-chaiwatthanaram/) for the late light and the sunset."
+      ]
+    },
+    {
+      "id": "ruins-respect",
+      "title": "Respecting the ruins",
+      "paragraphs": [
+        "A broken or headless Buddha image is still a Buddha image. Don't climb on the ruins, sit on the images or pose with your head above a Buddha's head. Thailand has strict laws on disrespecting Buddha images, and on taking Buddha images or antiques out of the country without a permit.",
+        "Elephant rides are offered near the old palace. Animal welfare groups advise against them; you can see the temples just as well by bicycle."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is one day enough for Ayutthaya?",
+      "a": "One full day is enough for the main temples. Stay the night if you'd like to see the ruins lit up, or to visit at a gentler pace."
+    },
+    {
+      "q": "Should I visit Ayutthaya on a tour or on my own?",
+      "a": "Both work. On your own, the train and a hired bicycle are cheap and easy. A tour saves planning and often includes a river cruise back to Bangkok."
+    },
+    {
+      "q": "Can I visit Ayutthaya in the rainy season?",
+      "a": "Yes. Mornings are usually dry. In some years the rivers flood in September and October, so check the news before going."
+    }
+  ],
+  "sources": [
+    {
+      "name": "UNESCO World Heritage Centre: Historic City of Ayutthaya",
+      "url": "https://whc.unesco.org/en/list/576"
+    },
+    {
+      "name": "Fine Arts Department of Thailand",
+      "url": "https://www.finearts.go.th"
+    },
+    {
+      "name": "Tourism Authority of Thailand",
+      "url": "https://www.tourismthailand.org"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "slug": "wat-mahathat-ayutthaya",
+  "name": "Wat Mahathat, Ayutthaya",
+  "altNames": ["Wat Maha That", "Temple of the Great Relic", "วัดมหาธาตุ"],
+  "destination": "ayutthaya",
+  "tradition": "buddhist",
+  "siteType": "ruin",
+  "siteTypeLabel": "Temple ruins",
+  "unesco": true,
+  "geo": {
+    "lat": 14.3571,
+    "lng": 100.5675
+  },
+  "status": "draft",
+  "keywords": ["Buddha head", "tree roots", "relic", "Ayutthaya", "prang", "ruins", "UNESCO"],
+  "summary": "The great relic temple of old Ayutthaya, where a stone Buddha head lies cradled in the roots of a tree. Kneel for the photo: the head must never be below yours.",
+  "image": {
+    "src": "images/wat-mahathat-ayutthaya.jpg",
+    "alt": "A sandstone Buddha head with downcast eyes, held in a mesh of tree roots in front of a brick wall, behind a low chain fence",
+    "credit": "Horiuchi",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_head_of_Buddha_in_Wat_Mahathat.JPG",
+    "width": 1280,
+    "height": 960
+  },
+  "overview": [
+    "Wat Mahathat, the Temple of the Great Relic, was one of the most important monasteries of the Ayutthaya kingdom. It was founded in the 14th century and its great central prang held relics of the Buddha. The head of the kingdom's monastic community lived here.",
+    "The Burmese army burned the temple in 1767, and the central prang later collapsed. In the 1950s, excavators found a hidden chamber of gold objects and relics, now shown in the Chao Sam Phraya National Museum nearby.",
+    "The temple is best known for a sandstone Buddha head held in the roots of a fig tree. Nobody knows exactly how it got there. For Buddhists it is a sacred image, not a curiosity, and visitors are asked to show it respect."
+  ],
+  "facts": {
+    "hours": {
+      "text": "About 8:00 to 18:00 every day. Some sources say ticket sales stop at about 17:00.",
+      "source": "https://www.finearts.go.th",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "ticket_price": {
+      "text": "Paid at the gate. Sources disagree on the price for foreign visitors since the Fine Arts Department's May 2025 fee change: recent listings give **80 baht**, older ones 50 baht. Also covered by the combined ticket for the main temples. [Compare Ayutthaya tickets](../../destinations/ayutthaya/#ticket-price).",
+      "source": "https://www.finearts.go.th",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "dress_code": {
+      "text": "Cover shoulders and knees. The ruins are open-air, but this is a sacred site.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "best_time": {
+      "text": "At 8:00, when there is no queue at the Buddha head and the light is soft. By late morning tour groups line up for photos.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "time_needed": {
+      "short": "45 minutes",
+      "text": "About 45 minutes for the Buddha head, the prang base and the rows of Buddha images.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "getting_there": {
+      "text": "On the old city island, about 1 km east of Wat Phra Si Sanphet. Wat Ratchaburana is just across the road. Ayutthaya is easy to explore by bicycle, which you can hire near the railway station ferry.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "accessibility": {
+      "text": "Flat grounds with brick paths and some uneven ground. The Buddha head is at ground level next to a short path.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    }
+  },
+  "etiquette": [
+    "When photographing the Buddha head, kneel or crouch so your head is lower than the Buddha's. Guards will ask you to.",
+    "Don't touch the head or the tree roots, and don't stand over the image.",
+    "Never pose with your back to a Buddha image or mimic its expression for a photo.",
+    "Cover shoulders and knees, and don't climb on the ruins."
+  ],
+  "whatToSee": [
+    {
+      "title": "The Buddha head in the tree",
+      "text": "Near the western edge of the grounds, behind a low rail. Wait your turn, kneel, and take your time."
+    },
+    {
+      "title": "The central prang",
+      "text": "Only the base of the great prang survives, but its size shows how important the temple was. The relics found inside are in the national museum."
+    },
+    {
+      "title": "Rows of Buddha images",
+      "text": "Lines of seated Buddha images, many headless, sit around the old cloisters. Thai visitors still drape some with saffron cloth."
+    }
+  ],
+  "nearby": ["wat-phra-si-sanphet", "wat-chaiwatthanaram"],
+  "faq": [
+    {
+      "q": "How did the Buddha head get into the tree?",
+      "a": "Nobody knows for certain. The most common explanation is that the head fell from a damaged image after the city was sacked in 1767, and the tree's roots grew around it over many years."
+    },
+    {
+      "q": "Can I take a photo of the Buddha head?",
+      "a": "Yes, but kneel or crouch so your head is lower than the Buddha's, and don't take selfies with your back to it."
+    },
+    {
+      "q": "Where can I see the treasures found at Wat Mahathat?",
+      "a": "In the Chao Sam Phraya National Museum, a short walk south of the temple, which also displays gold from Wat Ratchaburana."
+    }
+  ],
+  "sources": [
+    {
+      "name": "UNESCO World Heritage Centre: Historic City of Ayutthaya",
+      "url": "https://whc.unesco.org/en/list/576"
+    },
+    {
+      "name": "Fine Arts Department of Thailand",
+      "url": "https://www.finearts.go.th"
+    },
+    {
+      "name": "Tourism Authority of Thailand",
+      "url": "https://www.tourismthailand.org"
+    }
+  ]
+}
