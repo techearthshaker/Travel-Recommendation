@@ -2,7 +2,8 @@
 
 Every image the site shows is our own or freely licensed. This list must be updated whenever an
 image is added, replaced or removed (see the [editorial guidelines](content/editorial-guidelines.md)).
-Images were resized to 1000–1280 px wide; no other changes were made.
+Images were resized to 1000–1280 px wide, and smaller AVIF and WebP copies are made from them
+(`images/opt/`, `npm run images`); no other changes were made.
 
 | File                                | Source                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        | Author                         | License                                                         |
 | ----------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------ | --------------------------------------------------------------- |

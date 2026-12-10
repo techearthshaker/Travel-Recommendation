@@ -1,0 +1,116 @@
+{
+  "slug": "wat-arun",
+  "name": "Wat Arun",
+  "altNames": ["Temple of Dawn", "Wat Arun Ratchawararam", "วัดอรุณ"],
+  "destination": "bangkok",
+  "tradition": "buddhist",
+  "siteType": "temple",
+  "siteTypeLabel": "Temple",
+  "unesco": false,
+  "geo": {
+    "lat": 13.7437,
+    "lng": 100.4889
+  },
+  "status": "draft",
+  "keywords": ["Temple of Dawn", "prang", "Thonburi", "porcelain", "Chao Phraya", "sunset"],
+  "summary": "The Temple of Dawn rises from the west bank of the Chao Phraya, its towers covered in broken porcelain that glitters in the sun. Bangkok's most famous view at sunset.",
+  "image": null,
+  "overview": [
+    "Wat Arun stands on the Thonburi side of the river, which was the capital of Siam for 15 years before Bangkok was founded. Its name comes from Aruna, the Indian god of dawn. For a few years in the late 18th century, it housed the Emerald Buddha, before the image was moved across the river to Wat Phra Kaew.",
+    "Its great central tower, or prang, was raised to its present height in the early 19th century under Kings Rama II and Rama III. Its tiered shape stands for Mount Meru, the centre of the Hindu and Buddhist universe, and it is decorated with thousands of pieces of coloured Chinese porcelain and seashells.",
+    "It is an active temple: the ordination hall, with a Buddha image said to have been designed by Rama II, is still used by its monks."
+  ],
+  "facts": {
+    "hours": {
+      "text": "About 8:00 to 18:00, every day. Some sources give last entry at 17:30.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "ticket_price": {
+      "text": "**200 baht** for foreign visitors. Thai citizens enter free. Tickets are sold at the gate; bring cash. [Compare temple tickets](../../destinations/bangkok/#ticket-price).",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "dress_code": {
+      "text": "Cover shoulders and knees. Sarongs can be borrowed or rented near the entrance. The stairs up the prang are steep, so wear shoes with grip and avoid long, loose skirts.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "best_time": {
+      "text": "Late afternoon, when the light is warm and the crowds thin. For the famous view of the temple at sunset, cross back to the east bank and watch from near Tha Tien pier. The prang is lit up after dark.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "time_needed": {
+      "short": "1 hour",
+      "text": "About an hour.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "getting_there": {
+      "text": "Take the cross-river ferry from Tha Tien pier, next to Wat Pho. It costs a few baht and takes about five minutes. Some Chao Phraya Express boats also stop at Wat Arun pier.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "accessibility": {
+      "text": "The courtyard is flat. The prang can only be climbed partway, by very steep, narrow steps with handrails.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    }
+  },
+  "etiquette": [
+    "Cover shoulders and knees, and take your shoes off in the ordination hall.",
+    "Thai costume rental shops near the entrance are popular for photos. Wearing traditional dress is welcome; posing on the prang in a way that disrespects the Buddha images is not.",
+    "Hold the handrail on the steep stairs, and don't climb past the barriers.",
+    "Don't climb on the porcelain decorations or take pieces away."
+  ],
+  "whatToSee": [
+    {
+      "title": "The central prang",
+      "text": "Climb the first two terraces for a close look at the porcelain flowers and the demons and monkeys holding up each level, and a view across the river to the Grand Palace."
+    },
+    {
+      "title": "The ordination hall",
+      "text": "The ubosot is guarded by two giant demons (yaksha) at its gate. Inside is the main Buddha image, and murals of the life of the Buddha."
+    },
+    {
+      "title": "The view from the east bank",
+      "text": "The best photos of Wat Arun are taken from across the river, especially at sunset and after dark when the prang is lit up."
+    }
+  ],
+  "nearby": ["wat-pho", "wat-phra-kaew", "wat-saket"],
+  "tours": [
+    {
+      "partner": "klook",
+      "offer": "bangkok-chao-phraya-dinner-cruise",
+      "label": "Evening river cruise past Wat Arun"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can you climb Wat Arun?",
+      "a": "Partly. Visitors can climb the steep steps of the central prang to the second terrace. The upper levels are closed."
+    },
+    {
+      "q": "Is Wat Arun better at sunrise or sunset?",
+      "a": "Despite its name, most people visit in the late afternoon and watch the sunset from the opposite bank. The temple opens at about 8:00, too late for sunrise from inside."
+    },
+    {
+      "q": "How do I get from Wat Pho to Wat Arun?",
+      "a": "Walk to Tha Tien pier, five minutes from Wat Pho, and take the cross-river ferry."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Tourism Authority of Thailand",
+      "url": "https://www.tourismthailand.org"
+    }
+  ]
+}

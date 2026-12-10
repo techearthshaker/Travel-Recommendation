@@ -1,0 +1,128 @@
+{
+  "slug": "wat-pho",
+  "name": "Wat Pho",
+  "altNames": ["Temple of the Reclining Buddha", "Wat Phra Chetuphon", "วัดโพธิ์"],
+  "destination": "bangkok",
+  "tradition": "buddhist",
+  "siteType": "temple",
+  "siteTypeLabel": "Temple",
+  "unesco": false,
+  "geo": {
+    "lat": 13.7465,
+    "lng": 100.4927
+  },
+  "status": "draft",
+  "keywords": ["Reclining Buddha", "Thai massage", "chedi", "Rama I", "Rattanakosin"],
+  "summary": "Home of the 46-metre Reclining Buddha and the birthplace of traditional Thai massage. A large, working temple of shady courtyards, four great chedis and more than a thousand Buddha images.",
+  "image": null,
+  "overview": [
+    "Wat Pho is older than Bangkok itself. King Rama I rebuilt it in the 1780s as a royal temple next to his new palace, and King Rama III enlarged it in the 1830s. It is one of the most important temples in the country, and monks still live and study here.",
+    "Its most famous image is the Reclining Buddha: 46 metres long and covered in gold leaf, showing the Buddha at the moment he passed into nirvana. The soles of his feet are inlaid with mother-of-pearl in 108 panels of auspicious symbols.",
+    "Rama III wanted the temple to be a place of learning, and had medicine, history and poetry carved into stone panels on its walls. Its school of traditional Thai massage still teaches today, and you can have a massage in the grounds."
+  ],
+  "facts": {
+    "hours": {
+      "text": "About 8:00 to 18:30, every day. Some sources give a later closing time, and the massage pavilions close earlier, at about 18:00.",
+      "source": "https://www.watpho.com",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "ticket_price": {
+      "text": "**300 baht** for foreign visitors, since January 2024. Thai citizens and children under 120 cm enter free. Tickets are sold at the gate; bring cash. [Compare temple tickets](../../destinations/bangkok/#ticket-price).",
+      "source": "https://www.watpho.com",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "dress_code": {
+      "text": "Cover shoulders and knees. Wat Pho is less strict at the gate than the Grand Palace, but this is a working temple: dress as you would for Wat Phra Kaew. Take your shoes off to enter the Reclining Buddha hall and the other halls.",
+      "source": "https://www.watpho.com",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "best_time": {
+      "text": "At opening time, before the tour groups, or after about 15:30, when the Grand Palace closes and the light softens. Avoid the middle of the day: the courtyards are hot.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "time_needed": {
+      "short": "1–1.5 hours",
+      "text": "One to one and a half hours. Add an hour if you have a massage.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "getting_there": {
+      "text": "The MRT Blue Line stops at Sanam Chai, a few minutes' walk from the gate. Or take the Chao Phraya Express Boat to Tha Tien pier, which is also where the ferry to Wat Arun leaves.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "accessibility": {
+      "text": "The grounds are mostly flat. The Reclining Buddha hall has a few steps at the entrance and a narrow walkway that can be crowded.",
+      "source": "https://www.watpho.com",
+      "verifiedAt": null,
+      "verifiedBy": null
+    }
+  },
+  "etiquette": [
+    "Cover shoulders and knees, and take your shoes off before entering any hall.",
+    "In the Reclining Buddha hall, keep moving along the walkway so others can see, and don't pose with your back or feet towards the image.",
+    "Dropping coins into the 108 bronze bowls is a merit-making custom. Change coins are sold at the start of the row.",
+    "Some courtyards are used by monks: keep out of areas marked for monks only."
+  ],
+  "whatToSee": [
+    {
+      "title": "The Reclining Buddha",
+      "text": "Walk the length of the image and finish at the feet, with their mother-of-pearl panels. Along the back wall are 108 bronze bowls: listen to the sound of coins dropping as you walk."
+    },
+    {
+      "title": "The four great chedis",
+      "text": "Four tall chedis covered in coloured tiles honour the first four kings of the Chakri dynasty. They stand together in a walled courtyard just west of the main hall."
+    },
+    {
+      "title": "The ordination hall",
+      "text": "The ubosot, at the centre of the temple, is surrounded by a double gallery of gilded Buddha images. Its doors are inlaid with mother-of-pearl scenes from the Ramakien."
+    },
+    {
+      "title": "The massage school",
+      "text": "Traditional Thai massage was recognised by UNESCO as intangible cultural heritage in 2019. Wat Pho's pavilions offer massages of 30 minutes or an hour, and its school runs courses."
+    }
+  ],
+  "nearby": ["wat-phra-kaew", "wat-arun", "wat-saket"],
+  "tours": [
+    {
+      "partner": "getyourguide",
+      "offer": "bangkok-temples-walk",
+      "label": "Grand Palace, Wat Pho and Wat Arun walking tour"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How big is the Reclining Buddha?",
+      "a": "It is 46 metres long and 15 metres high, made of brick and plaster covered in gold leaf."
+    },
+    {
+      "q": "Can I get a massage at Wat Pho?",
+      "a": "Yes. Massage pavilions in the temple grounds are run by the temple's own school. Expect a short wait in the afternoon."
+    },
+    {
+      "q": "Is Wat Pho included in the Grand Palace ticket?",
+      "a": "No. Wat Pho has its own ticket, bought at its gate."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Wat Pho (official site)",
+      "url": "https://www.watpho.com"
+    },
+    {
+      "name": "Tourism Authority of Thailand",
+      "url": "https://www.tourismthailand.org"
+    },
+    {
+      "name": "UNESCO: Nuad Thai, traditional Thai massage",
+      "url": "https://ich.unesco.org/en/RL/nuad-thai-traditional-thai-massage-01384"
+    }
+  ]
+}
