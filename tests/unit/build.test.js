@@ -1,7 +1,13 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
-import { inline, isVerified, publishProblems, REQUIRED_FACTS } from "../../scripts/build-site.js";
+import {
+  guideTitle,
+  inline,
+  isVerified,
+  publishProblems,
+  REQUIRED_FACTS,
+} from "../../scripts/build-site.js";
 
 const verified = {
   text: "x",
@@ -71,4 +77,12 @@ test("site pages carry structured data and draft pages are not indexed", () => {
   assert.equal(blocks[0].geo.latitude, 13.4125);
   assert.match(html, /<meta name="robots" content="noindex, nofollow"/);
   assert.match(html, /Not yet verified/);
+});
+
+test("guide titles stay within 70 characters", () => {
+  assert.equal(guideTitle("Bayon"), "Bayon: hours, tickets, dress code and tips | Threshold");
+  assert.equal(
+    guideTitle("Wat Phra Kaew and the Grand Palace"),
+    "Wat Phra Kaew and the Grand Palace: visitor guide | Threshold",
+  );
 });

@@ -1,0 +1,125 @@
+{
+  "slug": "wat-saket",
+  "name": "Wat Saket and the Golden Mount",
+  "altNames": ["Golden Mount", "Phu Khao Thong", "Wat Saket Ratchaworamahawihan", "วัดสระเกศ"],
+  "destination": "bangkok",
+  "tradition": "buddhist",
+  "siteType": "temple",
+  "siteTypeLabel": "Temple",
+  "unesco": false,
+  "geo": {
+    "lat": 13.7538,
+    "lng": 100.5067
+  },
+  "status": "draft",
+  "keywords": ["Golden Mount", "Phu Khao Thong", "relic", "sunset", "view", "bells"],
+  "summary": "A golden chedi on top of a man-made hill, reached by a winding stair past bells and small shrines. The best view over old Bangkok, and quieter than the riverside temples.",
+  "image": {
+    "src": "images/wat-saket.jpg",
+    "alt": "The golden chedi on top of the Golden Mount, on its white base above trees and rocks",
+    "credit": "Christophe95",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Golden_Mount_of_Wat_Saket.jpg",
+    "width": 1280,
+    "height": 982
+  },
+  "overview": [
+    "The Golden Mount is an artificial hill in the grounds of Wat Saket, one of the oldest temples in Bangkok. King Rama III began a huge chedi here, but the soft ground could not hold it and it collapsed. Over the following decades the ruin became a hill, and under King Rama V a new golden chedi was built on top.",
+    "The chedi holds a relic of the Buddha, which makes the summit a place of pilgrimage. Many Thais walk up to pray and to walk around the chedi, as well as to enjoy the view.",
+    "Every year, around the Loy Krathong festival in November, the temple holds one of Bangkok's biggest temple fairs, with a candlelit procession up the hill."
+  ],
+  "facts": {
+    "hours": {
+      "text": "About 7:00 to 19:00. Sources disagree: some give 7:30 to 17:30, others 8:00 to 18:00. Check locally if you're planning to watch the sunset.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "ticket_price": {
+      "text": "**100 baht** for foreign visitors to climb the Golden Mount, paid at the foot of the stairs. Some older listings give 50 baht. Thai citizens enter free. [Compare temple tickets](../../destinations/bangkok/#ticket-price).",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "dress_code": {
+      "text": "Cover shoulders and knees, especially in the shrine at the top. Take your shoes off before entering the shrine room around the chedi.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "best_time": {
+      "text": "An hour before sunset, for the view over the old city as the light fades. Early morning is cooler and quieter. The temple fair around Loy Krathong in November is busy and festive.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "time_needed": {
+      "short": "1 hour",
+      "text": "About an hour, including the climb.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "getting_there": {
+      "text": "The temple is near the Democracy Monument, east of the old city. The Saen Saep canal boat stops at Panfa Leelard pier, a five-minute walk away. From the Grand Palace area it's about 15 minutes by taxi or tuk-tuk.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "accessibility": {
+      "text": "The climb is about 300 steps, but it's gentle and well shaded, with places to rest. There is no lift.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    }
+  },
+  "etiquette": [
+    "Cover shoulders and knees, and take off your shoes at the top before entering the shrine.",
+    "Walk around the chedi clockwise, as Thai pilgrims do.",
+    "Ringing the bells along the stair is welcome and brings good luck. Ring gently.",
+    "Don't sit on the chedi's base or climb on the walls for photos."
+  ],
+  "whatToSee": [
+    {
+      "title": "The stair and the bells",
+      "text": "The path winds around the hill past small waterfalls, statues and long rows of bells. People ring them for good luck as they climb."
+    },
+    {
+      "title": "The summit",
+      "text": "At the top, walk around the golden chedi and look out over the old city, Wat Pho, the Grand Palace and the river."
+    },
+    {
+      "title": "The temple below",
+      "text": "At the foot of the hill, Wat Saket's ordination hall has murals and a large Buddha image, and is much quieter than the mount."
+    }
+  ],
+  "nearby": ["wat-phra-kaew", "wat-pho", "wat-benchamabophit"],
+  "tours": [
+    {
+      "partner": "getyourguide",
+      "offer": "bangkok-tuk-tuk-night-tour",
+      "label": "Evening tuk-tuk tour of old Bangkok"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How many steps are there to the Golden Mount?",
+      "a": "About 300 steps. Sources give slightly different numbers. The climb is gentle and takes 10 to 15 minutes."
+    },
+    {
+      "q": "Is the Golden Mount open in the evening?",
+      "a": "Usually until about 19:00, which is enough for sunset most of the year. Sources disagree on the closing time, so check locally."
+    },
+    {
+      "q": "When is the Golden Mount temple fair?",
+      "a": "Every year around the Loy Krathong full moon in November. Dates change with the lunar calendar."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Tourism Authority of Thailand: Wat Saket and the Golden Mount",
+      "url": "https://www.tourismthailand.org/Attraction/wat-saket-and-the-golden-mount"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "slug": "wat-phra-kaew",
+  "name": "Wat Phra Kaew and the Grand Palace",
+  "altNames": [
+    "Temple of the Emerald Buddha",
+    "Wat Phra Si Rattana Satsadaram",
+    "Grand Palace",
+    "วัดพระแก้ว"
+  ],
+  "destination": "bangkok",
+  "tradition": "buddhist",
+  "siteType": "temple",
+  "siteTypeLabel": "Royal temple",
+  "unesco": false,
+  "geo": {
+    "lat": 13.7516,
+    "lng": 100.4927
+  },
+  "status": "draft",
+  "keywords": ["Emerald Buddha", "Grand Palace", "Ramakien", "Rattanakosin", "royal", "Rama I"],
+  "summary": "Thailand's most sacred temple, home of the Emerald Buddha, inside the walls of the Grand Palace. Gilded spires, guardian giants and a gallery of murals telling the Ramakien.",
+  "image": {
+    "src": "images/wat-phra-kaew.jpg",
+    "alt": "The Royal Pantheon at Wat Phra Kaew, with a golden chedi on each side, under a cloudy blue sky",
+    "credit": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%A3%E0%B8%B1%E0%B8%95%E0%B8%99%E0%B8%A8%E0%B8%B2%E0%B8%AA%E0%B8%94%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%A7_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_-_Wat_Phra_Kaew,_Temple_of_Emerald_Buddha,_Bangkok,_Thailand.jpg",
+    "width": 1280,
+    "height": 928
+  },
+  "overview": [
+    "Wat Phra Kaew was built in 1782, when King Rama I moved the capital across the river and founded Bangkok. It stands inside the Grand Palace grounds and has no monks living in it: it is the royal chapel, where the most important ceremonies of the Thai state take place.",
+    "Its heart is the Emerald Buddha, a small seated image carved from green stone, about 66 cm tall. It is the most revered Buddha image in Thailand. Three times a year, at the change of the seasons, its robes are changed in a royal ceremony.",
+    "Around it stand gilded chedis, mythical guardians and a covered gallery painted with the Ramakien, the Thai version of the Ramayana. The same ticket covers the outer courts of the Grand Palace, the royal residence until 1925."
+  ],
+  "facts": {
+    "hours": {
+      "text": "About 8:30 to 15:30, every day. Ticket sales stop at about 15:30. Sources disagree on the closing time, so arrive well before.",
+      "source": "https://www.royalgrandpalace.th",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "closure": {
+      "text": "The palace closes, fully or partly, for royal ceremonies, sometimes at short notice. Check the official site before you go. If a stranger outside tells you the palace is closed, ignore them: it is a well-known scam, and the gate will tell you.",
+      "source": "https://www.royalgrandpalace.th",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "ticket_price": {
+      "text": "**500 baht** for foreign visitors, which includes the Queen Sirikit Museum of Textiles. Thai citizens enter free. Buy tickets only at the official counter inside the main gate. [Compare temple tickets](../../destinations/bangkok/#ticket-price).",
+      "source": "https://www.royalgrandpalace.th",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "dress_code": {
+      "text": "The strictest dress code in Thailand. Shoulders, upper arms and knees must be covered: no vest tops, shorts, short skirts, see-through clothes, tight leggings or ripped trousers. Staff check at the gate. If you're turned away, clothes can be borrowed or bought near the entrance.",
+      "source": "https://www.royalgrandpalace.th",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "photo_rule": {
+      "text": "No photos inside the chapel of the Emerald Buddha. Photos are allowed in the courtyards.",
+      "source": "https://www.royalgrandpalace.th",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "best_time": {
+      "text": "Be at the gate at 8:30. Tour groups arrive from about 9:30, and the courtyards are very hot by late morning. The cool, dry months from November to February are the most comfortable, and the busiest.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "time_needed": {
+      "short": "2–3 hours",
+      "text": "Two to three hours for Wat Phra Kaew and the Grand Palace courts. Add an hour for the textile museum.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "getting_there": {
+      "text": "Take the Chao Phraya Express Boat to Tha Chang pier, then walk five minutes to the main gate on Na Phra Lan Road. Or take the MRT Blue Line to Sanam Chai station and walk about 15 minutes. Wat Pho is a ten-minute walk south.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "accessibility": {
+      "text": "The courtyards are flat and paved, with some steps up into the buildings. Shoes come off at the chapel door.",
+      "source": "https://www.royalgrandpalace.th",
+      "verifiedAt": null,
+      "verifiedBy": null
+    }
+  },
+  "etiquette": [
+    "Cover shoulders and knees, and take off your hat and sunglasses inside the chapel.",
+    "Take off your shoes before entering the chapel of the Emerald Buddha.",
+    "Inside, sit with your feet tucked behind you, never pointing them towards the Emerald Buddha.",
+    "Speak quietly: this is the country's most sacred temple, and many Thais come to pray."
+  ],
+  "whatToSee": [
+    {
+      "title": "The chapel of the Emerald Buddha",
+      "text": "The ordination hall (ubosot) holds the Emerald Buddha high on a golden throne. Sit for a few minutes among the worshippers and look at the murals on the walls."
+    },
+    {
+      "title": "The Ramakien gallery",
+      "text": "The walls of the cloister around the temple are painted with the whole Ramakien, the Thai Ramayana, in 178 scenes. Start at the north gate and walk clockwise."
+    },
+    {
+      "title": "The upper terrace",
+      "text": "Three very different buildings stand in a row: a golden chedi, a library with a mother-of-pearl door, and the Royal Pantheon. Beside them is a model of Angkor Wat, made when Cambodia was under Siamese rule."
+    },
+    {
+      "title": "The Grand Palace courts",
+      "text": "After the temple, walk through to the Chakri Maha Prasat throne hall, a 19th-century mix of European and Thai styles. Most palace halls are closed to visitors."
+    }
+  ],
+  "nearby": ["wat-pho", "wat-arun", "wat-saket"],
+  "tours": [
+    {
+      "partner": "getyourguide",
+      "offer": "bangkok-grand-palace-guided",
+      "label": "Guided Grand Palace and Emerald Buddha tour"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the Emerald Buddha made of emerald?",
+      "a": "No. It is carved from a single piece of green stone, usually described as jade or jasper. \"Emerald\" refers to its colour."
+    },
+    {
+      "q": "Can I visit Wat Phra Kaew without the Grand Palace?",
+      "a": "No. There is one ticket for both, and Wat Phra Kaew is inside the palace walls."
+    },
+    {
+      "q": "Someone told me the Grand Palace is closed today. Is it?",
+      "a": "Probably not. This is a common scam that leads to an overpriced tuk-tuk tour or a gem shop. Walk to the main gate and check for yourself, or check the official website."
+    }
+  ],
+  "sources": [
+    {
+      "name": "The Grand Palace (official site)",
+      "url": "https://www.royalgrandpalace.th"
+    },
+    {
+      "name": "Tourism Authority of Thailand",
+      "url": "https://www.tourismthailand.org"
+    }
+  ]
+}

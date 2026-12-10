@@ -1,0 +1,112 @@
+{
+  "slug": "bangkok",
+  "name": "Bangkok",
+  "title": "Visiting Bangkok's temples",
+  "country": "Thailand",
+  "countryCode": "TH",
+  "kicker": "Thailand · Planning guide",
+  "status": "draft",
+  "requiredFacts": ["ticket_price", "hours", "dress_code", "best_time", "getting_there"],
+  "keywords": ["Bangkok", "Rattanakosin", "Thailand", "temples", "wat", "itinerary", "Chao Phraya"],
+  "summary": "How to plan a day or two among Bangkok's great temples: which to see, in what order, what to wear, what tickets cost and how to avoid the scams.",
+  "image": {
+    "src": "images/bangkok-grand-palace.jpg",
+    "alt": "The white walls of the Grand Palace, with the golden chedi and spires of Wat Phra Kaew rising behind them",
+    "credit": "Ninara (edit: TSP)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wat_Phra_Kaew_by_Ninara_TSP_edit_crop.jpg",
+    "width": 1280,
+    "height": 704
+  },
+  "overview": [
+    "Bangkok has hundreds of temples, but the greatest are close together on Rattanakosin Island, the old royal city on the east bank of the Chao Phraya river. The Grand Palace and Wat Phra Kaew, Wat Pho and, across the river, Wat Arun can all be seen in one long morning.",
+    "These are working Buddhist temples, not museums. Thais come to pray, make merit and attend ceremonies, and Wat Phra Kaew is the most sacred place in the country. Dress modestly, start early to beat the heat and the crowds, and leave time to sit quietly in at least one temple."
+  ],
+  "facts": {
+    "ticket_price": {
+      "text": [
+        "Each temple sells its own ticket at the gate. The prices we have on file for foreign visitors are: **Grand Palace and Wat Phra Kaew 500 baht**, **Wat Pho 300 baht**, **Wat Arun 200 baht**, **Golden Mount 100 baht** and **Wat Benchamabophit 50 baht**. Thai citizens enter free.",
+        "Bring cash: most temple counters don't take cards. Buy tickets only at the official counters, inside each temple's gate."
+      ],
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "hours": {
+      "text": "Most temples open at about 8:00. The Grand Palace opens at 8:30 and closes earliest, at about 15:30, so see it first. Wat Pho stays open until about 18:30, Wat Arun until about 18:00 and the Golden Mount until about 19:00.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "dress_code": {
+      "text": "Cover shoulders and knees at every temple: no vest tops, shorts or short skirts. The Grand Palace is the strictest and checks at the gate, so dress for it if you're visiting several temples in a day. Wear shoes that slip off easily: you'll take them off at every hall.",
+      "source": "https://www.royalgrandpalace.th",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "best_time": {
+      "text": "November to February is cooler and dry, and the busiest season. March to May is very hot. The rainy season, from about June to October, brings afternoon storms and fewer visitors. Each day, start at 8:30 at the Grand Palace and save the river and Wat Arun for the late afternoon.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "getting_there": {
+      "text": "Bangkok has two airports: Suvarnabhumi, linked to the city by the Airport Rail Link, and Don Mueang. For the old city, take the MRT Blue Line to Sanam Chai station, or the Chao Phraya Express Boat to Tha Chang or Tha Tien pier. Between the temples, walk, take the river ferry or use a metered taxi or ride-hailing car.",
+      "source": "https://www.tourismthailand.org",
+      "verifiedAt": null,
+      "verifiedBy": null
+    }
+  },
+  "sections": [
+    {
+      "id": "one-day-plan",
+      "title": "Bangkok's temples in a day",
+      "paragraphs": [
+        "This route follows the opening hours and keeps the hottest hours for the shady temples."
+      ],
+      "list": [
+        "**8:30:** [Wat Phra Kaew and the Grand Palace](../../sites/wat-phra-kaew/), at opening time, before the tour groups.",
+        "**11:30:** Walk ten minutes south to [Wat Pho](../../sites/wat-pho/) and the Reclining Buddha. Have lunch nearby, or a massage at the temple.",
+        "**15:00:** Take the ferry from Tha Tien pier to [Wat Arun](../../sites/wat-arun/). Ferry back for the sunset view of its towers from the east bank.",
+        "**Next morning:** Watch the monks' alms round outside [Wat Benchamabophit](../../sites/wat-benchamabophit/), visit the Marble Temple, then climb the [Golden Mount](../../sites/wat-saket/). Or keep the Golden Mount for a sunset."
+      ]
+    },
+    {
+      "id": "scams",
+      "title": "Avoiding temple scams",
+      "paragraphs": [
+        "Near the Grand Palace, friendly strangers may tell you it's closed today, for a ceremony or for lunch, and offer a cheap tuk-tuk tour instead. The tour ends at a gem or tailor shop. The palace is almost never closed without notice: walk to the main gate and see for yourself.",
+        "Buy tickets only at the counters inside each temple's gate, and agree the fare before you get into a tuk-tuk, or use a metered taxi."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which Bangkok temple should I see if I only have time for one?",
+      "a": "Wat Phra Kaew, in the Grand Palace, is the most sacred and the most spectacular. If you'd rather avoid the crowds and the strict dress code, choose Wat Pho."
+    },
+    {
+      "q": "Is there a combined ticket for Bangkok's temples?",
+      "a": "No. Each temple sells its own ticket. The Grand Palace ticket covers Wat Phra Kaew and the textile museum."
+    },
+    {
+      "q": "Can I visit the temples during Songkran or other festivals?",
+      "a": "Yes, and festivals are a wonderful time to see temples in use. Expect crowds, and check the Grand Palace's notices, because royal ceremonies can close it."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Tourism Authority of Thailand",
+      "url": "https://www.tourismthailand.org"
+    },
+    {
+      "name": "The Grand Palace (official site)",
+      "url": "https://www.royalgrandpalace.th"
+    },
+    {
+      "name": "Wat Pho (official site)",
+      "url": "https://www.watpho.com"
+    }
+  ]
+}
