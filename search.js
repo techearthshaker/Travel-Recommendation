@@ -103,8 +103,17 @@ export function search(index, query, { limit = 20 } = {}) {
     }
     if (matchedAll) results.push({ entry, score: total - (entry.draft ? 0.5 : 0) });
   }
-  return results
-    .sort((a, b) => b.score - a.score || a.entry.name.localeCompare(b.entry.name))
-    .slice(0, limit)
-    .map((r) => r.entry);
+  return (
+    results
+      // On a tie, the entry whose name has fewer words ranks first: more of its name matched, so it is
+      // the more specific result (the Kyoto hub before a Nara hub that mentions Kyoto).
+      .sort(
+        (a, b) =>
+          b.score - a.score ||
+          (a.entry.tokens.name?.length ?? 0) - (b.entry.tokens.name?.length ?? 0) ||
+          a.entry.name.localeCompare(b.entry.name),
+      )
+      .slice(0, limit)
+      .map((r) => r.entry)
+  );
 }

@@ -32,6 +32,18 @@ test("PRD B1 example queries return relevant results", () => {
   assert.equal(angkor[0], "Angkor Wat");
 });
 
+test("on a tie, the more specific name ranks first", () => {
+  const entry = (name, tokens) => ({ name, tokens: { name: tokens } });
+  const index = [
+    entry("Nara's temples: a day trip from Kyoto", ["nara", "temple", "day", "trip", "kyoto"]),
+    entry("Kyoto's temples", ["kyoto", "temple"]),
+  ];
+  assert.deepEqual(
+    search(index, "kyoto temples").map((e) => e.name),
+    ["Kyoto's temples", "Nara's temples: a day trip from Kyoto"],
+  );
+});
+
 test("one typo per word is tolerated", () => {
   assert.equal(names("ankor wat")[0], "Angkor Wat");
   assert.equal(names("angkro wat")[0], "Angkor Wat");

@@ -1,0 +1,136 @@
+{
+  "slug": "todai-ji",
+  "name": "Tōdai-ji",
+  "altNames": ["Todaiji", "Todai-ji", "Great Buddha of Nara", "Nara Daibutsu", "東大寺"],
+  "destination": "nara",
+  "tradition": "buddhist",
+  "checklist": "japan-shrine-temple-etiquette",
+  "siteType": "temple",
+  "siteTypeLabel": "Kegon temple",
+  "unesco": true,
+  "geo": {
+    "lat": 34.689,
+    "lng": 135.8398
+  },
+  "status": "draft",
+  "keywords": [
+    "Great Buddha",
+    "Daibutsu",
+    "Daibutsuden",
+    "Nandaimon",
+    "Nigatsu-do",
+    "Nara Park",
+    "deer",
+    "UNESCO"
+  ],
+  "summary": "Home of the Great Buddha of Nara, a 15-metre bronze Buddha in one of the largest wooden halls in the world. The first temple to see in Nara, reached through the park where the deer roam.",
+  "image": {
+    "src": "images/todai-ji.jpg",
+    "alt": "The huge wooden Great Buddha Hall of Tōdai-ji with its sweeping two-tier roof and gold roof ornaments, seen across a green lawn",
+    "credit": "663highland",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Daibutsu-den_in_Todaiji_Nara01bs3200.jpg",
+    "width": 1280,
+    "height": 852
+  },
+  "overview": [
+    "Tōdai-ji, the 'Great Eastern Temple', was founded by Emperor Shōmu in the 8th century as the head of a network of temples across Japan. Its Great Buddha, a bronze statue of Vairocana Buddha about 15 metres tall, was consecrated in 752.",
+    "The Great Buddha Hall (Daibutsuden) has burned down twice. The present hall was completed in 1709 and, although it is about a third smaller than the original, it is still one of the largest wooden buildings in the world.",
+    "Tōdai-ji is an active temple of the Kegon school and part of the Historic Monuments of Ancient Nara, a UNESCO World Heritage Site. Its grounds spread across the north of Nara Park, and many of its halls can be visited free."
+  ],
+  "facts": {
+    "hours": {
+      "text": "The Great Buddha Hall opens at **7:30 to 17:30 from April to October**, and 8:00 to 17:00 from November to March. The outer grounds, the Nandaimon gate and Nigatsu-dō are open at all times.",
+      "source": "https://www.todaiji.or.jp/en/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "ticket_price": {
+      "text": "**800 yen** for adults to enter the Great Buddha Hall, 400 yen for children. A combined ticket with the Tōdai-ji Museum costs extra. The grounds, Nandaimon and Nigatsu-dō are free. [Compare Nara tickets](../../destinations/nara/#ticket-price).",
+      "source": "https://www.todaiji.or.jp/en/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "dress_code": {
+      "text": "No dress code, and you keep your shoes on in the Great Buddha Hall. Take your hat off inside.",
+      "source": "https://www.todaiji.or.jp/en/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "best_time": {
+      "text": "At opening time, before tour groups and school trips arrive at about 9:30. In early March, the Omizutori ceremony lights up Nigatsu-dō with giant torches each evening.",
+      "source": "https://www.visitnara.jp/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "time_needed": {
+      "short": "1–2 hours",
+      "text": "About an hour for the Nandaimon gate and the Great Buddha Hall. Allow two hours to add the walk up to Nigatsu-dō and Sangatsu-dō.",
+      "source": "https://www.visitnara.jp/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "getting_there": {
+      "text": "A 20-minute walk through Nara Park from Kintetsu Nara Station, past Kōfuku-ji. From JR Nara Station, walk about 35 minutes, or take a city loop bus to Daibutsuden Kasugataisha-mae.",
+      "source": "https://www.visitnara.jp/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "accessibility": {
+      "text": "The approach and the Great Buddha Hall are flat, with gravel paths. Nigatsu-dō is up a long flight of stone steps.",
+      "source": "https://www.todaiji.or.jp/en/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    }
+  },
+  "etiquette": [
+    "Bow towards the Great Buddha when you enter the hall, and pray quietly with palms together if you wish: don't clap.",
+    "Photography of the Great Buddha is allowed, but don't use a flash or block the way to the incense burner.",
+    "Only children are expected to crawl through the hole in the pillar behind the Buddha; adults often get stuck, so watch rather than try.",
+    "Deer wait at the gates: feed them only the deer crackers sold in the park, and never inside the halls."
+  ],
+  "whatToSee": [
+    {
+      "title": "Nandaimon (Great South Gate)",
+      "text": "The 13th-century gate holds two 8-metre wooden guardian kings (Kongō Rikishi), carved in 1203 by the sculptors Unkei and Kaikei and their workshop."
+    },
+    {
+      "title": "The Great Buddha and its hall",
+      "text": "The bronze Buddha sits flanked by two gilded bodhisattvas. Walk round behind it to see the model of the original temple and the pillar with a hole said to be the size of the Buddha's nostril."
+    },
+    {
+      "title": "Nigatsu-dō",
+      "text": "A hillside hall with a wooden terrace and one of the best views over Nara. Free, open at all times, and quiet in the early morning."
+    }
+  ],
+  "nearby": ["kasuga-taisha", "kofuku-ji"],
+  "faq": [
+    {
+      "q": "How big is the Great Buddha of Nara?",
+      "a": "The seated bronze Buddha is about 15 metres tall, and its face alone is about 5 metres long. It is one of the largest bronze Buddhas in Japan."
+    },
+    {
+      "q": "Is Tōdai-ji worth it if I have seen the Great Buddha of Kamakura?",
+      "a": "Yes. Nara's Buddha is larger, sits inside a vast wooden hall rather than in the open, and is more than 500 years older."
+    },
+    {
+      "q": "Can I see Tōdai-ji on a day trip from Kyoto?",
+      "a": "Yes. Most day trips to Nara start with Tōdai-ji, then walk on to Kasuga Taisha and Kōfuku-ji. See the Nara hub for a plan."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Tōdai-ji (official site)",
+      "url": "https://www.todaiji.or.jp/en/"
+    },
+    {
+      "name": "UNESCO World Heritage Centre: Historic Monuments of Ancient Nara",
+      "url": "https://whc.unesco.org/en/list/870"
+    },
+    {
+      "name": "Visit Nara (Nara Prefecture official travel guide)",
+      "url": "https://www.visitnara.jp/"
+    }
+  ]
+}
