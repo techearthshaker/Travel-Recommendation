@@ -116,12 +116,31 @@
         </p>
       </header>
       <figure class="guide-photo">
-        <img
-          src="../../images/phnom-bakheng.jpg"
-          alt="A small carved sandstone shrine with guardian figures on the summit terrace of Phnom Bakheng"
-          width="1280"
-          height="855"
-        />
+        <picture
+          ><source
+            type="image/avif"
+            srcset="
+              ../../images/opt/phnom-bakheng-480.avif   480w,
+              ../../images/opt/phnom-bakheng-960.avif   960w,
+              ../../images/opt/phnom-bakheng-1280.avif 1280w
+            "
+            sizes="(max-width: 52rem) 100vw, 52rem" />
+          <source
+            type="image/webp"
+            srcset="
+              ../../images/opt/phnom-bakheng-480.webp   480w,
+              ../../images/opt/phnom-bakheng-960.webp   960w,
+              ../../images/opt/phnom-bakheng-1280.webp 1280w
+            "
+            sizes="(max-width: 52rem) 100vw, 52rem" />
+          <img
+            src="../../images/phnom-bakheng.jpg"
+            alt="A small carved sandstone shrine with guardian figures on the summit terrace of Phnom Bakheng"
+            width="1280"
+            height="855"
+            fetchpriority="high"
+            decoding="async"
+        /></picture>
         <figcaption class="photo-credit">
           Photo:
           <a

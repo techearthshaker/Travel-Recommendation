@@ -12,7 +12,9 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_with_its_reflection_(cropped).jpg",
       "width": 1000,
-      "height": 504
+      "height": 504,
+      "avif": "images/opt/angkor-wat-480.avif 480w, images/opt/angkor-wat-960.avif 960w",
+      "webp": "images/opt/angkor-wat-480.webp 480w, images/opt/angkor-wat-960.webp 960w"
     },
     "draft": true,
     "keywords": [
@@ -88,7 +90,9 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cambodge_Banteay_Srei_Temple_(2).jpg",
       "width": 1280,
-      "height": 851
+      "height": 851,
+      "avif": "images/opt/banteay-srei-480.avif 480w, images/opt/banteay-srei-960.avif 960w, images/opt/banteay-srei-1280.avif 1280w",
+      "webp": "images/opt/banteay-srei-480.webp 480w, images/opt/banteay-srei-960.webp 960w, images/opt/banteay-srei-1280.webp 1280w"
     },
     "draft": true,
     "keywords": [
@@ -158,7 +162,9 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016_Angkor,_Angkor_Thom,_Baphuon_(03).jpg",
       "width": 1280,
-      "height": 720
+      "height": 720,
+      "avif": "images/opt/baphuon-480.avif 480w, images/opt/baphuon-960.avif 960w, images/opt/baphuon-1280.avif 1280w",
+      "webp": "images/opt/baphuon-480.webp 480w, images/opt/baphuon-960.webp 960w, images/opt/baphuon-1280.webp 1280w"
     },
     "draft": true,
     "keywords": [
@@ -229,7 +235,9 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016_Angkor,_Angkor_Thom,_Bajon_(47).jpg",
       "width": 1280,
-      "height": 865
+      "height": 865,
+      "avif": "images/opt/bayon-480.avif 480w, images/opt/bayon-960.avif 960w, images/opt/bayon-1280.avif 1280w",
+      "webp": "images/opt/bayon-480.webp 480w, images/opt/bayon-960.webp 960w, images/opt/bayon-1280.webp 1280w"
     },
     "draft": true,
     "keywords": [
@@ -301,7 +309,9 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016_Angkor,_Neak_Pean_(01).jpg",
       "width": 1280,
-      "height": 853
+      "height": 853,
+      "avif": "images/opt/neak-pean-480.avif 480w, images/opt/neak-pean-960.avif 960w, images/opt/neak-pean-1280.avif 1280w",
+      "webp": "images/opt/neak-pean-480.webp 480w, images/opt/neak-pean-960.webp 960w, images/opt/neak-pean-1280.webp 1280w"
     },
     "draft": true,
     "keywords": [
@@ -375,7 +385,9 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phnom_Bakheng_temple_at_Angkor,_Cambodia.jpg",
       "width": 1280,
-      "height": 855
+      "height": 855,
+      "avif": "images/opt/phnom-bakheng-480.avif 480w, images/opt/phnom-bakheng-960.avif 960w, images/opt/phnom-bakheng-1280.avif 1280w",
+      "webp": "images/opt/phnom-bakheng-480.webp 480w, images/opt/phnom-bakheng-960.webp 960w, images/opt/phnom-bakheng-1280.webp 1280w"
     },
     "draft": true,
     "keywords": [
@@ -439,7 +451,9 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016_Angkor,_Pre_Rup_(01).jpg",
       "width": 1280,
-      "height": 854
+      "height": 854,
+      "avif": "images/opt/pre-rup-480.avif 480w, images/opt/pre-rup-960.avif 960w, images/opt/pre-rup-1280.avif 1280w",
+      "webp": "images/opt/pre-rup-480.webp 480w, images/opt/pre-rup-960.webp 960w, images/opt/pre-rup-1280.webp 1280w"
     },
     "draft": true,
     "keywords": [
@@ -506,7 +520,9 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Entrance_to_the_Preah_Khan_temple,_Angkor,_Cambodia.jpg",
       "width": 1280,
-      "height": 855
+      "height": 855,
+      "avif": "images/opt/preah-khan-480.avif 480w, images/opt/preah-khan-960.avif 960w, images/opt/preah-khan-1280.avif 1280w",
+      "webp": "images/opt/preah-khan-480.webp 480w, images/opt/preah-khan-960.webp 960w, images/opt/preah-khan-1280.webp 1280w"
     },
     "draft": true,
     "keywords": [
@@ -579,7 +595,9 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ta_Phrom,_Angkor,_Camboya,_2013-08-16,_DD_14.JPG",
       "width": 1280,
-      "height": 853
+      "height": 853,
+      "avif": "images/opt/ta-prohm-480.avif 480w, images/opt/ta-prohm-960.avif 960w, images/opt/ta-prohm-1280.avif 1280w",
+      "webp": "images/opt/ta-prohm-480.webp 480w, images/opt/ta-prohm-960.webp 960w, images/opt/ta-prohm-1280.webp 1280w"
     },
     "draft": true,
     "keywords": [
@@ -703,7 +721,9 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angkor_Thom_S%C3%BCdtor_15.jpg",
       "width": 1280,
-      "height": 960
+      "height": 960,
+      "avif": "images/opt/angkor-thom-south-gate-480.avif 480w, images/opt/angkor-thom-south-gate-960.avif 960w, images/opt/angkor-thom-south-gate-1280.avif 1280w",
+      "webp": "images/opt/angkor-thom-south-gate-480.webp 480w, images/opt/angkor-thom-south-gate-960.webp 960w, images/opt/angkor-thom-south-gate-1280.webp 1280w"
     },
     "draft": true,
     "keywords": [
@@ -759,7 +779,9 @@
       "credit": "Diliff",
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_-_Dec_2008.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_-_Dec_2008.jpg",
+      "avif": "images/opt/sydney-480.avif 480w, images/opt/sydney-960.avif 960w",
+      "webp": "images/opt/sydney-480.webp 480w, images/opt/sydney-960.webp 960w"
     },
     "keywords": ["Australia", "city", "country"],
     "tokens": {
@@ -791,7 +813,9 @@
       "credit": "Diliff",
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Melbourne_Skyline_from_Rialto_Crop_-_Nov_2008.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Melbourne_Skyline_from_Rialto_Crop_-_Nov_2008.jpg",
+      "avif": "images/opt/melbourne-480.avif 480w, images/opt/melbourne-960.avif 960w",
+      "webp": "images/opt/melbourne-480.webp 480w, images/opt/melbourne-960.webp 960w"
     },
     "keywords": ["Australia", "city", "country"],
     "tokens": {
@@ -810,7 +834,9 @@
       "credit": "David Kernan",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower,_Minato_City.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower,_Minato_City.jpg",
+      "avif": "images/opt/tokyo-480.avif 480w, images/opt/tokyo-960.avif 960w",
+      "webp": "images/opt/tokyo-480.webp 480w, images/opt/tokyo-960.webp 960w"
     },
     "keywords": ["Japan", "city", "country"],
     "tokens": {
@@ -841,7 +867,9 @@
       "credit": "Basile Morin",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Founder%27s_Hall_gate_of_Higashi-Honganji_Temple,_with_water_reflection,_Kyoto,_Japan.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Founder%27s_Hall_gate_of_Higashi-Honganji_Temple,_with_water_reflection,_Kyoto,_Japan.jpg",
+      "avif": "images/opt/kyoto-480.avif 480w, images/opt/kyoto-960.avif 960w",
+      "webp": "images/opt/kyoto-480.webp 480w, images/opt/kyoto-960.webp 960w"
     },
     "keywords": ["Japan", "city", "country"],
     "tokens": {
@@ -860,7 +888,9 @@
       "credit": "Donatas Dabravolskas",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boca_da_Ba%C3%ADa_de_Guanabara_e_orlas_artificiais_-_Parque_do_Flamengo,_Fortes_Hist%C3%B3ricos_de_Niter%C3%B3i,_Monumento_Natural_do_P%C3%A3o_de_A%C3%A7%C3%BAcar,_orla_mar%C3%ADtima_de_Copacabana_-_Rio_de_Janeiro_-_20240623064031.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boca_da_Ba%C3%ADa_de_Guanabara_e_orlas_artificiais_-_Parque_do_Flamengo,_Fortes_Hist%C3%B3ricos_de_Niter%C3%B3i,_Monumento_Natural_do_P%C3%A3o_de_A%C3%A7%C3%BAcar,_orla_mar%C3%ADtima_de_Copacabana_-_Rio_de_Janeiro_-_20240623064031.jpg",
+      "avif": "images/opt/rio-de-janeiro-480.avif 480w, images/opt/rio-de-janeiro-960.avif 960w",
+      "webp": "images/opt/rio-de-janeiro-480.webp 480w, images/opt/rio-de-janeiro-960.webp 960w"
     },
     "keywords": ["Brazil", "city", "country"],
     "tokens": {
@@ -891,7 +921,9 @@
       "credit": "Wilfredo Rodríguez (Wilfredor)",
       "license": "CC0",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Facade_of_the_Conjunto_Nacional_cropped_version.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Facade_of_the_Conjunto_Nacional_cropped_version.jpg",
+      "avif": "images/opt/sao-paulo-480.avif 480w, images/opt/sao-paulo-960.avif 960w",
+      "webp": "images/opt/sao-paulo-480.webp 480w, images/opt/sao-paulo-960.webp 960w"
     },
     "keywords": ["Brazil", "city", "country"],
     "tokens": {
@@ -910,7 +942,9 @@
       "credit": "Diego Delso",
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Taj_Mahal-Agra_India0023.JPG"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Taj_Mahal-Agra_India0023.JPG",
+      "avif": "images/opt/taj-mahal-480.avif 480w, images/opt/taj-mahal-960.avif 960w",
+      "webp": "images/opt/taj-mahal-480.webp 480w, images/opt/taj-mahal-960.webp 960w"
     },
     "keywords": ["temple"],
     "tokens": {
@@ -929,7 +963,9 @@
       "credit": "rachel_thecat",
       "license": "CC BY-SA 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bora_Bora_-_Mt_Otemanu.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bora_Bora_-_Mt_Otemanu.jpg",
+      "avif": "images/opt/bora-bora-480.avif 480w, images/opt/bora-bora-960.avif 960w",
+      "webp": "images/opt/bora-bora-480.webp 480w, images/opt/bora-bora-960.webp 960w"
     },
     "keywords": ["beach"],
     "tokens": {
@@ -958,7 +994,9 @@
       "credit": "Donatas Dabravolskas",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Top_Down_View_of_Copacabana_Mosaic_and_Palm_Trees_3.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Top_Down_View_of_Copacabana_Mosaic_and_Palm_Trees_3.jpg",
+      "avif": "images/opt/copacabana-480.avif 480w, images/opt/copacabana-960.avif 960w",
+      "webp": "images/opt/copacabana-480.webp 480w, images/opt/copacabana-960.webp 960w"
     },
     "keywords": ["beach"],
     "tokens": {

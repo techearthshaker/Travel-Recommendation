@@ -124,12 +124,31 @@
         </p>
       </header>
       <figure class="guide-photo">
-        <img
-          src="../../images/ta-prohm.jpg"
-          alt="Moss-covered carved stone pediment at Ta Prohm showing a row of seated figures"
-          width="1280"
-          height="853"
-        />
+        <picture
+          ><source
+            type="image/avif"
+            srcset="
+              ../../images/opt/ta-prohm-480.avif   480w,
+              ../../images/opt/ta-prohm-960.avif   960w,
+              ../../images/opt/ta-prohm-1280.avif 1280w
+            "
+            sizes="(max-width: 52rem) 100vw, 52rem" />
+          <source
+            type="image/webp"
+            srcset="
+              ../../images/opt/ta-prohm-480.webp   480w,
+              ../../images/opt/ta-prohm-960.webp   960w,
+              ../../images/opt/ta-prohm-1280.webp 1280w
+            "
+            sizes="(max-width: 52rem) 100vw, 52rem" />
+          <img
+            src="../../images/ta-prohm.jpg"
+            alt="Moss-covered carved stone pediment at Ta Prohm showing a row of seated figures"
+            width="1280"
+            height="853"
+            fetchpriority="high"
+            decoding="async"
+        /></picture>
         <figcaption class="photo-credit">
           Photo:
           <a

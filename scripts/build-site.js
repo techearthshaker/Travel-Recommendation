@@ -9,6 +9,7 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { format } from "prettier";
 import { searchTokens } from "../search.js";
+import { loadManifest, srcset } from "./build-images.js";
 
 export const REQUIRED_FACTS = [
   "hours",
@@ -102,13 +103,34 @@ function factBlock(type, fact) {
 </section>`;
 }
 
-function photo(image, prefix, { eager = false } = {}) {
+// Sizes hints for the browser: how wide each kind of image is drawn.
+export const SIZES = {
+  guide: "(max-width: 52rem) 100vw, 52rem",
+  card: "(max-width: 30rem) 100vw, 20rem",
+};
+
+// A <picture> with AVIF and WebP copies (scripts/build-images.js) and the original JPEG as the
+// fallback. Photos without copies get a plain <img>.
+export function picture(image, prefix, images = {}, { sizes = SIZES.card, eager = false } = {}) {
+  const entry = images[image.src];
+  const img = `<img src="${prefix}${escapeHtml(image.src)}" alt="${escapeHtml(image.alt)}" width="${image.width}" height="${image.height}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async" />`;
+  if (!entry) return img;
+  const sources = ["avif", "webp"]
+    .map(
+      (ext) =>
+        `<source type="image/${ext}" srcset="${escapeHtml(srcset(image.src, entry, ext, prefix))}" sizes="${sizes}" />`,
+    )
+    .join("");
+  return `<picture>${sources}${img}</picture>`;
+}
+
+function photo(image, prefix, { eager = false, images = {} } = {}) {
   if (!image) return "";
   const license = image.licenseUrl
     ? `<a href="${escapeHtml(image.licenseUrl)}" target="_blank" rel="noopener">${escapeHtml(image.license)}</a>`
     : escapeHtml(image.license);
   return `<figure class="guide-photo">
-  <img src="${prefix}${escapeHtml(image.src)}" alt="${escapeHtml(image.alt)}" width="${image.width}" height="${image.height}"${eager ? "" : ' loading="lazy"'} />
+  ${picture(image, prefix, images, { sizes: SIZES.guide, eager })}
   <figcaption class="photo-credit">Photo: <a href="${escapeHtml(image.sourceUrl)}" target="_blank" rel="noopener">${escapeHtml(image.credit)}</a>, ${license}</figcaption>
 </figure>`;
 }
@@ -308,7 +330,7 @@ ${breadcrumbNav(crumbs, prefix)}
   <h1>${escapeHtml(site.name)}</h1>
   <p class="guide-summary">${inline(site.summary)}</p>
 </header>
-${photo(site.image, prefix, { eager: true })}
+${photo(site.image, prefix, { eager: true, images: ctx.images })}
 <nav class="toc" aria-label="On this page">
   <ul>
     <li><a href="#overview">Overview</a></li>
@@ -411,7 +433,7 @@ export function renderDestination(destination, ctx) {
     .map(
       (s) => `<li class="site-card" data-tradition="${escapeHtml(s.tradition ?? "")}">
   <a href="../../sites/${s.slug}/">
-    ${s.image ? `<img src="${prefix}${escapeHtml(s.image.src)}" alt="${escapeHtml(s.image.alt)}" width="${s.image.width}" height="${s.image.height}" loading="lazy" />` : ""}
+    ${s.image ? picture(s.image, prefix, ctx.images) : ""}
     <h3>${escapeHtml(s.name)}</h3>
   </a>
   <p>${escapeHtml(s.summary)}</p>
@@ -428,7 +450,7 @@ ${breadcrumbNav(crumbs, prefix)}
   <h1>${escapeHtml(destination.title ?? destination.name)}</h1>
   <p class="guide-summary">${inline(destination.summary)}</p>
 </header>
-${photo(destination.image, prefix, { eager: true })}
+${photo(destination.image, prefix, { eager: true, images: ctx.images })}
 <section id="overview"><h2>Overview</h2>${paragraphs(destination.overview)}</section>
 <section id="sites">
   <h2>Sites to visit</h2>
@@ -538,6 +560,17 @@ ${
   });
 }
 
+// Adds AVIF and WebP srcsets to an image for the home page results (travel_recommendation.js).
+function withSrcset(image, images = {}) {
+  const entry = image && images[image.src];
+  if (!entry) return image;
+  return {
+    ...image,
+    avif: srcset(image.src, entry, "avif"),
+    webp: srcset(image.src, entry, "webp"),
+  };
+}
+
 // One entry per thing the home page search can find.
 export function buildSearchIndex(ctx, legacy) {
   const entries = [];
@@ -616,6 +649,7 @@ export function buildSearchIndex(ctx, legacy) {
   }
   return entries.map((e) => ({
     ...e,
+    image: withSrcset(e.image, ctx.images),
     tokens: {
       name: searchTokens(e.name),
       keywords: searchTokens(e.keywords.join(" ")),
@@ -685,6 +719,7 @@ export async function buildAll() {
     checklists: readJsonDir("content/checklists"),
     offers: JSON.parse(readFileSync("go/config.json", "utf8")).offers,
     email: config.email,
+    images: loadManifest(),
   };
   for (const item of [...ctx.sites, ...ctx.destinations]) {
     if (item.status === "published") {
