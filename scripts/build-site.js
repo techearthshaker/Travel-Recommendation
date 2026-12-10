@@ -161,6 +161,7 @@ function layout({
     <link rel="canonical" href="${canonical}" />
     <link rel="stylesheet" href="${prefix}travel_recommendation.css" />
     ${head}
+    <link rel="icon" href="${prefix}favicon.svg" type="image/svg+xml" />
     ${ld}
   </head>
   <body class="guide-page">

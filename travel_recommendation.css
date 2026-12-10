@@ -190,33 +190,6 @@ body::before {
   margin-top: 12px;
 }
 
-.social-media {
-  position: absolute;
-  top: 50%;
-  left: 20px;
-  transform: translateY(-50%);
-}
-
-.social-media a {
-  display: block;
-  margin: 10px 0;
-}
-
-/* Style all font awesome icons */
-.fa {
-  padding: 10px;
-  font-size: 40px;
-  width: 50px;
-  text-align: center;
-  text-decoration: none;
-  color: white;
-}
-
-/* Add a hover effect if you want */
-.fa:hover {
-  opacity: 0.7;
-}
-
 .about-us {
   color: white;
   padding: 40px 80px 40px 120px;
@@ -677,6 +650,11 @@ body::before {
   font-size: 0.85rem;
 }
 
+/* Room to tap each source link on a phone (at least 24px apart). */
+.sources li + li {
+  margin-top: 0.6rem;
+}
+
 /* Home page search results */
 .card .badge {
   display: inline-block;
@@ -783,17 +761,6 @@ picture {
 
   .right form {
     margin-right: 0;
-  }
-
-  .social-media {
-    position: static;
-    display: flex;
-    justify-content: center;
-    transform: none;
-  }
-
-  .social-media a {
-    margin: 0 4px;
   }
 }
 
@@ -928,7 +895,7 @@ html[data-booking-position="above"] [data-ab-slot="above"] {
   padding: 0.6rem 1.2rem;
   border: none;
   border-radius: 4px;
-  background: #16a085;
+  background: #0b6e4f;
   color: #fff;
   font-size: 1rem;
   cursor: pointer;
