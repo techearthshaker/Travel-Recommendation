@@ -1,0 +1,117 @@
+{
+  "slug": "kyoto",
+  "name": "Kyoto",
+  "title": "Visiting Kyoto's temples and shrines",
+  "country": "Japan",
+  "countryCode": "JP",
+  "kicker": "Japan · Planning guide",
+  "status": "draft",
+  "requiredFacts": ["ticket_price", "hours", "dress_code", "best_time", "getting_there"],
+  "keywords": ["Kyoto", "Japan", "temples", "shrines", "Zen", "Shinto", "itinerary", "UNESCO"],
+  "summary": "How to plan two days among Kyoto's great temples and shrines: which to see, in what order to beat the crowds, what tickets cost, and how to pray at a shrine and a temple.",
+  "image": {
+    "src": "images/kyoto.jpg",
+    "alt": "The great wooden gate of Higashi-Honganji in Kyoto, reflected in a pool of water",
+    "credit": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Founder%27s_Hall_gate_of_Higashi-Honganji_Temple,_with_water_reflection,_Kyoto,_Japan.jpg",
+    "width": 1000,
+    "height": 666
+  },
+  "overview": [
+    "Kyoto was Japan's imperial capital for more than a thousand years, from 794 to 1868. It has some 1,600 Buddhist temples and hundreds of Shinto shrines, and seventeen of its temples, shrines and castles make up the Historic Monuments of Ancient Kyoto, a UNESCO World Heritage Site.",
+    "The famous sites are spread across the city, in Higashiyama in the east, Arashiyama in the west and the northern hills. Group them by area, start early, and you can see the highlights in two days. Most are places of daily worship: see our checklist for how to pray at a shrine and at a temple."
+  ],
+  "facts": {
+    "ticket_price": {
+      "text": [
+        "Most famous temples charge an entry fee of **400 to 600 yen**: Kinkaku-ji and Ginkaku-ji 500 yen, Kiyomizu-dera about 500 yen, and Tenryū-ji 500 yen for the garden plus 300 yen for the halls. Many shrines, including **Fushimi Inari, are free**.",
+        "Special openings of halls and gardens in spring and autumn cost extra. Small temples often take cash only."
+      ],
+      "source": "https://kyoto.travel/en/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "hours": {
+      "text": "Most temples open between 8:00 and 9:00 and close at about 16:30 or 17:00, earlier in winter. Kiyomizu-dera opens at 6:00, and Fushimi Inari's grounds are open 24 hours.",
+      "source": "https://kyoto.travel/en/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "dress_code": {
+      "text": "There is no strict dress code, but dress neatly and take your hat off in halls. Wear shoes that slip off easily and socks without holes: you'll take your shoes off at many halls. See the checklist for shrine and temple manners.",
+      "source": "https://kyoto.travel/en/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "best_time": {
+      "text": "Cherry blossom (late March to early April) and autumn leaves (mid to late November) are the most beautiful and by far the busiest times. Winter and early summer are quieter. Each day, start at opening time: the big sites are crowded from about 9:30.",
+      "source": "https://kyoto.travel/en/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "getting_there": {
+      "text": "Kyoto Station is on the Tokaido Shinkansen, about 2 hours 15 minutes from Tokyo. From Kansai International Airport, the JR Haruka express takes about 75 minutes. In the city, combine trains with walking: buses are slow and crowded. An IC card such as ICOCA works on trains and buses.",
+      "source": "https://kyoto.travel/en/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    }
+  },
+  "sections": [
+    {
+      "id": "two-day-plan",
+      "title": "Kyoto's temples and shrines in two days",
+      "paragraphs": [
+        "This plan groups sites by area and starts each day early, when the famous places are quiet."
+      ],
+      "list": [
+        "**Day 1, 6:00:** [Kiyomizu-dera](../../sites/kiyomizu-dera/) at opening time, then walk down through Sannenzaka and Ninenzaka to Yasaka Shrine and Gion.",
+        "**Day 1, afternoon:** Bus to [Ginkaku-ji](../../sites/ginkaku-ji/), then walk south along the Philosopher's Path towards Nanzen-ji.",
+        "**Day 2, 7:00:** Train to Arashiyama: the bamboo grove before the crowds, then [Tenryū-ji](../../sites/tenryu-ji/) when it opens at 8:30.",
+        "**Day 2, late morning:** Bus to [Kinkaku-ji](../../sites/kinkaku-ji/), and Ryōan-ji's rock garden nearby.",
+        "**Day 2, evening:** [Fushimi Inari Taisha](../../sites/fushimi-inari-taisha/), open all night, when the torii paths are quiet."
+      ]
+    },
+    {
+      "id": "shrine-or-temple",
+      "title": "Shrine or temple?",
+      "paragraphs": [
+        "A **shrine** (jinja, or taisha for a grand shrine) is Shinto: look for a torii gate and a rope with paper streamers. Pray with two bows, two claps and one bow. A **temple** (tera or -ji) is Buddhist: look for a large gate with guardian statues, incense and a pagoda. Pray quietly with palms together, without clapping.",
+        "For centuries the two were closely mixed, and you'll find small shrines inside temples, such as the Jishu Shrine in Kiyomizu-dera. Follow the custom of the building in front of you."
+      ]
+    },
+    {
+      "id": "crowds",
+      "title": "Kyoto, crowds and residents",
+      "paragraphs": [
+        "Kyoto is one of the most visited cities in the world, and residents struggle with crowded buses and streets. Travel light (use luggage delivery or station lockers rather than wheeling cases on buses), walk or take the train where you can, and visit some of the city's many quieter temples as well as the famous ones.",
+        "In Gion, some private lanes ban photography, and geiko and maiko are on their way to work: don't follow or stop them for photos."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How many days do I need for Kyoto's temples?",
+      "a": "Two full days cover the most famous sites. Three or four let you add Nara as a day trip, quieter temples and a temple stay or Zen meditation session."
+    },
+    {
+      "q": "Is there a combined ticket for Kyoto's temples?",
+      "a": "No. Each temple sells its own ticket. Bus and subway day passes can save money on transport."
+    },
+    {
+      "q": "Can I collect goshuin in Kyoto?",
+      "a": "Yes. Most temples and shrines write goshuin seals at their offices, usually for a few hundred yen. Buy a goshuin book first, and visit to pray before asking."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Kyoto City Official Travel Guide",
+      "url": "https://kyoto.travel/en/"
+    },
+    {
+      "name": "UNESCO World Heritage Centre: Historic Monuments of Ancient Kyoto",
+      "url": "https://whc.unesco.org/en/list/688"
+    }
+  ]
+}

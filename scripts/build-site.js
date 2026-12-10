@@ -282,7 +282,13 @@ export function bookModule(site, offers, { slot } = {}) {
 </section>`;
 }
 
-const CHECKLIST_FOR = { buddhist: "buddhist-etiquette", "multi-faith": "buddhist-etiquette" };
+const CHECKLIST_FOR = {
+  buddhist: "buddhist-etiquette",
+  "multi-faith": "buddhist-etiquette",
+  shinto: "japan-shrine-temple-etiquette",
+};
+// A site can name its own checklist, e.g. Japanese Buddhist temples use the Japan checklist.
+export const checklistFor = (site) => site.checklist ?? CHECKLIST_FOR[site.tradition];
 
 function toursSection(site, offers) {
   const links = (site.tours ?? []).filter((t) => offers[t.partner]?.[t.offer]);
@@ -294,7 +300,7 @@ function toursSection(site, offers) {
         )
         .join("")}</ul>
        <p class="fact-meta">We may earn a commission if you book through these links. <a href="../../disclosure.html">How we make money</a>.</p>`
-    : `<p>We're still choosing which tours and guides to recommend here. Until then, you can hire a licensed guide in Siem Reap: ask to see the official guide licence before you agree a price.</p>`;
+    : `<p>We're still choosing which tours and guides to recommend here. Until then, you can hire a licensed local guide: ask to see their guide licence before you agree a price.</p>`;
   return `<section id="tours"><h2>Tours and guides</h2>${body}</section>`;
 }
 
@@ -316,7 +322,7 @@ export function renderSite(site, ctx) {
   const draft = site.status !== "published";
   const canonical = `${ctx.siteUrl}/sites/${site.slug}/`;
   const facts = site.facts ?? {};
-  const checklist = ctx.checklists.find((c) => c.slug === CHECKLIST_FOR[site.tradition]);
+  const checklist = ctx.checklists.find((c) => c.slug === checklistFor(site));
   const nearby = (site.nearby ?? [])
     .map((slug) => ctx.sites.find((s) => s.slug === slug))
     .filter(Boolean);
@@ -562,7 +568,7 @@ export function renderChecklist(checklist, ctx) {
   if (checklist.items.length > 15) {
     throw new Error(`${checklist.slug}: a checklist has at most 15 items (PRD A4)`);
   }
-  const related = ctx.sites.filter((s) => CHECKLIST_FOR[s.tradition] === checklist.slug);
+  const related = ctx.sites.filter((s) => checklistFor(s) === checklist.slug);
   const body = `
 ${breadcrumbNav(crumbs, prefix)}
 <header class="guide-header">

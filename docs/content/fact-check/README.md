@@ -39,29 +39,36 @@ Facts that change often (hours, prices) should be checked again every 6 months.
 
 ## Worksheets
 
-| Page                               | Worksheet                                                  |
-| ---------------------------------- | ---------------------------------------------------------- |
-| Siem Reap hub                      | [siem-reap.md](siem-reap.md)                               |
-| Angkor Wat                         | [angkor-wat.md](angkor-wat.md)                             |
-| Bayon                              | [bayon.md](bayon.md)                                       |
-| Ta Prohm                           | [ta-prohm.md](ta-prohm.md)                                 |
-| Banteay Srei                       | [banteay-srei.md](banteay-srei.md)                         |
-| Preah Khan                         | [preah-khan.md](preah-khan.md)                             |
-| Baphuon                            | [baphuon.md](baphuon.md)                                   |
-| Phnom Bakheng                      | [phnom-bakheng.md](phnom-bakheng.md)                       |
-| Pre Rup                            | [pre-rup.md](pre-rup.md)                                   |
-| Neak Pean                          | [neak-pean.md](neak-pean.md)                               |
-| Bangkok hub                        | [bangkok.md](bangkok.md)                                   |
-| Wat Phra Kaew and the Grand Palace | [wat-phra-kaew.md](wat-phra-kaew.md)                       |
-| Wat Pho                            | [wat-pho.md](wat-pho.md)                                   |
-| Wat Arun                           | [wat-arun.md](wat-arun.md)                                 |
-| Wat Saket and the Golden Mount     | [wat-saket.md](wat-saket.md)                               |
-| Wat Benchamabophit                 | [wat-benchamabophit.md](wat-benchamabophit.md)             |
-| Ayutthaya hub                      | [ayutthaya.md](ayutthaya.md)                               |
-| Wat Phra Si Sanphet                | [wat-phra-si-sanphet.md](wat-phra-si-sanphet.md)           |
-| Wat Mahathat, Ayutthaya            | [wat-mahathat-ayutthaya.md](wat-mahathat-ayutthaya.md)     |
-| Wat Chaiwatthanaram                | [wat-chaiwatthanaram.md](wat-chaiwatthanaram.md)           |
-| Chiang Mai hub                     | [chiang-mai.md](chiang-mai.md)                             |
-| Wat Phra That Doi Suthep           | [wat-phra-that-doi-suthep.md](wat-phra-that-doi-suthep.md) |
-| Wat Chedi Luang                    | [wat-chedi-luang.md](wat-chedi-luang.md)                   |
-| Buddhist etiquette                 | [buddhist-etiquette.md](buddhist-etiquette.md)             |
+| Page                                        | Worksheet                                                            |
+| ------------------------------------------- | -------------------------------------------------------------------- |
+| Siem Reap hub                               | [siem-reap.md](siem-reap.md)                                         |
+| Angkor Wat                                  | [angkor-wat.md](angkor-wat.md)                                       |
+| Bayon                                       | [bayon.md](bayon.md)                                                 |
+| Ta Prohm                                    | [ta-prohm.md](ta-prohm.md)                                           |
+| Banteay Srei                                | [banteay-srei.md](banteay-srei.md)                                   |
+| Preah Khan                                  | [preah-khan.md](preah-khan.md)                                       |
+| Baphuon                                     | [baphuon.md](baphuon.md)                                             |
+| Phnom Bakheng                               | [phnom-bakheng.md](phnom-bakheng.md)                                 |
+| Pre Rup                                     | [pre-rup.md](pre-rup.md)                                             |
+| Neak Pean                                   | [neak-pean.md](neak-pean.md)                                         |
+| Bangkok hub                                 | [bangkok.md](bangkok.md)                                             |
+| Wat Phra Kaew and the Grand Palace          | [wat-phra-kaew.md](wat-phra-kaew.md)                                 |
+| Wat Pho                                     | [wat-pho.md](wat-pho.md)                                             |
+| Wat Arun                                    | [wat-arun.md](wat-arun.md)                                           |
+| Wat Saket and the Golden Mount              | [wat-saket.md](wat-saket.md)                                         |
+| Wat Benchamabophit                          | [wat-benchamabophit.md](wat-benchamabophit.md)                       |
+| Ayutthaya hub                               | [ayutthaya.md](ayutthaya.md)                                         |
+| Wat Phra Si Sanphet                         | [wat-phra-si-sanphet.md](wat-phra-si-sanphet.md)                     |
+| Wat Mahathat, Ayutthaya                     | [wat-mahathat-ayutthaya.md](wat-mahathat-ayutthaya.md)               |
+| Wat Chaiwatthanaram                         | [wat-chaiwatthanaram.md](wat-chaiwatthanaram.md)                     |
+| Chiang Mai hub                              | [chiang-mai.md](chiang-mai.md)                                       |
+| Wat Phra That Doi Suthep                    | [wat-phra-that-doi-suthep.md](wat-phra-that-doi-suthep.md)           |
+| Wat Chedi Luang                             | [wat-chedi-luang.md](wat-chedi-luang.md)                             |
+| Kyoto hub                                   | [kyoto.md](kyoto.md)                                                 |
+| Fushimi Inari Taisha                        | [fushimi-inari-taisha.md](fushimi-inari-taisha.md)                   |
+| Kiyomizu-dera                               | [kiyomizu-dera.md](kiyomizu-dera.md)                                 |
+| Kinkaku-ji                                  | [kinkaku-ji.md](kinkaku-ji.md)                                       |
+| Tenryū-ji                                   | [tenryu-ji.md](tenryu-ji.md)                                         |
+| Ginkaku-ji                                  | [ginkaku-ji.md](ginkaku-ji.md)                                       |
+| Buddhist etiquette                          | [buddhist-etiquette.md](buddhist-etiquette.md)                       |
+| Shinto shrine and Japanese temple etiquette | [japan-shrine-temple-etiquette.md](japan-shrine-temple-etiquette.md) |

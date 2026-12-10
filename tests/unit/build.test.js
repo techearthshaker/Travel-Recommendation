@@ -2,6 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
 import {
+  checklistFor,
   guideTitle,
   inline,
   isVerified,
@@ -85,4 +86,17 @@ test("guide titles stay within 70 characters", () => {
     guideTitle("Wat Phra Kaew and the Grand Palace"),
     "Wat Phra Kaew and the Grand Palace: visitor guide | Threshold",
   );
+});
+
+test("each guide links to the right etiquette checklist", () => {
+  assert.equal(checklistFor({ tradition: "buddhist" }), "buddhist-etiquette");
+  assert.equal(checklistFor({ tradition: "shinto" }), "japan-shrine-temple-etiquette");
+  // Japanese Buddhist temples use the Japan checklist, not the Southeast Asia one.
+  assert.equal(
+    checklistFor({ tradition: "buddhist", checklist: "japan-shrine-temple-etiquette" }),
+    "japan-shrine-temple-etiquette",
+  );
+  const html = readFileSync("sites/kinkaku-ji/index.html", "utf8");
+  assert.match(html, /checklists\/japan-shrine-temple-etiquette\//);
+  assert.doesNotMatch(html, /checklists\/buddhist-etiquette\//);
 });
