@@ -124,14 +124,31 @@
         </p>
       </header>
       <figure class="guide-photo">
-        <img
-          src="../../images/wat-chaiwatthanaram.jpg"
-          alt="The tall central prang of Wat Chaiwatthanaram surrounded by smaller towers, under a blue sky"
-          width="1280"
-          height="853"
-          fetchpriority="high"
-          decoding="async"
-        />
+        <picture
+          ><source
+            type="image/avif"
+            srcset="
+              ../../images/opt/wat-chaiwatthanaram-480.avif   480w,
+              ../../images/opt/wat-chaiwatthanaram-960.avif   960w,
+              ../../images/opt/wat-chaiwatthanaram-1280.avif 1280w
+            "
+            sizes="(max-width: 52rem) 100vw, 52rem" />
+          <source
+            type="image/webp"
+            srcset="
+              ../../images/opt/wat-chaiwatthanaram-480.webp   480w,
+              ../../images/opt/wat-chaiwatthanaram-960.webp   960w,
+              ../../images/opt/wat-chaiwatthanaram-1280.webp 1280w
+            "
+            sizes="(max-width: 52rem) 100vw, 52rem" />
+          <img
+            src="../../images/wat-chaiwatthanaram.jpg"
+            alt="The central prang of Wat Chaiwatthanaram and the smaller towers around it, floodlit gold against a dark blue evening sky"
+            width="1280"
+            height="853"
+            fetchpriority="high"
+            decoding="async"
+        /></picture>
         <figcaption class="photo-credit">
           Photo:
           <a

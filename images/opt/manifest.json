@@ -22,7 +22,16 @@
   "images/tokyo.jpg": { "width": 1000, "height": 563, "widths": [480, 960] },
   "images/wat-arun.jpg": { "width": 1280, "height": 989, "widths": [480, 960, 1280] },
   "images/wat-benchamabophit.jpg": { "width": 1280, "height": 960, "widths": [480, 960, 1280] },
+  "images/wat-chaiwatthanaram.jpg": { "width": 1280, "height": 853, "widths": [480, 960, 1280] },
+  "images/wat-chedi-luang.jpg": { "width": 1280, "height": 853, "widths": [480, 960, 1280] },
+  "images/wat-mahathat-ayutthaya.jpg": { "width": 1280, "height": 960, "widths": [480, 960, 1280] },
   "images/wat-pho.jpg": { "width": 1280, "height": 728, "widths": [480, 960, 1280] },
   "images/wat-phra-kaew.jpg": { "width": 1280, "height": 928, "widths": [480, 960, 1280] },
+  "images/wat-phra-si-sanphet.jpg": { "width": 1280, "height": 853, "widths": [480, 960, 1280] },
+  "images/wat-phra-that-doi-suthep.jpg": {
+    "width": 1280,
+    "height": 914,
+    "widths": [480, 960, 1280]
+  },
   "images/wat-saket.jpg": { "width": 1280, "height": 982, "widths": [480, 960, 1280] }
 }

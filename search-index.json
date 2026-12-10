@@ -822,13 +822,15 @@
     "summary": "A great Khmer-style prang and its ring of towers on the west bank of the Chao Phraya, built by King Prasat Thong. Ayutthaya's most beautiful ruin at sunset.",
     "image": {
       "src": "images/wat-chaiwatthanaram.jpg",
-      "alt": "The tall central prang of Wat Chaiwatthanaram surrounded by smaller towers, under a blue sky",
+      "alt": "The central prang of Wat Chaiwatthanaram and the smaller towers around it, floodlit gold against a dark blue evening sky",
       "credit": "JJ Harrison",
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wat_Chai_Watthanaram_-_Ayutthaya.jpg",
       "width": 1280,
-      "height": 853
+      "height": 853,
+      "avif": "images/opt/wat-chaiwatthanaram-480.avif 480w, images/opt/wat-chaiwatthanaram-960.avif 960w, images/opt/wat-chaiwatthanaram-1280.avif 1280w",
+      "webp": "images/opt/wat-chaiwatthanaram-480.webp 480w, images/opt/wat-chaiwatthanaram-960.webp 960w, images/opt/wat-chaiwatthanaram-1280.webp 1280w"
     },
     "draft": true,
     "keywords": [
@@ -901,13 +903,15 @@
     "summary": "The great ruined chedi in the heart of Chiang Mai's old city, which once held the Emerald Buddha. Come for the chedi, the city pillar shrine and a chat with the monks.",
     "image": {
       "src": "images/wat-chedi-luang.jpg",
-      "alt": "The massive brick chedi of Wat Chedi Luang, its top broken off, with elephant statues around its base",
+      "alt": "The massive brick chedi of Wat Chedi Luang, its top broken off, with a naga stairway leading up its side",
       "credit": "Vyacheslav Argenberg",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wat_Chedi_Luang,_Stupa,_Chiang_Mai,_Thailand.jpg",
       "width": 1280,
-      "height": 853
+      "height": 853,
+      "avif": "images/opt/wat-chedi-luang-480.avif 480w, images/opt/wat-chedi-luang-960.avif 960w, images/opt/wat-chedi-luang-1280.avif 1280w",
+      "webp": "images/opt/wat-chedi-luang-480.webp 480w, images/opt/wat-chedi-luang-960.webp 960w, images/opt/wat-chedi-luang-1280.webp 1280w"
     },
     "draft": true,
     "keywords": [
@@ -988,7 +992,9 @@
       "licenseUrl": null,
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_head_of_Buddha_in_Wat_Mahathat.JPG",
       "width": 1280,
-      "height": 960
+      "height": 960,
+      "avif": "images/opt/wat-mahathat-ayutthaya-480.avif 480w, images/opt/wat-mahathat-ayutthaya-960.avif 960w, images/opt/wat-mahathat-ayutthaya-1280.avif 1280w",
+      "webp": "images/opt/wat-mahathat-ayutthaya-480.webp 480w, images/opt/wat-mahathat-ayutthaya-960.webp 960w, images/opt/wat-mahathat-ayutthaya-1280.webp 1280w"
     },
     "draft": true,
     "keywords": [
@@ -1225,7 +1231,9 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Three_Chedi(s)_of_Wat_Phra_Si_Sanphet.jpg",
       "width": 1280,
-      "height": 853
+      "height": 853,
+      "avif": "images/opt/wat-phra-si-sanphet-480.avif 480w, images/opt/wat-phra-si-sanphet-960.avif 960w, images/opt/wat-phra-si-sanphet-1280.avif 1280w",
+      "webp": "images/opt/wat-phra-si-sanphet-480.webp 480w, images/opt/wat-phra-si-sanphet-960.webp 960w, images/opt/wat-phra-si-sanphet-1280.webp 1280w"
     },
     "draft": true,
     "keywords": [
@@ -1293,13 +1301,15 @@
     "summary": "Northern Thailand's most sacred temple, on a forested mountain above Chiang Mai. Climb the naga staircase to a golden chedi that holds a relic of the Buddha.",
     "image": {
       "src": "images/wat-phra-that-doi-suthep.jpg",
-      "alt": "The golden chedi of Wat Phra That Doi Suthep surrounded by golden umbrellas and shrines",
-      "credit": "Starfizzure",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wat_Phra_That_Doi_Suthep,_January_2025_(2).jpg",
+      "alt": "The golden chedi of Wat Phra That Doi Suthep beside a golden ceremonial umbrella, with pilgrims and Buddha images on the terrace",
+      "credit": "Supanut Arunoprayote",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wat_Phra_That_Doi_Suthep_(I).jpg",
       "width": 1280,
-      "height": 853
+      "height": 914,
+      "avif": "images/opt/wat-phra-that-doi-suthep-480.avif 480w, images/opt/wat-phra-that-doi-suthep-960.avif 960w, images/opt/wat-phra-that-doi-suthep-1280.avif 1280w",
+      "webp": "images/opt/wat-phra-that-doi-suthep-480.webp 480w, images/opt/wat-phra-that-doi-suthep-960.webp 960w, images/opt/wat-phra-that-doi-suthep-1280.webp 1280w"
     },
     "draft": true,
     "keywords": [
@@ -1516,7 +1526,9 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Three_Chedi(s)_of_Wat_Phra_Si_Sanphet.jpg",
       "width": 1280,
-      "height": 853
+      "height": 853,
+      "avif": "images/opt/wat-phra-si-sanphet-480.avif 480w, images/opt/wat-phra-si-sanphet-960.avif 960w, images/opt/wat-phra-si-sanphet-1280.avif 1280w",
+      "webp": "images/opt/wat-phra-si-sanphet-480.webp 480w, images/opt/wat-phra-si-sanphet-960.webp 960w, images/opt/wat-phra-si-sanphet-1280.webp 1280w"
     },
     "draft": true,
     "keywords": [
@@ -1626,13 +1638,15 @@
     "summary": "How to plan a visit to the temples of Chiang Mai, the old Lanna capital: the old city and Doi Suthep, tickets, dress, monk chats and the festivals worth timing a trip around.",
     "image": {
       "src": "images/wat-phra-that-doi-suthep.jpg",
-      "alt": "The golden chedi of Wat Phra That Doi Suthep, ringed by golden umbrellas",
-      "credit": "Starfizzure",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wat_Phra_That_Doi_Suthep,_January_2025_(2).jpg",
+      "alt": "The golden chedi of Wat Phra That Doi Suthep, with a golden ceremonial umbrella and Lanna-style halls around the terrace",
+      "credit": "Supanut Arunoprayote",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wat_Phra_That_Doi_Suthep_(I).jpg",
       "width": 1280,
-      "height": 853
+      "height": 914,
+      "avif": "images/opt/wat-phra-that-doi-suthep-480.avif 480w, images/opt/wat-phra-that-doi-suthep-960.avif 960w, images/opt/wat-phra-that-doi-suthep-1280.avif 1280w",
+      "webp": "images/opt/wat-phra-that-doi-suthep-480.webp 480w, images/opt/wat-phra-that-doi-suthep-960.webp 960w, images/opt/wat-phra-that-doi-suthep-1280.webp 1280w"
     },
     "draft": true,
     "keywords": [
