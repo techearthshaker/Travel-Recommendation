@@ -5,7 +5,7 @@ export default [
   { ignores: ["node_modules/", "test-results/", "playwright-report/", "public/"] },
   js.configs.recommended,
   {
-    files: ["contact.js", "hub.js", "signup.js", "print.js"],
+    files: ["contact.js", "hub.js", "signup.js", "print.js", "ab.js"],
     languageOptions: { sourceType: "script", globals: globals.browser },
   },
   {

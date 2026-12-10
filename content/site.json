@@ -8,5 +8,11 @@
     "title": "Get the temple etiquette checklist and new guides",
     "pitch": "One email a week: a sacred site worth the trip, festivals coming up and practical tips. We start with our printable Buddhist temple etiquette checklist.",
     "note": "Set provider and endpoint once the email platform is chosen (see docs/email/README.md). Until then the signup form is hidden."
+  },
+  "experiments": {
+    "bookingPosition": {
+      "enabled": true,
+      "note": "A/B test v1: the 'Book this visit' module above or below the opening hours (docs/experiments.md). It only runs on guides that have at least one tour with a partner offer. Set enabled to false to show everyone the control (below)."
+    }
   }
 }
