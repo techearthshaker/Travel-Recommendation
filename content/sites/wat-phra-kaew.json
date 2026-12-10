@@ -19,7 +19,16 @@
   "status": "draft",
   "keywords": ["Emerald Buddha", "Grand Palace", "Ramakien", "Rattanakosin", "royal", "Rama I"],
   "summary": "Thailand's most sacred temple, home of the Emerald Buddha, inside the walls of the Grand Palace. Gilded spires, guardian giants and a gallery of murals telling the Ramakien.",
-  "image": null,
+  "image": {
+    "src": "images/wat-phra-kaew.jpg",
+    "alt": "The Royal Pantheon at Wat Phra Kaew, with a golden chedi on each side, under a cloudy blue sky",
+    "credit": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%A3%E0%B8%B1%E0%B8%95%E0%B8%99%E0%B8%A8%E0%B8%B2%E0%B8%AA%E0%B8%94%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%A7_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_-_Wat_Phra_Kaew,_Temple_of_Emerald_Buddha,_Bangkok,_Thailand.jpg",
+    "width": 1280,
+    "height": 928
+  },
   "overview": [
     "Wat Phra Kaew was built in 1782, when King Rama I moved the capital across the river and founded Bangkok. It stands inside the Grand Palace grounds and has no monks living in it: it is the royal chapel, where the most important ceremonies of the Thai state take place.",
     "Its heart is the Emerald Buddha, a small seated image carved from green stone, about 66 cm tall. It is the most revered Buddha image in Thailand. Three times a year, at the change of the seasons, its robes are changed in a royal ceremony.",

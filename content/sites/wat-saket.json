@@ -14,7 +14,16 @@
   "status": "draft",
   "keywords": ["Golden Mount", "Phu Khao Thong", "relic", "sunset", "view", "bells"],
   "summary": "A golden chedi on top of a man-made hill, reached by a winding stair past bells and small shrines. The best view over old Bangkok, and quieter than the riverside temples.",
-  "image": null,
+  "image": {
+    "src": "images/wat-saket.jpg",
+    "alt": "The golden chedi on top of the Golden Mount, on its white base above trees and rocks",
+    "credit": "Christophe95",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Golden_Mount_of_Wat_Saket.jpg",
+    "width": 1280,
+    "height": 982
+  },
   "overview": [
     "The Golden Mount is an artificial hill in the grounds of Wat Saket, one of the oldest temples in Bangkok. King Rama III began a huge chedi here, but the soft ground could not hold it and it collapsed. Over the following decades the ruin became a hill, and under King Rama V a new golden chedi was built on top.",
     "The chedi holds a relic of the Buddha, which makes the summit a place of pilgrimage. Many Thais walk up to pray and to walk around the chedi, as well as to enjoy the view.",

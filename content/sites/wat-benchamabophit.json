@@ -14,7 +14,16 @@
   "status": "draft",
   "keywords": ["Marble Temple", "Rama V", "Carrara marble", "Dusit", "alms", "monks"],
   "summary": "The Marble Temple, built for King Rama V in white Italian marble. Calm and elegant, with a gallery of Buddha images from across Asia and a morning alms round you can watch.",
-  "image": null,
+  "image": {
+    "src": "images/wat-benchamabophit.jpg",
+    "alt": "The white marble ordination hall of Wat Benchamabophit, with orange tiled roofs, at the end of a paved path",
+    "credit": "PEAK99",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wat_Benchamabophit_5_(2019).jpg",
+    "width": 1280,
+    "height": 960
+  },
   "overview": [
     "Wat Benchamabophit was built from 1899 for King Rama V, near his new palace in the Dusit district. It was designed by Prince Naris, a half-brother of the king, who mixed traditional Thai forms with Italian Carrara marble.",
     "The ordination hall holds a copy of the Phra Buddha Chinnarat, one of Thailand's most admired Buddha images, and the ashes of King Rama V are kept beneath it. The temple appears on the back of the Thai five-baht coin.",

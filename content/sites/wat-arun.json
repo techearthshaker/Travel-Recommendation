@@ -14,7 +14,16 @@
   "status": "draft",
   "keywords": ["Temple of Dawn", "prang", "Thonburi", "porcelain", "Chao Phraya", "sunset"],
   "summary": "The Temple of Dawn rises from the west bank of the Chao Phraya, its towers covered in broken porcelain that glitters in the sun. Bangkok's most famous view at sunset.",
-  "image": null,
+  "image": {
+    "src": "images/wat-arun.jpg",
+    "alt": "The central prang of Wat Arun and its smaller towers lit up in gold at night",
+    "credit": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Templo_Wat_Arun,_Bangkok,_Tailandia,_2013-08-22,_DD_37.jpg",
+    "width": 1280,
+    "height": 989
+  },
   "overview": [
     "Wat Arun stands on the Thonburi side of the river, which was the capital of Siam for 15 years before Bangkok was founded. Its name comes from Aruna, the Indian god of dawn. For a few years in the late 18th century, it housed the Emerald Buddha, before the image was moved across the river to Wat Phra Kaew.",
     "Its great central tower, or prang, was raised to its present height in the early 19th century under Kings Rama II and Rama III. Its tiered shape stands for Mount Meru, the centre of the Hindu and Buddhist universe, and it is decorated with thousands of pieces of coloured Chinese porcelain and seashells.",

@@ -275,6 +275,12 @@ function toursSection(site, offers) {
   return `<section id="tours"><h2>Tours and guides</h2>${body}</section>`;
 }
 
+// Search engines cut titles at about 60–70 characters, so long names get a shorter title.
+export function guideTitle(name) {
+  const full = `${name}: hours, tickets, dress code and tips | Threshold`;
+  return full.length <= 70 ? full : `${name}: visitor guide | Threshold`;
+}
+
 export function renderSite(site, ctx) {
   const prefix = "../../";
   const destination = ctx.destinations.find((d) => d.slug === site.destination);
@@ -377,7 +383,7 @@ ${toursSection(site, ctx.offers)}
     .join("")}</ul></section>`;
 
   return layout({
-    title: `${site.name}: hours, tickets, dress code and tips | Threshold`,
+    title: guideTitle(site.name),
     description: site.summary,
     canonical,
     prefix,
@@ -403,18 +409,23 @@ export function siteMap(sites) {
   const w = 600;
   const h = 360;
   const pad = 60;
+  // Each direction is stretched to fill the map, so it reads clearly even when one site is far
+  // from the rest. That keeps the order and direction of sites but not true distances.
   const x = (lng) => pad + ((lng - minLng) / (maxLng - minLng || 1)) * (w - 2 * pad);
   const y = (lat) => h - pad - ((lat - minLat) / (maxLat - minLat || 1)) * (h - 2 * pad);
   const pins = located
     .map((s) => {
-      const cx = x(s.geo.lng).toFixed(1);
-      const cy = y(s.geo.lat).toFixed(1);
-      return `<a href="../../sites/${s.slug}/"><circle cx="${cx}" cy="${cy}" r="7" /><text x="${cx}" y="${(cy - 12).toFixed(1)}" text-anchor="middle">${escapeHtml(s.name)}</text></a>`;
+      const cx = x(s.geo.lng);
+      const cy = y(s.geo.lat);
+      // Labels near an edge are aligned inwards so they are not cut off.
+      const [anchor, lx] =
+        cx < w / 4 ? ["start", cx - 10] : cx > (w * 3) / 4 ? ["end", cx + 10] : ["middle", cx];
+      return `<a href="../../sites/${s.slug}/"><circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="7" /><text x="${lx.toFixed(1)}" y="${(cy - 12).toFixed(1)}" text-anchor="${anchor}">${escapeHtml(s.name)}</text></a>`;
     })
     .join("");
   return `<figure class="site-map">
   <svg viewBox="0 0 ${w} ${h}" role="img" aria-label="Map showing where each site is, relative to the others">${pins}</svg>
-  <figcaption>Schematic map: positions are to scale, but roads and towns are not shown. North is up.</figcaption>
+  <figcaption>Schematic map: shows which direction each site is from the others, not true distances. North is up.</figcaption>
 </figure>`;
 }
 

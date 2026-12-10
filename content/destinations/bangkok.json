@@ -9,7 +9,16 @@
   "requiredFacts": ["ticket_price", "hours", "dress_code", "best_time", "getting_there"],
   "keywords": ["Bangkok", "Rattanakosin", "Thailand", "temples", "wat", "itinerary", "Chao Phraya"],
   "summary": "How to plan a day or two among Bangkok's great temples: which to see, in what order, what to wear, what tickets cost and how to avoid the scams.",
-  "image": null,
+  "image": {
+    "src": "images/bangkok-grand-palace.jpg",
+    "alt": "The white walls of the Grand Palace, with the golden chedi and spires of Wat Phra Kaew rising behind them",
+    "credit": "Ninara (edit: TSP)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wat_Phra_Kaew_by_Ninara_TSP_edit_crop.jpg",
+    "width": 1280,
+    "height": 704
+  },
   "overview": [
     "Bangkok has hundreds of temples, but the greatest are close together on Rattanakosin Island, the old royal city on the east bank of the Chao Phraya river. The Grand Palace and Wat Phra Kaew, Wat Pho and, across the river, Wat Arun can all be seen in one long morning.",
     "These are working Buddhist temples, not museums. Thais come to pray, make merit and attend ceremonies, and Wat Phra Kaew is the most sacred place in the country. Dress modestly, start early to beat the heat and the crowds, and leave time to sit quietly in at least one temple."

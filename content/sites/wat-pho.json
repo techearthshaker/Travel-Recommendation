@@ -14,7 +14,16 @@
   "status": "draft",
   "keywords": ["Reclining Buddha", "Thai massage", "chedi", "Rama I", "Rattanakosin"],
   "summary": "Home of the 46-metre Reclining Buddha and the birthplace of traditional Thai massage. A large, working temple of shady courtyards, four great chedis and more than a thousand Buddha images.",
-  "image": null,
+  "image": {
+    "src": "images/wat-pho.jpg",
+    "alt": "The gilded Reclining Buddha at Wat Pho, stretching the length of its hall",
+    "credit": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wat_Pho,_Bangkok,_Tailandia,_2013-08-22,_DD_06.jpg",
+    "width": 1280,
+    "height": 728
+  },
   "overview": [
     "Wat Pho is older than Bangkok itself. King Rama I rebuilt it in the 1780s as a royal temple next to his new palace, and King Rama III enlarged it in the 1830s. It is one of the most important temples in the country, and monks still live and study here.",
     "Its most famous image is the Reclining Buddha: 46 metres long and covered in gold leaf, showing the Buddha at the moment he passed into nirvana. The soles of his feet are inlaid with mother-of-pearl in 108 panels of auspicious symbols.",

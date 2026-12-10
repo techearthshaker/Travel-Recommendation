@@ -660,7 +660,18 @@
     "name": "Wat Arun",
     "url": "sites/wat-arun/",
     "summary": "The Temple of Dawn rises from the west bank of the Chao Phraya, its towers covered in broken porcelain that glitters in the sun. Bangkok's most famous view at sunset.",
-    "image": null,
+    "image": {
+      "src": "images/wat-arun.jpg",
+      "alt": "The central prang of Wat Arun and its smaller towers lit up in gold at night",
+      "credit": "Diego Delso",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Templo_Wat_Arun,_Bangkok,_Tailandia,_2013-08-22,_DD_37.jpg",
+      "width": 1280,
+      "height": 989,
+      "avif": "images/opt/wat-arun-480.avif 480w, images/opt/wat-arun-960.avif 960w, images/opt/wat-arun-1280.avif 1280w",
+      "webp": "images/opt/wat-arun-480.webp 480w, images/opt/wat-arun-960.webp 960w, images/opt/wat-arun-1280.webp 1280w"
+    },
     "draft": true,
     "keywords": [
       "Temple of Dawn",
@@ -728,7 +739,18 @@
     "name": "Wat Benchamabophit",
     "url": "sites/wat-benchamabophit/",
     "summary": "The Marble Temple, built for King Rama V in white Italian marble. Calm and elegant, with a gallery of Buddha images from across Asia and a morning alms round you can watch.",
-    "image": null,
+    "image": {
+      "src": "images/wat-benchamabophit.jpg",
+      "alt": "The white marble ordination hall of Wat Benchamabophit, with orange tiled roofs, at the end of a paved path",
+      "credit": "PEAK99",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wat_Benchamabophit_5_(2019).jpg",
+      "width": 1280,
+      "height": 960,
+      "avif": "images/opt/wat-benchamabophit-480.avif 480w, images/opt/wat-benchamabophit-960.avif 960w, images/opt/wat-benchamabophit-1280.avif 1280w",
+      "webp": "images/opt/wat-benchamabophit-480.webp 480w, images/opt/wat-benchamabophit-960.webp 960w, images/opt/wat-benchamabophit-1280.webp 1280w"
+    },
     "draft": true,
     "keywords": [
       "Marble Temple",
@@ -798,7 +820,18 @@
     "name": "Wat Pho",
     "url": "sites/wat-pho/",
     "summary": "Home of the 46-metre Reclining Buddha and the birthplace of traditional Thai massage. A large, working temple of shady courtyards, four great chedis and more than a thousand Buddha images.",
-    "image": null,
+    "image": {
+      "src": "images/wat-pho.jpg",
+      "alt": "The gilded Reclining Buddha at Wat Pho, stretching the length of its hall",
+      "credit": "Diego Delso",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wat_Pho,_Bangkok,_Tailandia,_2013-08-22,_DD_06.jpg",
+      "width": 1280,
+      "height": 728,
+      "avif": "images/opt/wat-pho-480.avif 480w, images/opt/wat-pho-960.avif 960w, images/opt/wat-pho-1280.avif 1280w",
+      "webp": "images/opt/wat-pho-480.webp 480w, images/opt/wat-pho-960.webp 960w, images/opt/wat-pho-1280.webp 1280w"
+    },
     "draft": true,
     "keywords": [
       "Temple of the Reclining Buddha",
@@ -865,7 +898,18 @@
     "name": "Wat Phra Kaew and the Grand Palace",
     "url": "sites/wat-phra-kaew/",
     "summary": "Thailand's most sacred temple, home of the Emerald Buddha, inside the walls of the Grand Palace. Gilded spires, guardian giants and a gallery of murals telling the Ramakien.",
-    "image": null,
+    "image": {
+      "src": "images/wat-phra-kaew.jpg",
+      "alt": "The Royal Pantheon at Wat Phra Kaew, with a golden chedi on each side, under a cloudy blue sky",
+      "credit": "Basile Morin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%A3%E0%B8%B1%E0%B8%95%E0%B8%99%E0%B8%A8%E0%B8%B2%E0%B8%AA%E0%B8%94%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%A7_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_-_Wat_Phra_Kaew,_Temple_of_Emerald_Buddha,_Bangkok,_Thailand.jpg",
+      "width": 1280,
+      "height": 928,
+      "avif": "images/opt/wat-phra-kaew-480.avif 480w, images/opt/wat-phra-kaew-960.avif 960w, images/opt/wat-phra-kaew-1280.avif 1280w",
+      "webp": "images/opt/wat-phra-kaew-480.webp 480w, images/opt/wat-phra-kaew-960.webp 960w, images/opt/wat-phra-kaew-1280.webp 1280w"
+    },
     "draft": true,
     "keywords": [
       "Temple of the Emerald Buddha",
@@ -936,7 +980,18 @@
     "name": "Wat Saket and the Golden Mount",
     "url": "sites/wat-saket/",
     "summary": "A golden chedi on top of a man-made hill, reached by a winding stair past bells and small shrines. The best view over old Bangkok, and quieter than the riverside temples.",
-    "image": null,
+    "image": {
+      "src": "images/wat-saket.jpg",
+      "alt": "The golden chedi on top of the Golden Mount, on its white base above trees and rocks",
+      "credit": "Christophe95",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Golden_Mount_of_Wat_Saket.jpg",
+      "width": 1280,
+      "height": 982,
+      "avif": "images/opt/wat-saket-480.avif 480w, images/opt/wat-saket-960.avif 960w, images/opt/wat-saket-1280.avif 1280w",
+      "webp": "images/opt/wat-saket-480.webp 480w, images/opt/wat-saket-960.webp 960w, images/opt/wat-saket-1280.webp 1280w"
+    },
     "draft": true,
     "keywords": [
       "Golden Mount",
@@ -1060,7 +1115,18 @@
     "name": "Visiting Bangkok's temples",
     "url": "destinations/bangkok/",
     "summary": "How to plan a day or two among Bangkok's great temples: which to see, in what order, what to wear, what tickets cost and how to avoid the scams.",
-    "image": null,
+    "image": {
+      "src": "images/bangkok-grand-palace.jpg",
+      "alt": "The white walls of the Grand Palace, with the golden chedi and spires of Wat Phra Kaew rising behind them",
+      "credit": "Ninara (edit: TSP)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wat_Phra_Kaew_by_Ninara_TSP_edit_crop.jpg",
+      "width": 1280,
+      "height": 704,
+      "avif": "images/opt/bangkok-grand-palace-480.avif 480w, images/opt/bangkok-grand-palace-960.avif 960w, images/opt/bangkok-grand-palace-1280.avif 1280w",
+      "webp": "images/opt/bangkok-grand-palace-480.webp 480w, images/opt/bangkok-grand-palace-960.webp 960w, images/opt/bangkok-grand-palace-1280.webp 1280w"
+    },
     "draft": true,
     "keywords": [
       "Bangkok",
