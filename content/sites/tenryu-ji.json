@@ -1,0 +1,135 @@
+{
+  "slug": "tenryu-ji",
+  "name": "Tenryū-ji",
+  "altNames": ["Tenryuji", "Tenryu-ji", "天龍寺"],
+  "destination": "kyoto",
+  "tradition": "buddhist",
+  "checklist": "japan-shrine-temple-etiquette",
+  "siteType": "temple",
+  "siteTypeLabel": "Zen temple",
+  "unesco": true,
+  "geo": {
+    "lat": 35.0157,
+    "lng": 135.6738
+  },
+  "status": "draft",
+  "keywords": [
+    "Tenryuji",
+    "Arashiyama",
+    "Zen garden",
+    "Sogenchi",
+    "bamboo grove",
+    "Muso Soseki",
+    "UNESCO"
+  ],
+  "summary": "The great Zen temple of Arashiyama, with a 14th-century pond garden framed by the hills. Its north gate opens onto the bamboo grove.",
+  "image": {
+    "src": "images/tenryu-ji.jpg",
+    "alt": "The Sōgenchi pond garden at Tenryū-ji, with rocks, pines and autumn trees reflected in the water",
+    "credit": "ttshr1970",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tenryu-ji,_Sogenchi_Teien_(Garden)_-1_(November_2008)_-_panoramio.jpg",
+    "width": 1280,
+    "height": 853
+  },
+  "overview": [
+    "The shogun Ashikaga Takauji founded Tenryū-ji in 1339 to honour the memory of Emperor Go-Daigo. It became the first of Kyoto's 'Five Great Zen Temples' and is the head temple of the Tenryū-ji branch of Rinzai Zen.",
+    "Fires destroyed the buildings many times, and most of today's halls date from the late 19th and early 20th centuries. The garden survived: the Sōgenchi pond garden, designed by the Zen master Musō Soseki, is one of the oldest in Japan, and uses the hills of Arashiyama as its backdrop.",
+    "Tenryū-ji is part of the Historic Monuments of Ancient Kyoto, a UNESCO World Heritage Site. It is a working monastery: monks train here, and some halls close without notice for ceremonies."
+  ],
+  "facts": {
+    "hours": {
+      "text": "8:30 to 17:00 (last entry 16:50). Some sources give later closing in spring and summer, and earlier opening during the autumn leaves. Halls may close for ceremonies.",
+      "source": "https://tenryuji.com/en/visit",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "ticket_price": {
+      "text": "**500 yen** for the garden, plus **300 yen** to enter the halls. The Cloud Dragon painting in the Dharma Hall is shown separately, usually at weekends, for an extra fee. [Compare Kyoto tickets](../../destinations/kyoto/#ticket-price).",
+      "source": "https://tenryuji.com/en/visit",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "dress_code": {
+      "text": "No dress code. Take off your shoes to enter the halls; you can walk through them in socks and look out over the garden.",
+      "source": "https://tenryuji.com/en/visit",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "best_time": {
+      "text": "At opening time, combined with the bamboo grove before it fills up. Autumn colours peak in late November, when it is very busy.",
+      "source": "https://kyoto.travel/en/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "time_needed": {
+      "short": "1 hour",
+      "text": "About an hour for the garden and halls.",
+      "source": "https://tenryuji.com/en/visit",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "getting_there": {
+      "text": "In Arashiyama, west Kyoto. Take the JR Sagano Line from Kyoto Station to Saga-Arashiyama (about 15 minutes), then walk 10 minutes, or the Randen tram to Arashiyama Station, opposite the gate.",
+      "source": "https://tenryuji.com/en/visit",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "accessibility": {
+      "text": "The garden paths are mostly level gravel, with a gentle hill towards the north gate. The halls have steps at the entrance.",
+      "source": "https://tenryuji.com/en/visit",
+      "verifiedAt": null,
+      "verifiedBy": null
+    }
+  },
+  "etiquette": [
+    "Take off your shoes before entering the halls, and don't step on the raised thresholds.",
+    "Sit quietly on the veranda to look at the garden: don't step onto the gravel or moss.",
+    "Don't photograph the Cloud Dragon painting: photos are not allowed in the Dharma Hall.",
+    "If you eat at the temple's vegetarian restaurant, finish what you take: Zen meals waste nothing."
+  ],
+  "whatToSee": [
+    {
+      "title": "The Sōgenchi garden",
+      "text": "The pond garden of Musō Soseki, with a dry 'waterfall' of stones across the pond. View it from the veranda of the main hall, as it was designed to be seen."
+    },
+    {
+      "title": "The Cloud Dragon",
+      "text": "A dragon painted on the ceiling of the Dharma Hall in 1997 by Kayama Matazō. It is said to look at you wherever you stand."
+    },
+    {
+      "title": "The north gate and bamboo grove",
+      "text": "The garden path leads out through the north gate straight into the Arashiyama bamboo grove."
+    }
+  ],
+  "nearby": ["kinkaku-ji"],
+  "faq": [
+    {
+      "q": "Do I need a ticket for the Arashiyama bamboo grove?",
+      "a": "No. The bamboo grove is a public path and free. Tenryū-ji's garden ticket lets you walk from the temple into the grove through its north gate."
+    },
+    {
+      "q": "Is the Tenryū-ji halls ticket worth it?",
+      "a": "Yes, if you have time: from the veranda of the main hall you see the garden as it was designed."
+    },
+    {
+      "q": "Can I eat at Tenryū-ji?",
+      "a": "Shigetsu, inside the temple, serves shōjin ryōri, Zen Buddhist vegetarian food. Booking ahead is recommended."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Tenryū-ji (official site)",
+      "url": "https://tenryuji.com/en/visit"
+    },
+    {
+      "name": "UNESCO World Heritage Centre: Historic Monuments of Ancient Kyoto",
+      "url": "https://whc.unesco.org/en/list/688"
+    },
+    {
+      "name": "Kyoto City Official Travel Guide",
+      "url": "https://kyoto.travel/en/"
+    }
+  ]
+}

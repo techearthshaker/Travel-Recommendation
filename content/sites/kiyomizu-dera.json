@@ -1,0 +1,127 @@
+{
+  "slug": "kiyomizu-dera",
+  "name": "Kiyomizu-dera",
+  "altNames": ["Kiyomizu Temple", "Kiyomizudera", "清水寺"],
+  "destination": "kyoto",
+  "tradition": "buddhist",
+  "checklist": "japan-shrine-temple-etiquette",
+  "siteType": "temple",
+  "siteTypeLabel": "Temple",
+  "unesco": true,
+  "geo": {
+    "lat": 34.9949,
+    "lng": 135.785
+  },
+  "status": "draft",
+  "keywords": ["Kiyomizu", "wooden stage", "Kannon", "Otowa waterfall", "Higashiyama", "UNESCO"],
+  "summary": "A hillside temple to Kannon, the bodhisattva of compassion, with a great wooden stage built out over the trees. Kyoto's most famous view, and one of its busiest temples.",
+  "image": {
+    "src": "images/kiyomizu-dera.jpg",
+    "alt": "The main hall of Kiyomizu-dera on its wooden stage, raised on tall pillars above autumn trees",
+    "credit": "Martin Falbisoner",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera,_Kyoto,_November_2016_-01.jpg",
+    "width": 1280,
+    "height": 788
+  },
+  "overview": [
+    "Kiyomizu-dera was founded in 778, before Kyoto became the capital, on the site of a spring on the slopes of Mount Otowa. Its name means 'pure water'. The temple is dedicated to an eleven-headed, thousand-armed Kannon, the bodhisattva of compassion.",
+    "The present buildings date mostly from 1633. The main hall stands on a wooden stage held up by tall pillars, built without nails, about 13 metres above the slope. The Japanese saying 'to jump off the stage at Kiyomizu' means to take a bold decision.",
+    "Kiyomizu-dera is part of the Historic Monuments of Ancient Kyoto, a UNESCO World Heritage Site. It is a place of pilgrimage as well as sightseeing, and many visitors come to pray to Kannon or for luck in love at the Jishu Shrine in its grounds."
+  ],
+  "facts": {
+    "hours": {
+      "text": "Opens at 6:00. Closing time changes with the season, from about 18:00 to 18:30; check the temple's timetable. Special night openings are held in spring, summer and autumn.",
+      "source": "https://www.kiyomizudera.or.jp/en/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "ticket_price": {
+      "text": "**500 yen** for adults, according to most sources; some recent listings give 600 yen. Children pay less. [Compare Kyoto tickets](../../destinations/kyoto/#ticket-price).",
+      "source": "https://www.kiyomizudera.or.jp/en/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "dress_code": {
+      "text": "No dress code. Wear comfortable shoes: the approach is steep and the grounds have many steps.",
+      "source": "https://www.kiyomizudera.or.jp/en/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "best_time": {
+      "text": "At 6:00, before the school groups and tour buses arrive at about 9:00. Cherry blossom (early April) and autumn leaves (late November) are the most beautiful and the busiest times.",
+      "source": "https://kyoto.travel/en/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "time_needed": {
+      "short": "1–1.5 hours",
+      "text": "About an hour for the temple, plus time for the old streets of Sannenzaka and Ninenzaka below it.",
+      "source": "https://kyoto.travel/en/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "getting_there": {
+      "text": "From Kyoto Station, take city bus 206 or 100 to Gojo-zaka or Kiyomizu-michi, then walk uphill for 10 to 15 minutes. Kiyomizu-Gojo Station on the Keihan Line is about 25 minutes' walk.",
+      "source": "https://www.kiyomizudera.or.jp/en/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "accessibility": {
+      "text": "The approach roads are steep. There is a sloped route to the main hall, but much of the rest of the temple involves steps.",
+      "source": "https://www.kiyomizudera.or.jp/en/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    }
+  },
+  "etiquette": [
+    "At the main hall, offer a coin and pray quietly with palms together: no clapping at a Buddhist temple.",
+    "At the Otowa waterfall, drink from one stream only, using the cups provided, then put the cup in the steriliser.",
+    "Keep moving on the stage: it is narrow and very busy.",
+    "The Jishu Shrine is a Shinto shrine inside the temple, so pray there with bows and claps."
+  ],
+  "whatToSee": [
+    {
+      "title": "The stage",
+      "text": "Walk out onto the wooden stage of the main hall for the view over the trees and the city. The best view of the stage itself is from the path to the Okunoin hall, across the valley."
+    },
+    {
+      "title": "The Otowa waterfall",
+      "text": "Below the main hall, three streams fall into a pool. Each is said to bring a different blessing. Queue, then drink from one: taking from all three is considered greedy."
+    },
+    {
+      "title": "Tainai-meguri",
+      "text": "In the Zuigu-do hall, walk down into a pitch-dark passage representing the womb of a bodhisattva, guided only by a rope, to a glowing stone where you make a wish. A small extra fee applies."
+    }
+  ],
+  "nearby": ["fushimi-inari-taisha", "ginkaku-ji"],
+  "faq": [
+    {
+      "q": "Is Kiyomizu-dera worth it with the crowds?",
+      "a": "Yes, if you go early. At 6:00 the stage is almost empty; by 10:00 it is packed."
+    },
+    {
+      "q": "Which stream should I drink from at the Otowa waterfall?",
+      "a": "The streams are popularly said to bring long life, success in study and luck in love. Choose one only."
+    },
+    {
+      "q": "When are Kiyomizu-dera's night openings?",
+      "a": "Usually in spring, in mid-August and in autumn, with the stage and trees lit up. Dates change every year, so check the temple's website."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Kiyomizu-dera (official site)",
+      "url": "https://www.kiyomizudera.or.jp/en/"
+    },
+    {
+      "name": "UNESCO World Heritage Centre: Historic Monuments of Ancient Kyoto",
+      "url": "https://whc.unesco.org/en/list/688"
+    },
+    {
+      "name": "Kyoto City Official Travel Guide",
+      "url": "https://kyoto.travel/en/"
+    }
+  ]
+}

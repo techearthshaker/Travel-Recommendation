@@ -1,0 +1,85 @@
+{
+  "slug": "japan-shrine-temple-etiquette",
+  "title": "Shinto shrine and Japanese temple etiquette checklist",
+  "linkText": "Print our Japanese shrine and temple etiquette checklist",
+  "status": "draft",
+  "keywords": [
+    "Shinto",
+    "shrine",
+    "jinja",
+    "Japanese temple",
+    "Japan",
+    "Kyoto",
+    "torii",
+    "temizuya",
+    "goshuin",
+    "omikuji"
+  ],
+  "summary": "Twelve things to know before you visit a Shinto shrine or a Buddhist temple in Japan, from the torii gate to the goshuin stamp, on one printable page.",
+  "why": [
+    "Japan has two kinds of sacred place: Shinto shrines (jinja), home to kami, the spirits of Shinto, and Buddhist temples (tera or -ji). Many people visit both, and they pray at each in a slightly different way.",
+    "Nobody expects visitors to know every custom, and staff are patient with mistakes. Watching what Japanese visitors do, and following signs, gets you a long way."
+  ],
+  "items": [
+    {
+      "icon": "⛩️",
+      "title": "Bow once at the torii gate",
+      "text": "before you pass through it, and again when you leave. The torii marks the edge of the shrine's sacred ground."
+    },
+    {
+      "icon": "🚶",
+      "title": "Walk at the side of the path,",
+      "text": "not down the middle. At shrines, the centre of the approach is said to be the path of the kami."
+    },
+    {
+      "icon": "💧",
+      "title": "Rinse your hands at the water basin (temizuya).",
+      "text": "Take the ladle in your right hand and rinse your left hand, then your right. Pour a little water into your cupped left hand to rinse your mouth, and spit it out discreetly beside the basin. Never drink from the ladle or touch it to your lips."
+    },
+    {
+      "icon": "👏",
+      "title": "At a shrine: bow twice, clap twice, bow once.",
+      "text": "Drop a coin in the offering box, ring the bell if there is one, then bow twice, clap twice, pray, and bow once more. A few shrines have their own way: follow any sign."
+    },
+    {
+      "icon": "🙏",
+      "title": "At a temple: don't clap.",
+      "text": "Put your palms together quietly and bow your head. If you light incense, put out the flame with a wave of your hand, not by blowing on it."
+    },
+    {
+      "icon": "👟",
+      "title": "Take off your shoes",
+      "text": "where you see a step up, a shoe rack or slippers, and always before stepping on tatami mats. Don't wear slippers on tatami either. Socks without holes are a good idea."
+    },
+    {
+      "icon": "📷",
+      "title": "Check before you photograph.",
+      "text": "Photos are often not allowed inside halls, or of the main image. Follow signs, and don't photograph people praying or ceremonies without asking. Drones are banned at most sacred sites."
+    },
+    {
+      "icon": "📖",
+      "title": "Treat the goshuin as a blessing, not a souvenir.",
+      "text": "A goshuin is a handwritten seal a shrine or temple gives to people who visit to pray. Pray first, then ask at the office, using a goshuin book (goshuin-chō), not a notebook. It usually costs a few hundred yen."
+    },
+    {
+      "icon": "📜",
+      "title": "Tie a bad fortune where you're shown.",
+      "text": "If your omikuji (paper fortune) is unlucky, tie it to the rack or wires provided, not to a tree. A good one you can keep. Don't open an omamori (charm bag)."
+    },
+    {
+      "icon": "🪢",
+      "title": "Don't cross ropes or touch sacred objects.",
+      "text": "Twisted straw ropes (shimenawa) and white paper streamers mark sacred places, trees and rocks. Don't climb on statues, lanterns or walls."
+    },
+    {
+      "icon": "🤫",
+      "title": "Keep your voice down,",
+      "text": "your phone on silent, and don't eat or drink while walking through the grounds. Weddings, funerals and ceremonies take place at many shrines and temples."
+    },
+    {
+      "icon": "🧢",
+      "title": "Take off your hat inside halls,",
+      "text": "and dress neatly. Japan has no strict temple dress code, but very revealing clothes are out of place, and some temples ask you to cover up for meditation or ceremonies."
+    }
+  ]
+}

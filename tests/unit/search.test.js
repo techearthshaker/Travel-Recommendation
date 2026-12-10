@@ -8,8 +8,17 @@ const names = (query) => search(index, query).map((e) => e.name);
 
 test("PRD B1 example queries return relevant results", () => {
   assert.ok(names("Tokyo").includes("Tokyo, Japan"));
-  assert.deepEqual(names("japan").sort(), ["Kyoto, Japan", "Tokyo, Japan"]);
-  assert.deepEqual(names("temples in kyoto"), ["Kyoto, Japan"]);
+  const japan = names("japan");
+  for (const name of ["Kyoto, Japan", "Tokyo, Japan", "Kinkaku-ji"]) {
+    assert.ok(japan.includes(name), `"japan" finds ${name}`);
+  }
+  assert.ok(!japan.includes("Angkor Wat"));
+  const kyoto = names("temples in kyoto");
+  assert.equal(kyoto[0], "Visiting Kyoto's temples and shrines");
+  for (const name of ["Kyoto, Japan", "Fushimi Inari Taisha", "Tenryū-ji"]) {
+    assert.ok(kyoto.includes(name), `"temples in kyoto" finds ${name}`);
+  }
+  assert.ok(names("shinto").includes("Fushimi Inari Taisha"));
   const angkor = names("angkor");
   for (const name of [
     "Angkor Wat",

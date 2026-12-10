@@ -1,0 +1,135 @@
+{
+  "slug": "kinkaku-ji",
+  "name": "Kinkaku-ji",
+  "altNames": ["Kinkakuji", "Golden Pavilion", "Rokuon-ji", "金閣寺", "鹿苑寺"],
+  "destination": "kyoto",
+  "tradition": "buddhist",
+  "checklist": "japan-shrine-temple-etiquette",
+  "siteType": "temple",
+  "siteTypeLabel": "Zen temple",
+  "unesco": true,
+  "geo": {
+    "lat": 35.0394,
+    "lng": 135.7292
+  },
+  "status": "draft",
+  "keywords": [
+    "Golden Pavilion",
+    "Rokuon-ji",
+    "Zen",
+    "Ashikaga Yoshimitsu",
+    "pond",
+    "gold leaf",
+    "UNESCO"
+  ],
+  "summary": "The Golden Pavilion: a Zen temple hall covered in gold leaf, reflected in a mirror-like pond. The classic image of Kyoto, best seen early on a clear day.",
+  "image": {
+    "src": "images/kinkaku-ji.jpg",
+    "alt": "The gold-covered pavilion of Kinkaku-ji reflected in its pond under a blue sky",
+    "credit": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Water_reflection_of_Kinkaku-ji_Temple_a_sunny_day,_Kyoto,_Japan.jpg",
+    "width": 1280,
+    "height": 720
+  },
+  "overview": [
+    "Kinkaku-ji, officially Rokuon-ji, was built as the retirement villa of the shogun Ashikaga Yoshimitsu at the end of the 14th century. After his death in 1408 it became a Zen temple of the Rinzai school, as he had wished.",
+    "The pavilion's upper two floors are covered in gold leaf, and a bronze phoenix stands on the roof. It holds relics of the Buddha. In 1950 a young monk set fire to it and it burned to the ground; the present building is a faithful reconstruction completed in 1955.",
+    "The temple is part of the Historic Monuments of Ancient Kyoto, a UNESCO World Heritage Site. Visitors follow a one-way path around the pond garden, and cannot enter the pavilion itself."
+  ],
+  "facts": {
+    "hours": {
+      "text": "9:00 to 17:00 every day.",
+      "source": "https://www.shokoku-ji.jp/en/kinkakuji/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "ticket_price": {
+      "text": "**500 yen** for adults, 300 yen for school children. The ticket is a paper talisman with a blessing written on it: keep it. [Compare Kyoto tickets](../../destinations/kyoto/#ticket-price).",
+      "source": "https://www.shokoku-ji.jp/en/kinkakuji/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "dress_code": {
+      "text": "No dress code. You stay outdoors the whole time and don't take your shoes off.",
+      "source": "https://www.shokoku-ji.jp/en/kinkakuji/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "best_time": {
+      "text": "At 9:00, on a sunny, still morning, when the pavilion is reflected in the pond. Snow on the pavilion, after a rare winter snowfall, is a famous sight.",
+      "source": "https://kyoto.travel/en/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "time_needed": {
+      "short": "45 minutes",
+      "text": "About 45 minutes on the one-way garden path.",
+      "source": "https://kyoto.travel/en/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "getting_there": {
+      "text": "In north-west Kyoto. From Kyoto Station, take city bus 101 or 205 to Kinkakuji-michi (about 40 minutes). Ryōan-ji is a 20-minute walk away.",
+      "source": "https://kyoto.travel/en/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    },
+    "accessibility": {
+      "text": "The first part of the path, with the main view across the pond, is flat. The rest of the garden path is hilly, with steps.",
+      "source": "https://www.shokoku-ji.jp/en/kinkakuji/",
+      "verifiedAt": null,
+      "verifiedBy": null
+    }
+  },
+  "etiquette": [
+    "Follow the one-way path, and move along after your photo at the main viewpoint so others can see.",
+    "Tossing coins at the stone statues in the garden is a custom, but don't throw anything into the pond.",
+    "At the Fudō hall near the exit, pray quietly with palms together if you wish.",
+    "Keep the paper ticket: it is a blessing, so don't throw it away in the grounds."
+  ],
+  "whatToSee": [
+    {
+      "title": "The view across the pond",
+      "text": "The classic view is just after the entrance, across the Kyōko-chi ('mirror pond'). Each floor of the pavilion is in a different architectural style."
+    },
+    {
+      "title": "The garden walk",
+      "text": "The path climbs behind the pavilion past the Anmintaku pond and the Sekka-tei teahouse, with views back over the roof."
+    },
+    {
+      "title": "Fudō-dō",
+      "text": "A small hall near the exit, dedicated to Fudō Myōō, where local people come to pray."
+    }
+  ],
+  "nearby": ["tenryu-ji", "ginkaku-ji"],
+  "faq": [
+    {
+      "q": "Can you go inside the Golden Pavilion?",
+      "a": "No. The pavilion is closed to visitors. You see it from the garden path around the pond."
+    },
+    {
+      "q": "Is Kinkaku-ji real gold?",
+      "a": "Yes. The upper two floors are covered in gold leaf. It was renewed with thicker gold leaf in the 1980s."
+    },
+    {
+      "q": "What is the difference between Kinkaku-ji and Ginkaku-ji?",
+      "a": "Kinkaku-ji, the Golden Pavilion, was built by Ashikaga Yoshimitsu. Ginkaku-ji, the Silver Pavilion, was built about a century later by his grandson Yoshimasa, and was never covered in silver."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Shokoku-ji: Kinkaku-ji (official site)",
+      "url": "https://www.shokoku-ji.jp/en/kinkakuji/"
+    },
+    {
+      "name": "UNESCO World Heritage Centre: Historic Monuments of Ancient Kyoto",
+      "url": "https://whc.unesco.org/en/list/688"
+    },
+    {
+      "name": "Kyoto City Official Travel Guide",
+      "url": "https://kyoto.travel/en/"
+    }
+  ]
+}
